@@ -4,6 +4,7 @@ title: pH y acidez
 parent: Agua
 grand_parent: Ciencia
 nav_order: 4
+description: "Relación entre pH, acidez, capacidad tampón, materia orgánica y extracción vegetal en aguas blandas y sistemas blackwater."
 ---
 
 # pH y acidez — Quercus Flumen

@@ -4,6 +4,7 @@ title: Límites funcionales
 parent: Dosificación
 grand_parent: Usos
 nav_order: 5
+description: "Límites funcionales del aporte de extracto vegetal: intensidad, acumulación orgánica y respuesta de cada sistema acuático."
 ---
 
 # Límites funcionales — Quercus Flumen

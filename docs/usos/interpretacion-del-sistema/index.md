@@ -4,6 +4,7 @@ title: Interpretación del sistema
 parent: Usos
 nav_order: 4
 has_children: true
+description: "Cómo abordar la lectura del biotopo: coloración, mineralización, filtración, microbiología y evolución temporal del sistema acuático."
 ---
 
 # Interpretación del sistema — Quercus Flumen

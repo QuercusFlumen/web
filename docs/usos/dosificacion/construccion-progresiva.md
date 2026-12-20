@@ -4,6 +4,7 @@ title: Construcción progresiva
 parent: Dosificación
 grand_parent: Usos
 nav_order: 1
+description: "Principios de aporte gradual de extracto Wild, observación de la respuesta del acuario y ajuste según su evolución y estabilidad."
 ---
 
 # Construcción progresiva — Quercus Flumen

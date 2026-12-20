@@ -4,6 +4,7 @@ title: Reproducción y alevinaje
 parent: Aplicaciones
 grand_parent: Usos
 nav_order: 5
+description: "Consideraciones sobre aguas blandas, estabilidad y carga orgánica en acuarios de reproducción y alevinaje, atendiendo a su sensibilidad biológica."
 ---
 
 # Reproducción y alevinaje — Quercus Flumen

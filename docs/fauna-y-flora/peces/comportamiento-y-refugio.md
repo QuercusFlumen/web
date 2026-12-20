@@ -4,6 +4,7 @@ title: Comportamiento y refugio
 parent: Peces
 grand_parent: Fauna y flora
 nav_order: 3
+description: "Refugios vegetales, líneas de visión, territorialidad y ocupación del espacio en peces asociados a microhábitats forestales."
 ---
 
 # Comportamiento y refugio — Quercus Flumen

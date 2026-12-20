@@ -4,6 +4,7 @@ title: Evolución temporal
 parent: Interpretación del sistema
 grand_parent: Usos
 nav_order: 3
+description: "Interpretación de los cambios visuales, la maduración y la actividad microbiológica a lo largo del tiempo tras incorporar extracto al acuario."
 ---
 
 # Evolución temporal — Quercus Flumen

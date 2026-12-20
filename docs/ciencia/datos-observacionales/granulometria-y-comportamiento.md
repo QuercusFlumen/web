@@ -4,6 +4,7 @@ title: Granulometría y comportamiento
 parent: Datos observacionales
 grand_parent: Ciencia
 nav_order: 3
+description: "Observaciones sobre cómo la molienda y el tamaño de las partículas modifican la extracción, la turbidez y el comportamiento del concentrado."
 ---
 
 # Granulometría y comportamiento — Quercus Flumen

@@ -4,6 +4,7 @@ title: Relación con parámetros
 parent: Dosificación
 grand_parent: Usos
 nav_order: 4
+description: "Relación entre el aporte de extracto, la mineralización, el pH y la conductividad, y por qué la respuesta depende del contexto del acuario."
 ---
 
 # Relación con parámetros — Quercus Flumen

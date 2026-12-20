@@ -2,6 +2,7 @@
 layout: default
 title: Contacto
 nav_order: 200
+description: "Contacta con Quercus Flumen para consultas sobre Wild, extracción, conservación, uso en acuarios, observaciones, experiencias y colaboración."
 ---
 
 # CONTACTO

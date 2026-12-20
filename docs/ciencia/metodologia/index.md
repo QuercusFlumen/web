@@ -5,6 +5,7 @@ parent: Ciencia
 grand_parent: Documentación
 nav_order: 6
 has_children: true
+description: "Historia y método de trabajo de Quercus Flumen: observación, experimentación, repetición, selección vegetal y contraste bibliográfico."
 ---
 
 # Metodología — Quercus Flumen

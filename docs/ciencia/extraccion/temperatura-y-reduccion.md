@@ -4,6 +4,7 @@ title: Temperatura y reducción
 parent: Extracción
 grand_parent: Ciencia
 nav_order: 3
+description: "Relación entre temperatura, reducción del volumen de agua, fases vegetales y comportamiento del extracto durante y después de su preparación."
 ---
 
 # Temperatura y reducción — Quercus Flumen

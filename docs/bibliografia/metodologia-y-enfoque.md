@@ -3,6 +3,7 @@ layout: default
 title: Metodología y enfoque
 parent: Bibliografía
 nav_order: 1
+description: "Cómo Quercus Flumen integra observación, documentación y bibliografía científica al interpretar sistemas complejos, con sus límites e incertidumbres."
 ---
 
 # METODOLOGÍA Y ENFOQUE  

@@ -4,6 +4,7 @@ title: Microbiología y maduración
 parent: Interpretación del sistema
 grand_parent: Usos
 nav_order: 4
+description: "Consideraciones sobre maduración microbiológica, interacción de la materia vegetal con el agua, oxigenación y estabilidad del acuario."
 ---
 
 # Microbiología y maduración — Quercus Flumen

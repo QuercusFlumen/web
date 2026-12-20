@@ -4,6 +4,7 @@ title: Concentración del extracto
 parent: Extracción
 grand_parent: Ciencia
 nav_order: 5
+description: "Relación entre la concentración del extracto vegetal, la reducción de agua, el perfil orgánico, el aspecto visual y su evolución posterior."
 ---
 
 # Concentración del extracto — Quercus Flumen

@@ -5,6 +5,7 @@ parent: Ciencia
 grand_parent: Documentación
 nav_order: 4
 has_children: true
+description: "Documentación técnica sobre extracción vegetal, temperatura, molienda, concentración, decantación, conservación y evolución del extracto."
 ---
 
 # Extracción — Quercus Flumen

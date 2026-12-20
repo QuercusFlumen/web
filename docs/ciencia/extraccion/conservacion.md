@@ -4,6 +4,7 @@ title: Conservación
 parent: Extracción
 grand_parent: Ciencia
 nav_order: 6
+description: "Interpretación de la conservación del extracto vegetal desde su estabilidad, temperatura, refrigeración y congelación, y límites de la observación."
 ---
 
 # Conservación — Quercus Flumen

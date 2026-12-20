@@ -3,6 +3,7 @@ layout: default
 title: Limnología y sistemas acuáticos
 parent: Bibliografía
 nav_order: 2
+description: "Fundamentos bibliográficos de limnología: funcionamiento de las aguas continentales, materia orgánica, maduración y dinámica de los ecosistemas."
 ---
 
 # LIMNOLOGÍA Y SISTEMAS ACUÁTICOS  

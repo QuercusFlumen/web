@@ -4,6 +4,7 @@ title: Estabilidad y microfauna
 parent: Gambas
 grand_parent: Fauna y flora
 nav_order: 3
+description: "Microfauna, superficies colonizadas y estabilidad microbiológica en acuarios maduros con gambas, frente a sistemas recién establecidos."
 ---
 
 # Estabilidad y microfauna — Quercus Flumen

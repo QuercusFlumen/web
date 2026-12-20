@@ -4,6 +4,7 @@ title: Exceso vs estabilidad
 parent: Límites y observación
 grand_parent: Usos
 nav_order: 1
+description: "Diferencia entre intensidad visual y estabilidad del acuario, con atención a la acumulación orgánica y los posibles desequilibrios."
 ---
 
 # Exceso vs estabilidad — Quercus Flumen

@@ -4,6 +4,7 @@ title: Descomposición vegetal
 parent: Microbiología
 grand_parent: Fauna y flora
 nav_order: 2
+description: "Descomposición de hojas dentro del agua: microorganismos, materia orgánica disuelta, sedimentos y dinámica ecológica del bentos."
 ---
 
 # Descomposición vegetal — Quercus Flumen

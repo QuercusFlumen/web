@@ -4,6 +4,7 @@ title: Compuestos húmicos
 parent: Agua
 grand_parent: Ciencia
 nav_order: 6
+description: "Complejidad y heterogeneidad de los compuestos húmicos, su relación con la transformación vegetal, la DOM y el comportamiento del agua."
 ---
 
 # Compuestos húmicos — Quercus Flumen

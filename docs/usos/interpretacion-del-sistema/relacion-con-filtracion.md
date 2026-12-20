@@ -4,6 +4,7 @@ title: Relación con filtración
 parent: Interpretación del sistema
 grand_parent: Usos
 nav_order: 5
+description: "Cómo se relacionan la filtración y el movimiento del agua con la suspensión, integración y acumulación de materia orgánica en el acuario."
 ---
 
 # Relación con filtración — Quercus Flumen

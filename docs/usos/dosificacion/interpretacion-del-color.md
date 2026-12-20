@@ -4,6 +4,7 @@ title: Interpretación del color
 parent: Dosificación
 grand_parent: Usos
 nav_order: 3
+description: "Por qué la coloración no basta para interpretar la respuesta del acuario al extracto, y cómo observar diferencias entre perfiles vegetales."
 ---
 
 # Interpretación del color — Quercus Flumen

@@ -4,6 +4,7 @@ title: Ciclos de hoja
 parent: Bosque
 grand_parent: Ciencia
 nav_order: 4
+description: "La hoja como material en evolución: fases, condiciones ambientales y selección de perfiles vegetales durante su transformación natural."
 ---
 
 # Ciclos de hoja — Quercus Flumen

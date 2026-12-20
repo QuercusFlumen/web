@@ -4,6 +4,7 @@ title: Selección de fases
 parent: Transformación vegetal
 grand_parent: Ciencia
 nav_order: 2
+description: "Criterios de selección, complementariedad y preservación de distintos perfiles de hojas en el modelo de transformación vegetal de Wild."
 ---
 
 # Selección de fases — Quercus Flumen

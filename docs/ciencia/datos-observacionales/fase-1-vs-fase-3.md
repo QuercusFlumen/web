@@ -4,6 +4,7 @@ title: Fase 1 vs Fase 3
 parent: Datos observacionales
 grand_parent: Ciencia
 nav_order: 1
+description: "Comparativa de las fases 1 y 3 de la hoja según observaciones de extracción, conductividad y carga soluble durante el desarrollo de Wild."
 ---
 
 # Fase 1 vs Fase 3 — Quercus Flumen

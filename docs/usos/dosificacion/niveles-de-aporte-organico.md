@@ -4,6 +4,7 @@ title: Niveles de aporte orgánico
 parent: Dosificación
 grand_parent: Usos
 nav_order: 2
+description: "Referencias orientativas de aporte de extracto Wild y observaciones sobre intensidad, respuesta del sistema y límites de su interpretación."
 ---
 
 # Niveles de aporte orgánico — Quercus Flumen

@@ -4,6 +4,7 @@ title: Biofilm
 parent: Microbiología
 grand_parent: Ciencia
 nav_order: 4
+description: "Colonización de superficies, materia orgánica y biofilm en el contexto de la dinámica biológica de los sistemas blackwater."
 ---
 
 # Biofilm — Quercus Flumen

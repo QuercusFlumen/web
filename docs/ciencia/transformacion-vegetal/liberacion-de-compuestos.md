@@ -4,6 +4,7 @@ title: Liberación de compuestos
 parent: Transformación vegetal
 grand_parent: Ciencia
 nav_order: 5
+description: "Cómo se aborda la liberación de compuestos de la hoja en función de su transformación, temperatura y contacto con el agua."
 ---
 
 # Liberación de compuestos — Quercus Flumen

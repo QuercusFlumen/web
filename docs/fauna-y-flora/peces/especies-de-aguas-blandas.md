@@ -4,6 +4,7 @@ title: Especies de aguas blandas
 parent: Peces
 grand_parent: Fauna y flora
 nav_order: 2
+description: "Contexto ecológico de tetras, cíclidos enanos, Corydoras y Otocinclus en aguas blandas, considerando su mineralización y estabilidad."
 ---
 
 # Especies de aguas blandas — Quercus Flumen

@@ -4,6 +4,7 @@ title: Microbiología
 parent: Fauna y flora
 nav_order: 4
 has_children: true
+description: "Microbiología de los acuarios naturalistas: colonización de superficies, descomposición vegetal, microfauna y evolución de sistemas maduros."
 ---
 
 # Microbiología — Quercus Flumen

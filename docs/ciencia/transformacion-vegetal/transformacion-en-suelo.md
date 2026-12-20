@@ -4,6 +4,7 @@ title: Transformación en suelo
 parent: Transformación vegetal
 grand_parent: Ciencia
 nav_order: 3
+description: "Transformación de materia vegetal en contacto con suelo forestal, humedad y microorganismos, y su relación con la extracción posterior."
 ---
 
 # Transformación en suelo — Quercus Flumen

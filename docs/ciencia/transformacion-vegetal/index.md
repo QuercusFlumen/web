@@ -5,6 +5,7 @@ parent: Ciencia
 grand_parent: Documentación
 nav_order: 2
 has_children: true
+description: "Documentación sobre degradación, oxidación, transformación aeróbica, liberación de compuestos y selección de fases vegetales."
 ---
 
 # Transformación vegetal — Quercus Flumen

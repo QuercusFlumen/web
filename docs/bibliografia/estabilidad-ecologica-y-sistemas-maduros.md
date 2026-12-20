@@ -3,6 +3,7 @@ layout: default
 title: Estabilidad ecológica y sistemas maduros
 parent: Bibliografía
 nav_order: 9
+description: "Bibliografía sobre sucesión, resiliencia, maduración y equilibrio dinámico para interpretar la evolución de los ecosistemas acuáticos."
 ---
 
 # Estabilidad ecológica y sistemas maduros

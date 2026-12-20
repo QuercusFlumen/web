@@ -4,6 +4,7 @@ title: Uso intensivo
 parent: Aplicaciones
 grand_parent: Usos
 nav_order: 7
+description: "Consideraciones y límites del aporte orgánico intensivo en sistemas acuáticos avanzados, con atención a la acumulación y al equilibrio."
 ---
 
 # Uso intensivo — Quercus Flumen

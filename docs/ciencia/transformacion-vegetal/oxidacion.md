@@ -4,6 +4,7 @@ title: Oxidación
 parent: Transformación vegetal
 grand_parent: Ciencia
 nav_order: 6
+description: "El papel del oxígeno y del tiempo en los cambios observados durante la transformación vegetal y la preservación de los perfiles de hoja."
 ---
 
 # Oxidación — Quercus Flumen

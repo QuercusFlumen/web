@@ -4,6 +4,7 @@ title: Wild vs fases individuales
 parent: Datos observacionales
 grand_parent: Ciencia
 nav_order: 2
+description: "Observaciones del desarrollo de Wild al comparar fases vegetales individuales con una selección combinada de perfiles de transformación."
 ---
 
 # Wild vs fases individuales — Quercus Flumen

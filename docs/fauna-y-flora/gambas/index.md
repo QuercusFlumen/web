@@ -4,6 +4,7 @@ title: Gambas
 parent: Fauna y flora
 nav_order: 2
 has_children: true
+description: "Relación entre gambas de acuario, caridinas, neocaridinas, biofilm, superficies orgánicas y maduración microbiológica del sistema."
 ---
 
 # Gambas — Quercus Flumen

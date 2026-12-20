@@ -4,6 +4,7 @@ title: Conductividad
 parent: Agua
 grand_parent: Ciencia
 nav_order: 3
+description: "Interpretación de la conductividad en aguas blandas y extractos vegetales: mineralización, carga soluble y límites de esta medida."
 ---
 
 # Conductividad — Quercus Flumen

@@ -4,6 +4,7 @@ title: Selección vegetal
 parent: Metodología
 grand_parent: Ciencia
 nav_order: 2
+description: "Criterios observacionales de selección y preservación de hojas en distintos estados de transformación para construir el perfil vegetal de Wild."
 ---
 
 # Selección vegetal — Quercus Flumen

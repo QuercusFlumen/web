@@ -4,6 +4,7 @@ title: Suelo forestal
 parent: Bosque
 grand_parent: Ciencia
 nav_order: 2
+description: "El suelo forestal como entorno dinámico de acumulación de hojarasca, humedad, actividad microbiana y transformación orgánica."
 ---
 
 # Suelo forestal — Quercus Flumen

@@ -3,6 +3,7 @@ layout: default
 title: Suelos y transformación forestal
 parent: Bibliografía
 nav_order: 12
+description: "Bibliografía sobre humedad, microbiología del suelo, humificación e interacción entre la hojarasca, el suelo forestal y el agua."
 ---
 
 # SUELOS Y TRANSFORMACIÓN FORESTAL  

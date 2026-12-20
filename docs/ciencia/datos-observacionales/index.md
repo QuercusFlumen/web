@@ -5,6 +5,7 @@ parent: Ciencia
 grand_parent: Documentación
 nav_order: 7
 has_children: true
+description: "Comparativas y pruebas propias de Quercus Flumen sobre extracción, fases vegetales, granulometría y comportamiento del extracto, con sus límites."
 ---
 
 # Datos observacionales — Quercus Flumen

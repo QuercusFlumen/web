@@ -4,6 +4,7 @@ title: Fases de hoja
 parent: Transformación vegetal
 grand_parent: Ciencia
 nav_order: 1
+description: "Observaciones sobre distintos estados de transformación de una misma hoja y su papel en el modelo de tres fases de Wild."
 ---
 
 # Fases de hoja — Quercus Flumen

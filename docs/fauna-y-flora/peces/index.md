@@ -4,6 +4,7 @@ title: Peces
 parent: Fauna y flora
 nav_order: 1
 has_children: true
+description: "Peces de aguas blandas y ambientes forestales: especies, refugio, conducta y estabilidad biológica en ecosistemas acuáticos naturalistas."
 ---
 
 # Peces — Quercus Flumen

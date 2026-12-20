@@ -4,6 +4,7 @@ title: Quercus pyrenaica
 parent: Bosque
 grand_parent: Ciencia
 nav_order: 1
+description: "El roble melojo (Quercus pyrenaica), su entorno forestal, la transformación de sus hojas y su papel como materia prima botánica de Wild."
 ---
 
 # Quercus pyrenaica — Quercus Flumen

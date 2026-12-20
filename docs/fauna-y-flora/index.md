@@ -4,6 +4,7 @@ title: Fauna y flora
 parent: Documentación
 nav_order: 7
 has_children: true
+description: "Documentación sobre peces, gambas, plantas, microbiología y biotopos, desde la complejidad ambiental de los sistemas acuáticos naturalistas."
 ---
 
 # Fauna y flora — Quercus Flumen

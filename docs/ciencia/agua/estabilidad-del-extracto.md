@@ -4,6 +4,7 @@ title: Estabilidad del extracto
 parent: Agua
 grand_parent: Ciencia
 nav_order: 8
+description: "Evolución de los extractos vegetales tras su preparación: temperatura, conservación, congelación y cambios de aspecto a lo largo del tiempo."
 ---
 
 # Estabilidad del extracto — Quercus Flumen

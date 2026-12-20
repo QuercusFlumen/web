@@ -4,6 +4,7 @@ title: Equilibrio biológico
 parent: Microbiología
 grand_parent: Ciencia
 nav_order: 6
+description: "La estabilidad biológica como equilibrio dinámico entre transformación vegetal, materia orgánica, oxigenación y actividad microbiana."
 ---
 
 # Equilibrio biológico — Quercus Flumen

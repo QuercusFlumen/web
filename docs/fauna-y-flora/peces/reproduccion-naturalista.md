@@ -4,6 +4,7 @@ title: Reproducción naturalista
 parent: Peces
 grand_parent: Fauna y flora
 nav_order: 4
+description: "Relación entre estabilidad ambiental, refugios y comportamiento reproductivo de peces de aguas blandas y sistemas forestales."
 ---
 
 # Reproducción naturalista — Quercus Flumen

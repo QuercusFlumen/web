@@ -4,6 +4,7 @@ title: Recuperación y estabilización
 parent: Aplicaciones
 grand_parent: Usos
 nav_order: 6
+description: "Observación de sistemas acuáticos alterados y consideraciones sobre adaptación progresiva, reorganización y estabilidad, sin prometer recuperación."
 ---
 
 # Recuperación y estabilización — Quercus Flumen

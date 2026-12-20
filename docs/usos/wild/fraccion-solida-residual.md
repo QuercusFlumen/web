@@ -4,6 +4,7 @@ title: Fracción sólida residual
 parent: Wild
 grand_parent: Usos
 nav_order: 7
+description: "Consideraciones sobre la fracción sólida residual de Wild, su comportamiento orgánico y los posibles riesgos y límites de su incorporación al acuario."
 ---
 
 # Fracción sólida residual — Quercus Flumen

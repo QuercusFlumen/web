@@ -3,6 +3,7 @@ layout: default
 title: Química del agua
 parent: Bibliografía
 nav_order: 3
+description: "Referencias sobre química del agua, pH, conductividad, materia orgánica y geoquímica de ambientes acuáticos naturales y blackwater."
 ---
 
 # QUÍMICA DEL AGUA  

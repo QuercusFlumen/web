@@ -3,6 +3,7 @@ layout: default
 title: Ecología bentónica y microbiología acuática
 parent: Bibliografía
 nav_order: 8
+description: "Bibliografía sobre ecología bentónica, biofilm, microorganismos y dinámica de los sedimentos y superficies activas en sistemas acuáticos."
 ---
 
 # Ecología bentónica y microbiología acuática

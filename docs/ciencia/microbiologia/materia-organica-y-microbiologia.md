@@ -4,6 +4,7 @@ title: Materia orgánica y microbiología
 parent: Microbiología
 grand_parent: Ciencia
 nav_order: 2
+description: "Relación entre disponibilidad de materia orgánica, DOM, transformación vegetal y actividad microbiana durante la evolución del agua."
 ---
 
 # Materia orgánica y microbiología — Quercus Flumen

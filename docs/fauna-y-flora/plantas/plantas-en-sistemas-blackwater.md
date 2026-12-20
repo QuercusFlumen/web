@@ -4,6 +4,7 @@ title: Plantas en sistemas blackwater
 parent: Plantas
 grand_parent: Fauna y flora
 nav_order: 1
+description: "Epífitas, musgos y plantas flotantes en ambientes blackwater, con sus condiciones de iluminación, estructuras de refugio y límites."
 ---
 
 # Plantas en sistemas blackwater — Quercus Flumen

@@ -4,6 +4,7 @@ title: Extracción en frío vs calor
 parent: Datos observacionales
 grand_parent: Ciencia
 nav_order: 4
+description: "Comparación observacional de las extracciones de hojas en frío y con calor durante el desarrollo de Wild, con el contexto y los límites de las pruebas."
 ---
 
 # Extracción en frío vs calor — Quercus Flumen

@@ -4,6 +4,7 @@ title: Agua y extracción
 parent: Agua
 grand_parent: Ciencia
 nav_order: 7
+description: "Cómo se relacionan mineralización, temperatura, granulometría y estado de la hoja con la extracción acuosa de compuestos vegetales."
 ---
 
 # Agua y extracción — Quercus Flumen

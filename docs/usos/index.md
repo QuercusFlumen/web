@@ -4,6 +4,7 @@ title: Usos
 parent: Documentación
 nav_order: 3
 has_children: true
+description: "Índice de documentación práctica de Wild: extracción, conservación, dosificación, aplicaciones y lectura dinámica de los sistemas acuáticos."
 ---
 
 # Usos — Quercus Flumen

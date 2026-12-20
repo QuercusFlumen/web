@@ -4,6 +4,7 @@ title: Extracción estándar
 parent: Wild
 grand_parent: Usos
 nav_order: 3
+description: "Protocolo base de extracción de Wild: relación entre producto y agua, cocción, reducción y decantación del concentrado."
 ---
 
 # Extracción estándar — Quercus Flumen

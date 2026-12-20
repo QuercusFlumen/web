@@ -4,6 +4,7 @@ title: Transformación microbiológica
 parent: Microbiología
 grand_parent: Ciencia
 nav_order: 5
+description: "La actividad microbiana en la transformación de las hojas y su relación con el oxígeno, la evolución orgánica y el comportamiento posterior del agua."
 ---
 
 # Transformación microbiológica — Quercus Flumen

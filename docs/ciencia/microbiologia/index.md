@@ -5,6 +5,7 @@ parent: Ciencia
 grand_parent: Documentación
 nav_order: 3
 has_children: true
+description: "Documentación sobre microbiología forestal y acuática, biofilm, transformación orgánica, oxigenación y equilibrio biológico."
 ---
 
 # Microbiología — Quercus Flumen

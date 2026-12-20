@@ -4,6 +4,7 @@ title: DOM, DOC y CDOM
 parent: Agua
 grand_parent: Ciencia
 nav_order: 2
+description: "Qué son DOM, DOC y CDOM y cómo se relacionan con el origen vegetal de la materia orgánica, la coloración y la microbiología acuática."
 ---
 
 # DOM, DOC y CDOM — Quercus Flumen

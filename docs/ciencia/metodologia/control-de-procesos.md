@@ -4,6 +4,7 @@ title: Control de procesos
 parent: Metodología
 grand_parent: Ciencia
 nav_order: 3
+description: "Control de humedad, temperatura, oxigenación y estabilización durante la transformación de las hojas y su preparación para la extracción."
 ---
 
 # Control de procesos — Quercus Flumen

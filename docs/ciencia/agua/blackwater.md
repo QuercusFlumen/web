@@ -4,6 +4,7 @@ title: Blackwater
 parent: Agua
 grand_parent: Ciencia
 nav_order: 1
+description: "Interpretación científica de los sistemas blackwater más allá del color: materia orgánica, DOM, dinámica del agua y límites de su aplicación al acuario."
 ---
 
 # Blackwater — Quercus Flumen

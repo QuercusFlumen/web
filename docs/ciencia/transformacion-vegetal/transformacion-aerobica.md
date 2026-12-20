@@ -4,6 +4,7 @@ title: Transformación aeróbica
 parent: Transformación vegetal
 grand_parent: Ciencia
 nav_order: 7
+description: "Observaciones sobre la influencia del oxígeno y la humedad en la transformación aeróbica de las hojas y su comportamiento extractivo."
 ---
 
 # Transformación aeróbica — Quercus Flumen

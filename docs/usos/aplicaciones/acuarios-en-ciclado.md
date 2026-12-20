@@ -4,6 +4,7 @@ title: Acuarios en ciclado
 parent: Aplicaciones
 grand_parent: Usos
 nav_order: 4
+description: "Observaciones sobre la incorporación de materia orgánica en acuarios en ciclado, su maduración inicial y la importancia de la prudencia."
 ---
 
 # Acuarios en ciclado — Quercus Flumen

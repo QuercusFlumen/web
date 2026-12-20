@@ -4,6 +4,7 @@ title: Decantación
 parent: Extracción
 grand_parent: Ciencia
 nav_order: 4
+description: "Decantación como separación natural del extracto vegetal: influencia de las fases de hoja, la granulometría, el reposo y el filtrado."
 ---
 
 # Decantación — Quercus Flumen

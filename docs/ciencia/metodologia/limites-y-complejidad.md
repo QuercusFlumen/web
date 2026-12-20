@@ -4,6 +4,7 @@ title: Límites y complejidad
 parent: Metodología
 grand_parent: Ciencia
 nav_order: 6
+description: "Los límites de la interpretación de sistemas orgánicos dinámicos y no lineales, y el papel de la observación en una metodología abierta."
 ---
 
 # Límites y complejidad — Quercus Flumen

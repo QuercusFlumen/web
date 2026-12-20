@@ -4,6 +4,7 @@ title: Congelación
 parent: Wild
 grand_parent: Usos
 nav_order: 6
+description: "Documentación práctica sobre congelación del extracto Wild, conservación en cubiteras y observaciones sobre su comportamiento posterior."
 ---
 
 # Congelación — Quercus Flumen

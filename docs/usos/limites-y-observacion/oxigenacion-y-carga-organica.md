@@ -4,6 +4,7 @@ title: Oxigenación y carga orgánica
 parent: Límites y observación
 grand_parent: Usos
 nav_order: 2
+description: "Consideraciones sobre oxigenación, carga orgánica, degradación vegetal y posibles desequilibrios del biotopo en sistemas naturalistas."
 ---
 
 # Oxigenación y carga orgánica — Quercus Flumen

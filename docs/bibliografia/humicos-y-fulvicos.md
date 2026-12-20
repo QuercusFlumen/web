@@ -3,6 +3,7 @@ layout: default
 title: Sustancias húmicas y fúlvicas
 parent: Bibliografía
 nav_order: 8
+description: "Referencias sobre humificación, sustancias húmicas y fúlvicas y su papel en la transformación de materia orgánica y el comportamiento del agua."
 ---
 
 # SUSTANCIAS HÚMICAS Y FÚLVICAS  

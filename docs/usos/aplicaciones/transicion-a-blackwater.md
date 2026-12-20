@@ -4,6 +4,7 @@ title: Transición a blackwater
 parent: Aplicaciones
 grand_parent: Usos
 nav_order: 1
+description: "Orientaciones para interpretar una transición gradual a un sistema blackwater, considerando la respuesta del agua y la estabilidad del acuario."
 ---
 
 # Transición a blackwater — Quercus Flumen

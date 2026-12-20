@@ -4,6 +4,7 @@ title: Biofilm
 parent: Microbiología
 grand_parent: Fauna y flora
 nav_order: 1
+description: "Biofilm visible e invisible en superficies del acuario, su relación con las hojas, el pastoreo de gambas y la maduración del sistema."
 ---
 
 # Biofilm — Quercus Flumen

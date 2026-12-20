@@ -3,6 +3,7 @@ layout: default
 title: Cookies
 nav_exclude: true
 permalink: /legal/cookies/
+description: "Política de cookies de Quercus Flumen: uso de cookies técnicas, servicios de terceros y opciones de gestión en el navegador."
 ---
 # POLÍTICA DE COOKIES
 

@@ -4,6 +4,7 @@ title: Preparación del extracto
 parent: Wild
 grand_parent: Usos
 nav_order: 2
+description: "Fundamento práctico de la preparación del extracto Wild, desde la interacción con el agua hasta la reducción, concentración y decantación."
 ---
 
 # Preparación del extracto — Quercus Flumen

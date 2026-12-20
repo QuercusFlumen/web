@@ -4,6 +4,7 @@ title: Microbiología forestal
 parent: Microbiología
 grand_parent: Ciencia
 nav_order: 1
+description: "Humedad, suelo y actividad microbiana en el bosque, y sus vínculos con la transformación orgánica de las hojas y el agua."
 ---
 
 # Microbiología forestal — Quercus Flumen

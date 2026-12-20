@@ -4,6 +4,7 @@ title: Microbiología y agua
 parent: Microbiología
 grand_parent: Ciencia
 nav_order: 3
+description: "Relación entre microorganismos, materia orgánica, oxígeno y evolución de la estabilidad del agua y los extractos vegetales."
 ---
 
 # Microbiología y agua — Quercus Flumen

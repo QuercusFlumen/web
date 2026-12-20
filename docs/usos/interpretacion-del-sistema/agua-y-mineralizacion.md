@@ -4,6 +4,7 @@ title: Agua y mineralización
 parent: Interpretación del sistema
 grand_parent: Usos
 nav_order: 2
+description: "Observaciones del comportamiento del extracto Wild en aguas blandas y mineralizadas, y cómo la composición del agua condiciona su respuesta."
 ---
 
 # Agua y mineralización — Quercus Flumen

@@ -3,6 +3,7 @@ layout: default
 title: Óptica del agua
 parent: Bibliografía
 nav_order: 9
+description: "Bibliografía sobre luz, absorción, CDOM, turbidez y percepción visual del agua en sistemas ricos en materia orgánica."
 ---
 
 # ÓPTICA DEL AGUA  

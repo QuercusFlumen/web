@@ -3,6 +3,7 @@ layout: default
 title: Privacidad
 nav_exclude: true
 permalink: /legal/privacidad/
+description: "Política de privacidad de Quercus Flumen: datos facilitados por correo electrónico, finalidad, conservación y solicitudes relacionadas con su tratamiento."
 ---
 # POLÍTICA DE PRIVACIDAD
 

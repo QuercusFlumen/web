@@ -4,6 +4,7 @@ title: Dosificación
 parent: Usos
 nav_order: 2
 has_children: true
+description: "Documentación sobre interpretación de la dosificación de Wild, intensidad de aporte orgánico, parámetros del agua y respuesta del biotopo."
 ---
 
 # Dosificación — Quercus Flumen

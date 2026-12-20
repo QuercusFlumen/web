@@ -3,6 +3,7 @@ layout: default
 title: Microbiología
 parent: Bibliografía
 nav_order: 6
+description: "Referencias sobre actividad microbiana, degradación de restos vegetales, biofilms y transformación de la materia orgánica en bosque y agua."
 ---
 
 # MICROBIOLOGÍA  

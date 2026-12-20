@@ -4,6 +4,7 @@ title: Bosque y blackwater
 parent: Bosque
 grand_parent: Ciencia
 nav_order: 6
+description: "Relación entre el ciclo de la materia vegetal forestal, la evolución orgánica del agua y la interpretación de los ecosistemas blackwater."
 ---
 
 # Bosque y blackwater — Quercus Flumen

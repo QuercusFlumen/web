@@ -4,6 +4,7 @@ title: Límites y observación
 parent: Usos
 nav_order: 5
 has_children: true
+description: "Límites y criterios de observación al trabajar con aportes orgánicos: estabilidad, oxigenación, conductividad, pH y capacidad tampón."
 ---
 
 # Límites y observación — Quercus Flumen

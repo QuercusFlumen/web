@@ -4,6 +4,7 @@ title: Peces blackwater
 parent: Peces
 grand_parent: Fauna y flora
 nav_order: 1
+description: "Contexto natural de discos, altums, bettas, Apistogramma y gouramis asociados a aguas negras, hojarasca y refugios forestales."
 ---
 
 # Peces blackwater — Quercus Flumen

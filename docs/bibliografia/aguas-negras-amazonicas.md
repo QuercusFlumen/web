@@ -3,6 +3,7 @@ layout: default
 title: Aguas negras amazónicas
 parent: Bibliografía
 nav_order: 11
+description: "Referencias sobre aguas negras amazónicas, bosques inundables, materia orgánica disuelta y dinámica ecológica de los sistemas blackwater."
 ---
 
 # AGUAS NEGRAS AMAZÓNICAS  

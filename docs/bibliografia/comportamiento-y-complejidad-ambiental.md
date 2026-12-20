@@ -3,6 +3,7 @@ layout: default
 title: Comportamiento y complejidad ambiental
 parent: Bibliografía
 nav_order: 10
+description: "Bibliografía sobre refugios, complejidad ambiental, territorialidad y relaciones entre los organismos acuáticos y la estructura de su hábitat."
 ---
 
 # Comportamiento y complejidad ambiental

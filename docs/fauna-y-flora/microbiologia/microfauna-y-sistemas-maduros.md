@@ -4,6 +4,7 @@ title: Microfauna y sistemas maduros
 parent: Microbiología
 grand_parent: Fauna y flora
 nav_order: 3
+description: "Microfauna de superficies activas, comportamiento bentónico y relaciones con gambas y peces durante la maduración de sistemas naturalistas."
 ---
 
 # Microfauna y sistemas maduros — Quercus Flumen

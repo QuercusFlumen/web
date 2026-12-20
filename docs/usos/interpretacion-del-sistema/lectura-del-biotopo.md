@@ -4,6 +4,7 @@ title: Lectura del biotopo
 parent: Interpretación del sistema
 grand_parent: Usos
 nav_order: 1
+description: "Observación del acuario como sistema dinámico: comportamiento del agua, maduración, parámetros y cambios más allá de la coloración."
 ---
 
 # Lectura del biotopo — Quercus Flumen

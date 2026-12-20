@@ -4,6 +4,7 @@ title: Sistemas naturalistas
 parent: Aplicaciones
 grand_parent: Usos
 nav_order: 2
+description: "Uso de Wild como herramienta de observación de acuarios naturalistas, con atención a la materia vegetal, la evolución del agua y el biotopo."
 ---
 
 # Sistemas naturalistas — Quercus Flumen

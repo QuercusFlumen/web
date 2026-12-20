@@ -4,6 +4,7 @@ title: Luz, coloración y DOM
 parent: Plantas
 grand_parent: Fauna y flora
 nav_order: 2
+description: "Cómo se relacionan la materia orgánica disuelta, las sombras y la coloración del agua con la luz disponible para las plantas acuáticas."
 ---
 
 # Luz, coloración y DOM — Quercus Flumen

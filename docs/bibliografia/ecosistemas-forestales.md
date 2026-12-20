@@ -3,6 +3,7 @@ layout: default
 title: Ecosistemas forestales
 parent: Bibliografía
 nav_order: 10
+description: "Referencias sobre la complejidad, resiliencia y evolución de los ecosistemas forestales y la interacción entre vegetación, suelo y agua."
 ---
 
 # ECOSISTEMAS FORESTALES  

@@ -4,6 +4,7 @@ title: Decantación y filtrado
 parent: Wild
 grand_parent: Usos
 nav_order: 4
+description: "Documentación técnica de decantación y filtrado de Wild, diferencias entre suspensión y fracción sólida y criterios de observación."
 ---
 
 # Decantación y filtrado — Quercus Flumen

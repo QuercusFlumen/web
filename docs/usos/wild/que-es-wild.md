@@ -4,6 +4,7 @@ title: ¿Qué es Wild?
 parent: Wild
 grand_parent: Usos
 nav_order: 1
+description: "Descripción técnica de Wild como concentrado botánico forestal seco y molido, desarrollado a partir de distintos perfiles de transformación de la hoja."
 ---
 
 # ¿Qué es Wild? — Quercus Flumen

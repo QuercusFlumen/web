@@ -4,6 +4,7 @@ title: Extracción y estabilidad
 parent: Extracción
 grand_parent: Ciencia
 nav_order: 7
+description: "Observaciones sobre la evolución de los extractos, su granulometría, actividad microbiológica y estabilidad dinámica tras la preparación."
 ---
 
 # Extracción y estabilidad — Quercus Flumen

@@ -3,6 +3,7 @@ layout: default
 title: Contaminación ambiental
 parent: Bibliografía
 nav_order: 13
+description: "Referencias sobre deposición atmosférica, contaminación del suelo, metales pesados y su relación con la transformación vegetal forestal."
 ---
 
 # CONTAMINACIÓN AMBIENTAL  

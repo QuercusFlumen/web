@@ -4,6 +4,7 @@ title: Plantas
 parent: Fauna y flora
 nav_order: 3
 has_children: true
+description: "Plantas de acuarios naturalistas y blackwater: luz filtrada, materia orgánica disuelta, epífitas, flotantes y estructura ecológica."
 ---
 
 # Plantas — Quercus Flumen

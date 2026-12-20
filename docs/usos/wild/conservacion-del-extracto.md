@@ -4,6 +4,7 @@ title: Conservación del extracto
 parent: Wild
 grand_parent: Usos
 nav_order: 5
+description: "Conservación del extracto Wild tras su preparación: decantación, fracción sólida, congelación y observación de su evolución."
 ---
 
 # Conservación del extracto — Quercus Flumen

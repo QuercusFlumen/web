@@ -4,6 +4,7 @@ title: Conductividad y TDS
 parent: Límites y observación
 grand_parent: Usos
 nav_order: 4
+description: "Interpretación de conductividad y TDS en presencia de extractos vegetales, sin equiparar el color o la carga soluble con la complejidad del biotopo."
 ---
 
 # Conductividad y TDS — Quercus Flumen

@@ -4,6 +4,7 @@ title: Fundamentos de extracción
 parent: Extracción
 grand_parent: Ciencia
 nav_order: 1
+description: "Fundamentos de extracción botánica acuosa: interacción entre materia vegetal, superficie de contacto, agua, temperatura y fases de transformación."
 ---
 
 # Fundamentos de extracción — Quercus Flumen

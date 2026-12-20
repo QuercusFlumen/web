@@ -4,6 +4,7 @@ title: Aplicaciones
 parent: Usos
 nav_order: 3
 has_children: true
+description: "Contextos de utilización de Wild: sistemas naturalistas, cambios de agua, transición a blackwater, maduración y otros escenarios de observación."
 ---
 
 # Aplicaciones — Quercus Flumen

@@ -5,6 +5,7 @@ parent: Ciencia
 grand_parent: Documentación
 nav_order: 1
 has_children: true
+description: "Documentación científica sobre química del agua, taninos, DOM, extracción vegetal y comportamiento de los sistemas blackwater."
 ---
 
 # Agua — Quercus Flumen

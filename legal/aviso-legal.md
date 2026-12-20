@@ -3,6 +3,7 @@ layout: default
 title: Aviso legal
 nav_exclude: true
 permalink: /legal/aviso-legal/
+description: "Aviso legal de Quercus Flumen: titularidad del sitio, finalidad informativa, condiciones de uso, propiedad intelectual y datos de contacto."
 ---
 
 # AVISO LEGAL

@@ -4,6 +4,7 @@ title: Materia orgánica y sustrato
 parent: Plantas
 grand_parent: Fauna y flora
 nav_order: 3
+description: "Detrito vegetal, raíces, bentos y microorganismos en sustratos naturalistas, con atención a las zonas anaeróbicas y sus límites ecológicos."
 ---
 
 # Materia orgánica y sustrato — Quercus Flumen

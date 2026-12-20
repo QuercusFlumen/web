@@ -4,6 +4,7 @@ title: Bibliografía
 parent: Documentación
 nav_order: 90
 has_children: true
+description: "Biblioteca de referencias de Quercus Flumen sobre limnología, materia orgánica, microbiología, ecosistemas forestales y ecología acuática."
 ---
 
 # Bibliografía — Quercus Flumen

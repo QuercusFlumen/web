@@ -4,6 +4,7 @@ title: Observación forestal
 parent: Bosque
 grand_parent: Ciencia
 nav_order: 5
+description: "El papel de la observación prolongada del robledal, la comparación de pequeñas diferencias y la repetición en la metodología de Quercus Flumen."
 ---
 
 # Observación forestal — Quercus Flumen

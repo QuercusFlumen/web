@@ -4,6 +4,7 @@ title: Experimentación
 parent: Metodología
 grand_parent: Ciencia
 nav_order: 4
+description: "Origen experimental de Wild y metodología de prueba, comparación y repetición aplicada a fases vegetales, temperatura, molienda y extracción."
 ---
 
 # Experimentación — Quercus Flumen

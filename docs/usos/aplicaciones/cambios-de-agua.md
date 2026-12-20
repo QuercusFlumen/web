@@ -4,6 +4,7 @@ title: Cambios de agua
 parent: Aplicaciones
 grand_parent: Usos
 nav_order: 3
+description: "Consideraciones sobre la renovación del agua, la mineralización y la respuesta progresiva del biotopo cuando se utiliza extracto Wild."
 ---
 
 # Cambios de agua — Quercus Flumen

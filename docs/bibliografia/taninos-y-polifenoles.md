@@ -3,6 +3,7 @@ layout: default
 title: Taninos y polifenoles
 parent: Bibliografía
 nav_order: 7
+description: "Referencias sobre taninos, polifenoles, coloración del agua y cambios de los compuestos fenólicos durante la transformación vegetal."
 ---
 
 # TANINOS Y POLIFENOLES  

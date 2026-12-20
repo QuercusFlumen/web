@@ -3,6 +3,7 @@ layout: default
 title: Transformación vegetal
 parent: Bibliografía
 nav_order: 5
+description: "Bibliografía sobre descomposición de hojarasca, humificación, actividad microbiana y transformación natural de la materia vegetal en el bosque."
 ---
 
 # TRANSFORMACIÓN VEGETAL  

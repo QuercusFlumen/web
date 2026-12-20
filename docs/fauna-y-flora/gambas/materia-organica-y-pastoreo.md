@@ -4,6 +4,7 @@ title: Materia orgánica y pastoreo
 parent: Gambas
 grand_parent: Fauna y flora
 nav_order: 2
+description: "Hojarasca, microvida y partículas orgánicas en el comportamiento de pastoreo y filtración de gambas dentro de sistemas acuáticos maduros."
 ---
 
 # Materia orgánica y pastoreo — Quercus Flumen

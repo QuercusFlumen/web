@@ -4,6 +4,7 @@ title: Degradación vegetal
 parent: Transformación vegetal
 grand_parent: Ciencia
 nav_order: 4
+description: "Fragmentación, pérdida estructural y actividad microbiológica durante la degradación vegetal, y su relación con el agua y la extracción."
 ---
 
 # Degradación vegetal — Quercus Flumen

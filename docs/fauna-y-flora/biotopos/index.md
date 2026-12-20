@@ -4,6 +4,7 @@ title: Biotopos
 parent: Fauna y flora
 nav_order: 5
 has_children: true
+description: "Interpretación ecológica de biotopos blackwater, arroyos forestales, aguas blandas, hojarasca, sombras y refugios en ambientes acuáticos."
 ---
 
 # Biotopos — Quercus Flumen

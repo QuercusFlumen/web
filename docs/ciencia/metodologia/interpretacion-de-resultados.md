@@ -4,6 +4,7 @@ title: Interpretación de resultados
 parent: Metodología
 grand_parent: Ciencia
 nav_order: 5
+description: "Cómo interpretar las observaciones de Wild atendiendo al contexto, las diferencias entre fases, el tiempo y los límites de la evidencia."
 ---
 
 # Interpretación de resultados — Quercus Flumen

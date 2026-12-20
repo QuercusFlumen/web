@@ -5,6 +5,7 @@ parent: Usos
 grand_parent: Documentación
 nav_order: 1
 has_children: true
+description: "Documentación técnica de Wild como herramienta botánica: preparación del extracto, conservación, decantación y criterios de observación."
 ---
 
 # Wild

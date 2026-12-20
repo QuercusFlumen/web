@@ -4,6 +4,7 @@ title: Gambas y biofilm
 parent: Gambas
 grand_parent: Fauna y flora
 nav_order: 1
+description: "Biofilm, hojas, madera y musgos como superficies colonizadas vinculadas al comportamiento de pastoreo de las gambas en acuarios naturalistas."
 ---
 
 # Gambas y biofilm — Quercus Flumen

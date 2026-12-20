@@ -4,6 +4,7 @@ title: pH y capacidad tampón
 parent: Límites y observación
 grand_parent: Usos
 nav_order: 3
+description: "Lectura del pH y la capacidad tampón en aguas blandas, evitando confundir acidez con estabilidad o atribuir una respuesta única al extracto."
 ---
 
 # pH y capacidad tampón — Quercus Flumen

@@ -4,6 +4,7 @@ title: Granulometría
 parent: Extracción
 grand_parent: Ciencia
 nav_order: 2
+description: "El tamaño de las partículas y la superficie de contacto en la extracción de hojas, su suspensión, decantación y comportamiento visual."
 ---
 
 # Granulometría — Quercus Flumen

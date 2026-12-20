@@ -4,6 +4,7 @@ title: Ciencia
 parent: Documentación
 nav_order: 1
 has_children: true
+description: "Base científica de Quercus Flumen: observación forestal, transformación de hojas, química del agua, microbiología, extracción y metodología."
 ---
 
 # Ciencia — Quercus Flumen

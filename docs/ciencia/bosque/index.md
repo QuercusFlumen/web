@@ -5,6 +5,7 @@ parent: Ciencia
 grand_parent: Documentación
 nav_order: 5
 has_children: true
+description: "Documentación sobre el robledal de El Casarito, la observación forestal y los vínculos entre suelo, hojas, clima y agua."
 ---
 
 # Bosque — Quercus Flumen

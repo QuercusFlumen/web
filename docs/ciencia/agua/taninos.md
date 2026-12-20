@@ -4,6 +4,7 @@ title: Taninos
 parent: Agua
 grand_parent: Ciencia
 nav_order: 5
+description: "Taninos de origen vegetal, cambios asociados a la transformación de las hojas y relación entre extracción, coloración y materia orgánica."
 ---
 
 # Taninos — Quercus Flumen

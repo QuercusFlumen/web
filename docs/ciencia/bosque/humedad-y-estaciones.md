@@ -4,6 +4,7 @@ title: Humedad y estaciones
 parent: Bosque
 grand_parent: Ciencia
 nav_order: 3
+description: "Cómo la humedad, la estacionalidad y el suelo intervienen en la evolución de la hojarasca y su actividad microbiológica."
 ---
 
 # Humedad y estaciones — Quercus Flumen
