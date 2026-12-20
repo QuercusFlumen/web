@@ -228,3 +228,7 @@ La intención es desarrollar:
 - [Conductividad](../../ciencia/agua/conductividad.md)
 - [pH y acidez](../../ciencia/agua/ph-y-acidez.md)
 - [Microbiología y agua](../../ciencia/microbiologia/microbiologia-y-agua.md)
+
+
+- [Starter Pack: dosificación orientativa](/starter-pack/dosificacion/)
+- [Índice de usos](/docs/usos/)

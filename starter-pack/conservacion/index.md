@@ -137,3 +137,6 @@ preservar lo mejor posible:
 → [Uso en el acuario](../uso-en-el-acuario/)
 
 → [Preguntas frecuentes](../preguntas-frecuentes/)
+
+
+- [Documentación científica: conservación y estabilidad del extracto](/docs/ciencia/extraccion/conservacion/)

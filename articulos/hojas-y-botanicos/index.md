@@ -162,3 +162,8 @@ Próximamente:
 - Biofilm sobre hojas y botánicos
 - Tiempo y descomposición ecológica
 - Materia vegetal y estabilidad ambiental
+
+
+## Documentación relacionada
+
+- [Procesos y fases de transformación vegetal](/docs/ciencia/transformacion-vegetal/)

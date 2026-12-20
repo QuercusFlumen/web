@@ -186,3 +186,8 @@ Próximamente:
 - Paisaje, agua y microbiología
 - Materia vegetal acumulada en sistemas acuáticos
 - Tiempo y evolución del ecosistema
+
+
+## Documentación relacionada
+
+- [Documentación sobre biotopos forestales](/docs/fauna-y-flora/biotopos/)

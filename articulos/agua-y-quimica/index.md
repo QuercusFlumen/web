@@ -170,3 +170,8 @@ Próximamente:
 - Aguas pobres en minerales
 - Acidez natural y materia vegetal
 - El agua como sistema dinámico
+
+
+## Documentación relacionada
+
+- [Documentación científica sobre química del agua](/docs/ciencia/agua/)

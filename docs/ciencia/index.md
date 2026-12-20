@@ -172,3 +172,10 @@ Parte de los conceptos tratados en esta sección se apoyan en bibliografía rela
 - y sistemas acuáticos naturales.
 
 → [Bibliografía](/docs/bibliografia/)
+
+
+## Consultas relacionadas
+
+- [Volver a Documentación](/docs/)
+- [Investigación y metodología del proyecto](/quercus-flumen/science/)
+- [Artículos divulgativos](/articulos/)

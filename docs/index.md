@@ -49,6 +49,14 @@ Y gran parte del aprendizaje se desarrollaba mediante:
 
 ---
 
+## Consultar la documentación pública
+
+- [Ciencia — fundamentos y metodología](/docs/ciencia/)
+- [Fauna y flora — ecología de los sistemas acuáticos](/docs/fauna-y-flora/)
+- [Usos — documentación técnica](/docs/usos/)
+- [Bibliografía — referencias científicas](/docs/bibliografia/)
+- [Artículos divulgativos y guías de acuariofilia](/articulos/)
+
 ## UNA BASE DOCUMENTAL REAL
 
 Con el paso del tiempo,

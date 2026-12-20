@@ -209,3 +209,8 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 - [Agua](../agua/)
 - [Blackwater](../agua/blackwater.md)
 - [DOM, DOC y CDOM](../agua/dom.md)
+
+
+- [Artículos de ecología](/articulos/ecologia/)
+
+- [Volver al índice de Ciencia](/docs/ciencia/)

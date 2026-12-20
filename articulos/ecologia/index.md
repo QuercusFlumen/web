@@ -143,3 +143,8 @@ En esta sección encontrarás artículos relacionados con:
 - [El agua también transporta bosque](/articulos/observacion/el-agua-tambien-transporta-bosque/)
 - [Los ecosistemas no maduran en días](/articulos/observacion/los-ecosistemas-no-maduran-en-dias/)
 - [Qué ocurre cuando una hoja entra en el agua](/articulos/hojas-y-botanicos/que-ocurre-cuando-una-hoja-entra-en-el-agua/)
+
+
+## Documentación relacionada
+
+- [Documentación sobre el bosque](/docs/ciencia/bosque/)

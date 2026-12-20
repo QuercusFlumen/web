@@ -140,3 +140,8 @@ La intención es documentar relaciones observadas durante años de trabajo exper
 - [DOM, DOC y CDOM](../agua/dom.md)
 - [Microbiología](../microbiologia/)
 - [Bosque](../bosque/)
+
+
+- [Artículos sobre hojas y botánicos](/articulos/hojas-y-botanicos/)
+
+- [Volver al índice de Ciencia](/docs/ciencia/)

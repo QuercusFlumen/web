@@ -264,3 +264,7 @@ La intención es ofrecer:
 - [Transformación vegetal](../ciencia/transformacion-vegetal/)
 - [Extracción](../ciencia/extraccion/)
 - [Bibliografía](../bibliografia/index.md)
+
+
+- [Volver a Documentación](/docs/)
+- [Starter Pack: guía práctica](/starter-pack/)

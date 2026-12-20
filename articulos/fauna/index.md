@@ -183,3 +183,8 @@ Próximamente:
 - Microfauna en sistemas naturalistas
 - Biofilm y cadenas alimentarias
 - Complejidad ambiental y estabilidad biológica
+
+
+## Documentación relacionada
+
+- [Documentación sobre fauna y flora](/docs/fauna-y-flora/)

@@ -201,3 +201,7 @@ La intención es:
 - ecológicamente conectada,
 - y conceptualmente sólida
 para interpretar sistemas acuáticos naturalistas desde una perspectiva observacional y evolutiva.
+
+
+- [Volver a Documentación](/docs/)
+- [Biblioteca de artículos con referencias científicas](/articulos/)

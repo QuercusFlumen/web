@@ -170,3 +170,8 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 - [Blackwater](../agua/blackwater.md)
 - [DOM, DOC y CDOM](../agua/dom.md)
 - [Bosque](../bosque/)
+
+
+- [Artículos sobre microbiología](/articulos/microbiologia/)
+
+- [Volver al índice de Ciencia](/docs/ciencia/)

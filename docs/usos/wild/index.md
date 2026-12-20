@@ -96,6 +96,16 @@ dentro del sistema acuático.
 
 ---
 
+## Documentos de esta sección
+
+- [Qué es Wild](/docs/usos/wild/que-es-wild/)
+- [Preparación del extracto](/docs/usos/wild/preparacion-del-extracto/)
+- [Extracción estándar](/docs/usos/wild/extraccion-estandar/)
+- [Decantación y filtrado](/docs/usos/wild/decantacion-y-filtrado/)
+- [Conservación del extracto](/docs/usos/wild/conservacion-del-extracto/)
+- [Congelación](/docs/usos/wild/congelacion/)
+- [Fracción sólida residual](/docs/usos/wild/fraccion-solida-residual/)
+
 ## Relacionado
 
 - [Wild](/wild/)
@@ -103,3 +113,6 @@ dentro del sistema acuático.
 - [Extracción fresca](/starter-pack/preparacion/)
 - [Sistema de fases](/wild/transformacion-y-fases/)
 - [Blackwater](/quercus-flumen/blackwater/)
+
+
+- [Volver al índice de Usos](/docs/usos/)

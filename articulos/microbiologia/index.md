@@ -189,3 +189,8 @@ Próximamente:
 - Biofilm y cadenas tróficas
 - Sedimento vivo en sistemas forestales
 - Tiempo y maduración biológica
+
+
+## Documentación relacionada
+
+- [Fundamentos de microbiología forestal y acuática](/docs/ciencia/microbiologia/)

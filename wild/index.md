@@ -220,6 +220,11 @@ Observación, botánicos, estabilidad y evolución progresiva del producto dentr
 
 ---
 
+### WILD SCIENCE
+
+- [Consultar el fundamento científico de Wild](/wild/science/)
+- [Estabilidad y complejidad orgánica: observaciones y límites](/wild/estabilidad-y-complejidad-organica/)
+
 ## CONTINUIDAD
 
 Wild continúa evolucionando constantemente.

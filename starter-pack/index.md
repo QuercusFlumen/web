@@ -294,3 +294,10 @@ Y permite que Wild evolucione progresivamente junto a tu acuario.
 <br>
 
 Starter Pack existe precisamente para facilitar ese primer paso.
+
+
+## Para profundizar
+
+- [Documentación técnica sobre Wild](/docs/usos/wild/)
+- [Criterios de observación y límites de uso](/docs/usos/limites-y-observacion/)
+- [Fundamentos científicos de Wild](/wild/science/)

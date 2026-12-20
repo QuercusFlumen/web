@@ -191,3 +191,6 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 - [Concentración del extracto](concentracion-del-extracto.md)
 - [Estabilidad del extracto](../agua/estabilidad-del-extracto.md)
 - [Microbiología y agua](../microbiologia/microbiologia-y-agua.md)
+
+
+- [Starter Pack: instrucciones de conservación](/starter-pack/conservacion/)

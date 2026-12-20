@@ -211,3 +211,8 @@ Esta sección continúa evolucionando constantemente mediante:
 
 Porque parte importante de Quercus Flumen consiste precisamente en:
 seguir aprendiendo del bosque antes de intentar simplificarlo.
+
+
+## Documentación relacionada
+
+- [Metodología y límites de la observación](/docs/ciencia/metodologia/)

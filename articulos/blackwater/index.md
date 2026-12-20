@@ -131,3 +131,8 @@ Próximamente:
 - Conductividad y aguas pobres en minerales
 - El bosque dentro del agua
 - Tiempo y estabilidad ecológica
+
+
+## Documentación relacionada
+
+- [Interpretación científica de las aguas negras](/docs/ciencia/agua/blackwater/)

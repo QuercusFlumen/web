@@ -77,6 +77,10 @@ Puedes empezar por una pregunta concreta, explorar una sección temática o segu
 
 [Explorar observación](/articulos/observacion/)
 
+### Ecología estructural: observación del robledal
+
+- [Explorar ecología estructural](/articulos/ecologia-estructural/)
+
 ## Empieza por una pregunta
 
 Si buscas una respuesta concreta, estas lecturas ofrecen un buen punto de entrada:
@@ -122,3 +126,10 @@ Quercus Flumen nació de la inquietud por observar y comprender los procesos que
 Los artículos son recursos informativos independientes. No sustituyen la evaluación específica de un ecosistema, una especie o un acuario, ni convierten una observación particular en una regla universal.
 
 **Bosque · Respeto · Inquietud.**
+
+
+## Profundizar en la documentación
+
+- [Fundamentos científicos](/docs/ciencia/)
+- [Bibliografía temática](/docs/bibliografia/)
+- [Investigación y metodología del proyecto](/quercus-flumen/science/)

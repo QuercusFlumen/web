@@ -377,3 +377,7 @@ Interpretación ecológica de sistemas forestales, blackwater y dinámicas natur
 - [Uso intensivo](../usos/aplicaciones/uso-intensivo.md)
 - [Oxigenación y carga orgánica](../usos/limites-y-observacion/oxigenacion-y-carga-organica.md)
 - [Fracción sólida residual](../usos/wild/fraccion-solida-residual.md)
+
+
+- [Volver a Documentación](/docs/)
+- [Artículos sobre fauna](/articulos/fauna/)

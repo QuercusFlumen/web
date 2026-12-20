@@ -319,3 +319,8 @@ La intención es desarrollar:
 - [Gambas y biofilm](../gambas/gambas-y-biofilm.md)
 - [Plantas en sistemas blackwater](../plantas/plantas-en-sistemas-blackwater.md)
 - [Sistemas naturalistas](../../usos/aplicaciones/sistemas-naturalistas.md)
+
+
+- [Artículos sobre ecosistemas y biotopos](/articulos/ecosistemas-y-biotopos/)
+
+- [Volver al índice de Fauna y flora](/docs/fauna-y-flora/)

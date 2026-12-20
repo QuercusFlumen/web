@@ -247,3 +247,8 @@ La intención es documentar un proceso real de observación, experimentación y 
 - [Extracción](../extraccion/)
 - [Microbiología](../microbiologia/)
 - [Bibliografía](/docs/bibliografia/)
+
+
+- [Artículos de ecología estructural](/articulos/ecologia-estructural/)
+
+- [Volver al índice de Ciencia](/docs/ciencia/)

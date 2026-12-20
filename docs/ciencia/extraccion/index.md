@@ -166,3 +166,8 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 - [Microbiología](../microbiologia/)
 - [Blackwater](../agua/blackwater.md)
 - [DOM, DOC y CDOM](../agua/dom.md)
+
+
+- [Artículos de química y extracción](/articulos/agua-y-quimica/)
+
+- [Volver al índice de Ciencia](/docs/ciencia/)

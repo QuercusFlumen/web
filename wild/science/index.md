@@ -256,3 +256,12 @@ Las referencias siguientes sustentan mecanismos y antecedentes; **ninguna consti
 ---
 
 *Wild Science es un documento de fundamento y trazabilidad científica en evolución. La investigación citada describe mecanismos, métodos y antecedentes publicados. Las afirmaciones sobre la composición cuantitativa, el rendimiento comparativo o los efectos biológicos específicos de Wild requieren datos obtenidos sobre el producto en condiciones definidas. La selección de materiales, sus proporciones y los procedimientos propios de formulación pertenecen al conocimiento técnico de Quercus Flumen.*
+
+
+## Documentación complementaria
+
+- [Investigación y metodología de Quercus Flumen](/quercus-flumen/science/)
+- [Documentación científica sobre extracción](/docs/ciencia/extraccion/)
+- [Selección de fases vegetales](/docs/ciencia/transformacion-vegetal/seleccion-de-fases/)
+- [Interpretación del sistema y límites de uso](/docs/usos/limites-y-observacion/)
+- [Guía práctica de Starter Pack](/starter-pack/)

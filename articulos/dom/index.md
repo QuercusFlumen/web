@@ -151,3 +151,8 @@ Próximamente:
 - Color y complejidad no son equivalentes
 - Carbono orgánico en sistemas forestales
 - La parte invisible del blackwater
+
+
+## Documentación relacionada
+
+- [DOM, DOC y CDOM: fundamentos](/docs/ciencia/agua/dom/)

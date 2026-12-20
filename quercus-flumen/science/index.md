@@ -386,3 +386,11 @@ Las siguientes publicaciones sustentan conceptos y preguntas tratados en esta p�
 ---
 
 *Quercus Flumen Science es un espacio de investigación y conocimiento en evolución. Diferenciamos experiencia directa, evidencia publicada, resultados propios e hipótesis pendientes de contrastar. La investigación científica orienta nuestro desarrollo, pero no sustituye la necesidad de validar experimentalmente las propiedades específicas de nuestros productos.*
+
+
+## Otras rutas de investigación
+
+- [Documentación científica y metodología](/docs/ciencia/)
+- [Bibliografía temática](/docs/bibliografia/)
+- [Ecología estructural](/articulos/ecologia-estructural/)
+- [Wild Science: fundamentos de la formulación](/wild/science/)
