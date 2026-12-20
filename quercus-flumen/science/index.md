@@ -4,6 +4,7 @@ title: Science
 seo_title: "Quercus Flumen Science: investigación forestal"
 parent: Quercus Flumen
 nav_order: 6
+has_children: true
 description: "Investigación científica de Quercus Flumen: observación forestal, ecología, transformación vegetal, materia orgánica acuática, metodología y preguntas abiertas."
 ---
 
@@ -391,6 +392,7 @@ Las siguientes publicaciones sustentan conceptos y preguntas tratados en esta p�
 ## Otras rutas de investigación
 
 - [Documentación científica y metodología](/docs/ciencia/)
+- [Bibliografía científica de Quercus Flumen](/quercus-flumen/science/bibliografia/): selección de publicaciones y obras de referencia organizadas por líneas de conocimiento.
 - [Bibliografía temática](/docs/bibliografia/)
 - [Ecología estructural](/articulos/ecologia-estructural/)
 - [Wild Science: fundamentos de la formulación](/wild/science/)

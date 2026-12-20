@@ -134,5 +134,6 @@ Los artículos son recursos informativos independientes. No sustituyen la evalua
 ## Profundizar en la documentación
 
 - [Fundamentos científicos](/docs/ciencia/)
+- [Bibliografía científica de Quercus Flumen](/quercus-flumen/science/bibliografia/): selección de publicaciones y obras de referencia organizadas por líneas de conocimiento.
 - [Bibliografía temática](/docs/bibliografia/)
 - [Investigación y metodología del proyecto](/quercus-flumen/science/)
