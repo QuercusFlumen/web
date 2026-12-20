@@ -584,6 +584,10 @@ Su interpretación requiere considerar el estado del acuario, la disponibilidad 
 
 ---
 
+Para profundizar en el papel alimentario de las comunidades adheridas, consulta [Gambas de acuario: biofilm, alimentación y maduración](/articulos/acuariofilia/gambas-acuario-biofilm-pastoreo/).
+
+---
+
 ## Referencias científicas
 
 1. Flemming, H.-C., & Wingender, J. (2010). The biofilm matrix. *Nature Reviews Microbiology*, 8, 623–633. https://doi.org/10.1038/nrmicro2415

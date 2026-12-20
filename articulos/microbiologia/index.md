@@ -191,6 +191,10 @@ Próximamente:
 - Tiempo y maduración biológica
 
 
+## Aplicación a la fauna del acuario
+
+[Gambas de acuario: biofilm, alimentación y maduración](/articulos/acuariofilia/gambas-acuario-biofilm-pastoreo/): cómo las comunidades adheridas y la microfauna participan en la alimentación de las gambas y cómo estas modifican a su vez esas comunidades.
+
 ## Documentación relacionada
 
 - [Fundamentos de microbiología forestal y acuática](/docs/ciencia/microbiologia/)

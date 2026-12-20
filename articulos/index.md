@@ -91,6 +91,7 @@ Si buscas una respuesta concreta, estas lecturas ofrecen un buen punto de entrad
 - **¿Qué diferencia hay entre taninos y materia orgánica disuelta?** [Taninos frente a DOM](/articulos/dom/taninos-vs-dom/).
 - **¿Cómo funciona un acuario de aguas negras?** [Guía científica del blackwater](/articulos/acuariofilia/acuario-aguas-negras-blackwater/).
 - **¿Qué hojas se utilizan en acuarios?** [Catappa, roble y otros botánicos](/articulos/acuariofilia/hojas-para-acuarios-catappa-roble-botanicos/).
+- **¿Qué comen las gambas y cómo aprovechan las superficies maduras?** [Gambas de acuario: biofilm, alimentación y maduración](/articulos/acuariofilia/gambas-acuario-biofilm-pastoreo/).
 - **¿Por qué aparece biofilm blanco en raíces y hojas?** [Biofilm en el acuario](/articulos/acuariofilia/biofilm-acuario-bacterias-hongos/).
 - **¿Cómo se adaptan los peces a aguas ácidas y blandas?** [Peces de aguas negras](/articulos/acuariofilia/peces-aguas-negras-adaptacion-bienestar/).
 - **¿Qué ocurre cuando una hoja entra en el agua?** [Transformación de una hoja sumergida](/articulos/hojas-y-botanicos/que-ocurre-cuando-una-hoja-entra-en-el-agua/).

@@ -185,6 +185,10 @@ Próximamente:
 - Complejidad ambiental y estabilidad biológica
 
 
+## Gambas de agua dulce
+
+[Gambas de acuario: biofilm, alimentación y maduración](/articulos/acuariofilia/gambas-acuario-biofilm-pastoreo/): una aproximación científica a su alimentación y a las relaciones entre fauna, superficies colonizadas y recursos del ecosistema.
+
 ## Documentación relacionada
 
 - [Documentación sobre fauna y flora](/docs/fauna-y-flora/)

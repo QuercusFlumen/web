@@ -80,6 +80,10 @@ Las superficies sumergidas albergan comunidades microbianas que intervienen en l
 
 **Para interpretar el biofilm blanco y la descomposición.** Por qué aparecen películas sobre troncos y hojas, cómo participan bacterias y hongos, qué relación existe con el oxígeno y cuándo conviene revisar las condiciones del acuario.
 
+### [Gambas de acuario: biofilm, alimentación y maduración](/articulos/acuariofilia/gambas-acuario-biofilm-pastoreo/)
+
+**Para entender el pastoreo y la maduración del gambario.** Cómo las gambas aprovechan biofilm, hojas, musgos y microfauna, qué distingue a *Neocaridina* y *Caridina* y qué dicen los estudios.
+
 ## Preguntas frecuentes de acuariofilia
 
 ### ¿Qué parámetros del agua debo comprender primero?

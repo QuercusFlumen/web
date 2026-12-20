@@ -618,6 +618,7 @@ Estudio sobre el crecimiento y la procedencia de comunidades microbianas asociad
 
 Este artículo complementa los contenidos de Quercus Flumen dedicados a:
 
+- [Gambas de acuario: biofilm, alimentación y maduración](/articulos/acuariofilia/gambas-acuario-biofilm-pastoreo/).
 - Biofilm sobre hojas y raíces.
 - Materia orgánica disuelta (DOM).
 - Descomposición de materiales vegetales.
