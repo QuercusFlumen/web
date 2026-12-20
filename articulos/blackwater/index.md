@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Blackwater
+seo_title: "Blackwater y aguas negras: artículos divulgativos"
 parent: Artículos
 nav_order: 1
 has_children: true

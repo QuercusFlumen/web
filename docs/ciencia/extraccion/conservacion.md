@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Conservación
+seo_title: "Estabilidad y conservación de extractos vegetales"
 parent: Extracción
 grand_parent: Ciencia
 nav_order: 6

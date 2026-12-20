@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Blackwater
+seo_title: "Blackwater: la visión ecológica de Quercus Flumen"
 parent: Quercus Flumen
 nav_order: 3
 description: Interpretación ecológica y observacional del entorno blackwater

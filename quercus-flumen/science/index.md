@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Science
+seo_title: "Quercus Flumen Science: investigación forestal"
 parent: Quercus Flumen
 nav_order: 6
 description: "Investigación científica de Quercus Flumen: observación forestal, ecología, transformación vegetal, materia orgánica acuática, metodología y preguntas abiertas."

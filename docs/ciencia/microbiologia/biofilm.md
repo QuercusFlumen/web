@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Biofilm
+seo_title: "Biofilm y materia orgánica en aguas negras"
 parent: Microbiología
 grand_parent: Ciencia
 nav_order: 4

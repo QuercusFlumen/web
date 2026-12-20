@@ -1,6 +1,7 @@
 ---
 layout: default
 title: DOM, DOC y CDOM
+seo_title: "DOM, DOC y CDOM: bibliografía científica"
 parent: Bibliografía
 nav_order: 4
 description: "Fundamentos y referencias para distinguir DOM, carbono orgánico disuelto (DOC) y materia orgánica disuelta coloreada (CDOM) en el agua."

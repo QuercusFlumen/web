@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Dosificación
+seo_title: "Dosificación de Wild: interpretación del sistema"
 parent: Usos
 nav_order: 2
 has_children: true

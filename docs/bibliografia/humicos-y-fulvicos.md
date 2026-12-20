@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Sustancias húmicas y fúlvicas
+seo_title: "Sustancias húmicas y fúlvicas: bibliografía"
 parent: Bibliografía
 nav_order: 8
 description: "Referencias sobre humificación, sustancias húmicas y fúlvicas y su papel en la transformación de materia orgánica y el comportamiento del agua."

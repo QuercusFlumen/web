@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Sustancias húmicas y fúlvicas"
+seo_title: "Sustancias húmicas y fúlvicas: el debate científico"
 parent: DOM
 grand_parent: Artículos
 nav_order: 11

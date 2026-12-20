@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Conservación
+seo_title: "Cómo conservar el concentrado de Wild"
 parent: Starter Pack
 nav_order: 2
 description: Conservación y estabilidad del concentrado líquido Wild

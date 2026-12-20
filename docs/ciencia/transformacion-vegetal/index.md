@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Transformación vegetal
+seo_title: "Transformación vegetal: procesos y fases"
 parent: Ciencia
 grand_parent: Documentación
 nav_order: 2

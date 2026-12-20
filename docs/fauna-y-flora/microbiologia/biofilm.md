@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Biofilm
+seo_title: "Biofilm en el acuario: superficies y gambas"
 parent: Microbiología
 grand_parent: Fauna y flora
 nav_order: 1

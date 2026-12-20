@@ -1,6 +1,7 @@
 ---
 layout: default
 title: DOM, DOC y CDOM
+seo_title: "DOM, DOC y CDOM: química y color del agua"
 parent: Agua
 grand_parent: Ciencia
 nav_order: 2

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Science
+seo_title: "Wild Science: fundamento científico de Wild"
 parent: Wild
 nav_order: 8
 description: "Fundamento científico de Wild: Quercus pyrenaica, tres estados de transformación, extracción botánica y química de la materia orgánica acuática. Evidencia, fuentes y límites de interpretación."

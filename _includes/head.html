@@ -55,7 +55,16 @@
     Upstream head: https://github.com/just-the-docs/just-the-docs/blob/main/_includes/head.html
     Revalidate this override when changing theme or SEO Tag.
   {%- endcomment -%}
-  {% capture qf_seo_output %}{% seo %}{% endcapture %}
+  {%- comment -%}
+    Optional seo_title separates the search title from the navigation title.
+    Jekyll SEO Tag v2.8 supports title=false. Other metadata is unchanged.
+  {%- endcomment -%}
+  {% if page.seo_title %}
+    <title>{{ page.seo_title | escape }} | {{ site.title | escape }}</title>
+    {% capture qf_seo_output %}{% seo title=false %}{% endcapture %}
+  {% else %}
+    {% capture qf_seo_output %}{% seo %}{% endcapture %}
+  {% endif %}
   {% assign qf_seo_parts = qf_seo_output | split: '<script type="application/ld+json">' %}
   {% if qf_seo_parts.size == 2 %}
     {% assign qf_seo_tail = qf_seo_parts.last | split: '</script>' %}

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Blackwater
+seo_title: "Blackwater: química y materia orgánica del agua"
 parent: Agua
 grand_parent: Ciencia
 nav_order: 1

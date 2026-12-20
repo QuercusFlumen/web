@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Microbiología
+seo_title: "Microbiología forestal y acuática: fundamentos"
 parent: Ciencia
 grand_parent: Documentación
 nav_order: 3

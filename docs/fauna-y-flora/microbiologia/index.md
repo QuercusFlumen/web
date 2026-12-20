@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Microbiología
+seo_title: "Microbiología de los acuarios naturalistas"
 parent: Fauna y flora
 nav_order: 4
 has_children: true

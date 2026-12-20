@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Dosificación
+seo_title: "Cómo dosificar Wild en el acuario"
 parent: Starter Pack
 nav_order: 4
 description: Dosificación orientativa y construcción progresiva del sistema con Wild

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Microbiología
+seo_title: "Microbiología acuática: artículos divulgativos"
 parent: Artículos
 nav_order: 4
 has_children: true

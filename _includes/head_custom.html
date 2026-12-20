@@ -27,7 +27,7 @@ Uses absolute_url for canonical absolute addresses.
 {% assign qf_article_id = qf_page_url | append: '#article' %}
 {% assign qf_breadcrumb_id = qf_page_url | append: '#breadcrumb' %}
 
-{% assign qf_page_title = page.title | default: site.title %}
+{% assign qf_page_title = page.seo_title | default: page.title | default: site.title %}
 {% assign qf_page_description = page.description | default: site.description | strip_html | strip_newlines %}
 {% assign qf_site_description = site.description | strip_html | strip_newlines %}
 
