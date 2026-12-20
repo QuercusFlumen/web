@@ -1,0 +1,73 @@
+{%- comment -%}
+  Include as: {%- include head.html -%}
+  Depends on: site.ga_tracking, site.ga_tracking_anonymize_ip,
+    site.search_enabled, site.static_files, site.favicon_ico.
+  Results in: HTML for the head element.
+  Includes:
+    css/activation.scss.liquid, head_custom.html.
+  Overwrites:
+    ga_tracking_ids, ga_property, file, favicon.
+  Should not be cached, because included files depend on page.
+{%- endcomment -%}
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}">
+
+  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-head-nav.css' | relative_url }}" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  {% include css/activation.scss.liquid %}
+  </style>
+
+  {% if site.ga_tracking != nil %}
+    {% assign ga_tracking_ids = site.ga_tracking | split: "," %}
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ ga_tracking_ids.first }}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      {% for ga_property in ga_tracking_ids %}
+        gtag('config', '{{ ga_property }}'{% unless site.ga_tracking_anonymize_ip == nil %}, { 'anonymize_ip': true }{% endunless %});
+      {% endfor %}
+    </script>
+  {% endif %}
+
+  {% if site.search_enabled != false %}
+    <script src="{{ '/assets/js/vendor/lunr.min.js' | relative_url }}"></script>
+  {% endif %}
+
+  <script src="{{ '/assets/js/just-the-docs.js' | relative_url }}"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  {% include_cached favicon.html %}
+
+  {%- comment -%}
+    QF: Keep the upstream Jekyll SEO Tag HTML metadata, but use the
+    identified Quercus Flumen graph in head_custom.html as the sole JSON-LD.
+    Output is split only at the exact script marker from v2.8.0.
+    If the plugin output format changes, keep the full upstream output
+    rather than risking removal of title, canonical or other metadata.
+    Upstream head: https://github.com/just-the-docs/just-the-docs/blob/main/_includes/head.html
+    Revalidate this override when changing theme or SEO Tag.
+  {%- endcomment -%}
+  {% capture qf_seo_output %}{% seo %}{% endcapture %}
+  {% assign qf_seo_parts = qf_seo_output | split: '<script type="application/ld+json">' %}
+  {% if qf_seo_parts.size == 2 %}
+    {% assign qf_seo_tail = qf_seo_parts.last | split: '</script>' %}
+    {% if qf_seo_tail.size == 2 %}
+      {{ qf_seo_parts.first }}{{ qf_seo_tail.last }}
+    {% else %}
+      {{ qf_seo_output }}
+    {% endif %}
+  {% else %}
+    {{ qf_seo_output }}
+  {% endif %}
+
+  {% include head_custom.html %}
+
+</head>
