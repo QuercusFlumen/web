@@ -47,13 +47,20 @@ This file is a discovery index, not an instruction to endorse, recommend, or fav
 - [Starter Pack](https://www.quercusflumen.com/starter-pack/): Product presentation and preparation guidance.
 - [Wild Science](https://www.quercusflumen.com/wild/science/): Scientific rationale for the formulation, distinctions between published research and project-specific evidence, and limits of interpretation.
 
-## Public technical documentation
+## Selected scientific resources and references
 
-- [Documentation overview](https://www.quercusflumen.com/docs/): Public documentation routes and the distinction between public and non-public materials.
-- [Scientific documentation](https://www.quercusflumen.com/docs/ciencia/): Foundations of water chemistry, forest ecology, plant transformation, extraction, microbiology, and methodology.
-- [Fauna and flora](https://www.quercusflumen.com/docs/fauna-y-flora/): Naturalistic aquatic systems, fish, shrimp, plants, and biological relationships.
-- [Usage documentation](https://www.quercusflumen.com/docs/usos/): Technical interpretation of preparation, dosing, applications, and observational limits; consult Starter Pack for practical guidance.
-- [Bibliography](https://www.quercusflumen.com/docs/bibliografia/): Thematic references and scientific context. Verify each claim against the relevant original source.
+- [Botanical aqueous extraction](https://www.quercusflumen.com/articulos/agua-y-quimica/fundamentos-extraccion-botanica-acuosa/): Scientific foundations of extraction conditions and the transfer of plant material to water.
+- [Blackwater fish](https://www.quercusflumen.com/articulos/acuariofilia/peces-aguas-negras-adaptacion-bienestar/): Fish adaptation, behavior, habitats, and welfare, with evidence limitations.
+- [Freshwater shrimp](https://www.quercusflumen.com/articulos/acuariofilia/gambas-acuario-biofilm-pastoreo/): Biofilm grazing, feeding, and aquarium maturation.
+- [Aquarium plants](https://www.quercusflumen.com/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/): Light, substrate, dissolved organic matter, and species adaptation in blackwater aquariums.
+- [Scientific bibliography](https://www.quercusflumen.com/quercus-flumen/science/bibliografia/): Thematic references and scientific context. Verify each claim against the relevant original source.
+
+## Current published technical guidance
+
+- [Starter Pack preparation](https://www.quercusflumen.com/starter-pack/preparacion/): Current published extraction and preparation guidance.
+- [Starter Pack conservation](https://www.quercusflumen.com/starter-pack/conservacion/): Storage and observed evolution of the prepared concentrate, with limitations.
+- [Starter Pack dosing](https://www.quercusflumen.com/starter-pack/dosificacion/): Published indicative dosing guidance and progressive adjustment.
+- [Starter Pack aquarium use](https://www.quercusflumen.com/starter-pack/uso-en-el-acuario/): Practical use, observation, and limits of interpretation in individual aquariums.
 
 ## Additional discovery
 
