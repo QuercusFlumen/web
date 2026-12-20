@@ -12,7 +12,7 @@ Detrito vegetal, microbiología bentónica y dinámica ecológica del fondo del 
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas forestales y naturalistas:
 - el sustrato:
@@ -48,7 +48,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# Materia vegetal y transformación progresiva
+## Materia vegetal y transformación progresiva
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas fue comprobar que:
 - la materia vegetal:
@@ -78,7 +78,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Plantas asociadas a sustratos ricos en materia orgánica
+## Plantas asociadas a sustratos ricos en materia orgánica
 
 Determinadas especies vegetales aparecen frecuentemente relacionadas con:
 - sistemas relativamente maduros,
@@ -103,7 +103,7 @@ Estas observaciones:
 
 ---
 
-# Bentos, raíces y microecosistemas
+## Bentos, raíces y microecosistemas
 
 Durante numerosas observaciones relacionadas con acuarios naturalistas comenzó a resultar evidente que:
 - el bentos:
@@ -134,7 +134,7 @@ En numerosos casos:
 
 ---
 
-# Sustratos forestales y no únicamente limpieza extrema
+## Sustratos forestales y no únicamente limpieza extrema
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del naturalismo es asumir que:
 - los sistemas ecológicamente estables:
@@ -159,7 +159,7 @@ La estabilidad continúa siendo considerablemente más importante que intensidad
 
 ---
 
-# Zonas anaeróbicas y límites ecológicos
+## Zonas anaeróbicas y límites ecológicos
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas ricos en materia vegetal fue comprobar que:
 - determinados niveles excesivos de acumulación orgánica:
@@ -183,7 +183,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Sustrato y comportamiento ecológico general
+## Sustrato y comportamiento ecológico general
 
 Durante numerosas observaciones relacionadas con sistemas relativamente maduros comenzó a resultar evidente que:
 - el comportamiento del sustrato:
@@ -210,7 +210,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Wild y dinámica del sustrato
+## Wild y dinámica del sustrato
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -234,7 +234,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -266,7 +266,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Plantas en sistemas blackwater](plantas-en-sistemas-blackwater.md)
 - [Gambas y biofilm](../gambas/gambas-y-biofilm.md)

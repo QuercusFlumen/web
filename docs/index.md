@@ -49,7 +49,7 @@ Y gran parte del aprendizaje se desarrollaba mediante:
 
 ---
 
-# UNA BASE DOCUMENTAL REAL
+## UNA BASE DOCUMENTAL REAL
 
 Con el paso del tiempo,
 todo ese trabajo fue generando:
@@ -77,7 +77,7 @@ Y precisamente desde ahí terminaría naciendo posteriormente Quercus Flumen.
 
 ---
 
-# WILD COMO CONSECUENCIA DEL PROCESO
+## WILD COMO CONSECUENCIA DEL PROCESO
 
 Wild no apareció inicialmente como una idea comercial aislada.
 
@@ -95,7 +95,7 @@ Gran parte de la estructura conceptual y experimental del proyecto nació precis
 
 ---
 
-# EVOLUCIÓN DEL PROYECTO
+## EVOLUCIÓN DEL PROYECTO
 
 Con el tiempo,
 Quercus Flumen dejó de ser únicamente una línea observacional y documental.
@@ -116,7 +116,7 @@ una parte importante del know-how estructural del proyecto.
 
 ---
 
-# DOCUMENTACIÓN PRIVADA Y CONOCIMIENTO SENSIBLE
+## DOCUMENTACIÓN PRIVADA Y CONOCIMIENTO SENSIBLE
 
 Actualmente,
 una parte importante de esa documentación ya no se encuentra dentro del repositorio público.
@@ -149,7 +149,7 @@ Quercus Flumen ha decidido preservar gran parte de esa documentación fuera del 
 
 ---
 
-# DIVULGACIÓN Y TRANSPARENCIA
+## DIVULGACIÓN Y TRANSPARENCIA
 
 Aun así,
 el proyecto continúa manteniendo una filosofía profundamente:
@@ -179,7 +179,7 @@ compartir conocimiento, experiencia y observación ecológica acumulada durante 
 
 ---
 
-# ACCESO ACADÉMICO Y DE INVESTIGACIÓN
+## ACCESO ACADÉMICO Y DE INVESTIGACIÓN
 
 Quercus Flumen mantiene además disposición a colaborar con:
 - investigadores
@@ -208,7 +208,7 @@ pueden ponerse en contacto con el proyecto para estudiar posibles vías de acces
 
 ---
 
-# CONTINUIDAD
+## CONTINUIDAD
 
 La documentación de Quercus Flumen continúa evolucionando constantemente.
 

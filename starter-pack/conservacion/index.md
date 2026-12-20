@@ -22,7 +22,7 @@ La forma de conservación puede modificar:
 
 ---
 
-# LUGAR FRESCO Y OSCURO
+## LUGAR FRESCO Y OSCURO
 
 Después de la preparación:
 Quercus Flumen recomienda conservar el concentrado en:
@@ -39,7 +39,7 @@ El concentrado suele comportarse mejor evitando:
 
 ---
 
-# REFRIGERACIÓN
+## REFRIGERACIÓN
 
 La refrigeración permite:
 mantener el concentrado en buen estado durante varios días.
@@ -63,7 +63,7 @@ la refrigeración ayuda a:
 
 ---
 
-# CONGELACIÓN
+## CONGELACIÓN
 
 Para conservaciones más largas:
 Quercus Flumen recomienda especialmente:
@@ -90,7 +90,7 @@ utilizar Wild de forma mucho más cómoda y flexible dentro del acuario.
 
 ---
 
-# CAMBIOS NORMALES DURANTE EL REPOSO
+## CAMBIOS NORMALES DURANTE EL REPOSO
 
 Con el tiempo:
 el concentrado puede:
@@ -109,7 +109,7 @@ puede removerse o agitarse suavemente si se desea reintegrar parte del concentra
 
 ---
 
-# CONSERVAR EL PERFIL
+## CONSERVAR EL PERFIL
 
 Parte importante de Wild consiste precisamente en:
 trabajar desde un concentrado líquido fresco.
@@ -131,7 +131,7 @@ preservar lo mejor posible:
 
 ---
 
-# SIGUIENTE PASO
+## SIGUIENTE PASO
 
 → [Uso en el acuario](../uso-en-el-acuario/)
 

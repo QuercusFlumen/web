@@ -12,7 +12,7 @@ Interacción entre agua, materia orgánica y estabilidad química.
 
 ---
 
-# Introducción
+## Introducción
 
 El pH representa una medida relacionada con la actividad de iones hidrógeno presentes en el agua.
 
@@ -32,7 +32,7 @@ la interpretación del pH puede resultar considerablemente más compleja de lo q
 
 ---
 
-# pH y sistemas naturales
+## pH y sistemas naturales
 
 Muchos sistemas blackwater naturales presentan:
 - pH bajo,
@@ -52,7 +52,7 @@ El pH forma parte de ese conjunto de interacciones, no de un proceso aislado.
 
 ---
 
-# Materia orgánica y acidez
+## Materia orgánica y acidez
 
 La transformación de materia vegetal puede liberar múltiples compuestos capaces de modificar progresivamente el comportamiento químico del agua.
 
@@ -76,7 +76,7 @@ Gran parte de las relaciones observadas en sistemas blackwater implican interacc
 
 ---
 
-# pH y capacidad tampón
+## pH y capacidad tampón
 
 La estabilidad del pH depende en gran medida de la capacidad tampón del agua.
 
@@ -91,7 +91,7 @@ Por ello, interpretar el pH sin contexto puede conducir fácilmente a conclusion
 
 ---
 
-# pH y extracción vegetal
+## pH y extracción vegetal
 
 Durante procesos de extracción vegetal, el comportamiento del pH puede variar dependiendo de:
 - agua utilizada,
@@ -109,7 +109,7 @@ En numerosos casos, diferentes extracciones pueden producir:
 
 ---
 
-# Acidez y blackwater
+## Acidez y blackwater
 
 En Quercus Flumen, la acidez no se interpreta únicamente como un objetivo numérico.
 
@@ -123,7 +123,7 @@ Por ello, el enfoque desarrollado alrededor de Wild intenta evitar interpretacio
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Gran parte del desarrollo práctico de Wild se realizó en:
 - aguas blandas,
@@ -146,7 +146,7 @@ Wild nace precisamente de esa interacción prolongada entre:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La relación entre pH, materia orgánica y sistemas blackwater continúa siendo extraordinariamente compleja.
 
@@ -161,7 +161,7 @@ La intención es documentar relaciones observadas durante años de trabajo exper
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Blackwater](blackwater.md)
 - [Conductividad](conductividad.md)

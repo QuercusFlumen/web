@@ -12,7 +12,7 @@ Estabilidad, temperatura y evolución del extracto.
 
 ---
 
-# Introducción
+## Introducción
 
 La conservación representa uno de los aspectos más importantes dentro del comportamiento posterior del extracto de Wild.
 
@@ -36,7 +36,7 @@ Comenzó a entenderse como parte activa de la evolución del extracto.
 
 ---
 
-# El extracto continúa evolucionando
+## El extracto continúa evolucionando
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que:
 - el extracto no permanecía completamente estable tras finalizar cocción y reducción.
@@ -56,7 +56,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central de
 
 ---
 
-# Temperatura y estabilidad
+## Temperatura y estabilidad
 
 Durante años de pruebas prácticas comenzó a resultar evidente que:
 - temperatura y conservación modificaban profundamente el comportamiento posterior del extracto.
@@ -79,7 +79,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Conservación y complejidad orgánica
+## Conservación y complejidad orgánica
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que:
 - estabilidad visual no siempre equivalía a estabilidad orgánica.
@@ -97,7 +97,7 @@ Wild no debe interpretarse como un producto químicamente inerte o completamente
 
 ---
 
-# Refrigeración y congelación
+## Refrigeración y congelación
 
 Durante el desarrollo práctico de Wild, distintos métodos de conservación comenzaron a mostrar comportamientos considerablemente diferentes.
 
@@ -118,7 +118,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Conservación y comportamiento del agua
+## Conservación y comportamiento del agua
 
 Uno de los aspectos más importantes observados durante años de observación práctica fue que:
 - comportamiento posterior del agua dependía profundamente del estado del extracto utilizado.
@@ -142,7 +142,7 @@ Estas diferencias comenzaron progresivamente a desempeñar un papel importante e
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - extracción,
@@ -166,7 +166,7 @@ Gran parte de la metodología desarrollada en Wild se construyó precisamente al
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La relación entre conservación, estabilidad y comportamiento orgánico continúa siendo extraordinariamente compleja.
 
@@ -182,7 +182,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Temperatura y reducción](temperatura-y-reduccion.md)
 - [Decantación](decantacion.md)

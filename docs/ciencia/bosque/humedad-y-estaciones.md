@@ -12,7 +12,7 @@ Tiempo, clima y evolución de la materia vegetal.
 
 ---
 
-# Introducción
+## Introducción
 
 La humedad y las estaciones representan dos de los factores más importantes dentro de la evolución natural de la materia vegetal en bosque.
 
@@ -34,7 +34,7 @@ Comenzaron a entenderse como parte activa de la dinámica orgánica del bosque.
 
 ---
 
-# El bosque cambia continuamente
+## El bosque cambia continuamente
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que:
 - el bosque nunca permanece completamente igual.
@@ -60,7 +60,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central de
 
 ---
 
-# Humedad y transformación vegetal
+## Humedad y transformación vegetal
 
 La humedad desempeña un papel fundamental en numerosos procesos relacionados con:
 - oxidación,
@@ -92,7 +92,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 
 ---
 
-# Estaciones y perfiles vegetales
+## Estaciones y perfiles vegetales
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - distintas épocas del año parecían favorecer perfiles vegetales diferentes.
@@ -116,7 +116,7 @@ La hoja no puede interpretarse como un material uniforme e independiente del ent
 
 ---
 
-# Humedad, suelo y microbiología
+## Humedad, suelo y microbiología
 
 En numerosos sistemas forestales:
 - humedad,
@@ -144,7 +144,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Estacionalidad y Wild
+## Estacionalidad y Wild
 
 Wild nace directamente de años de observación relacionados con:
 - clima,
@@ -168,7 +168,7 @@ Gran parte de esas diferencias nacen precisamente de la relación entre:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los procesos asociados a humedad, clima y transformación vegetal continúan siendo extraordinariamente complejos y dinámicos.
 
@@ -184,7 +184,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Suelo forestal](suelo-forestal.md)
 - [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

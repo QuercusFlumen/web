@@ -13,7 +13,7 @@ Materia orgánica, agua y dinámica biológica.
 
 ---
 
-# Introducción
+## Introducción
 
 La microbiología representa uno de los elementos más complejos y menos visibles dentro de numerosos sistemas forestales y acuáticos naturales.
 
@@ -37,7 +37,7 @@ Con el tiempo, comenzó a resultar evidente que gran parte de estas diferencias 
 
 ---
 
-# Navegación principal
+## Navegación principal
 
 - [Microbiología forestal](microbiologia-forestal.md)
 - [Biofilm](biofilm.md)
@@ -48,7 +48,7 @@ Con el tiempo, comenzó a resultar evidente que gran parte de estas diferencias 
 
 ---
 
-# Microbiología y sistemas naturales
+## Microbiología y sistemas naturales
 
 En numerosos entornos naturales, la microbiología interactúa continuamente con:
 - suelo,
@@ -75,7 +75,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central de
 
 ---
 
-# Microbiología y transformación vegetal
+## Microbiología y transformación vegetal
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que la evolución de determinadas fases vegetales parecía modificar profundamente:
 - comportamiento microbiológico,
@@ -96,7 +96,7 @@ desempeñaron un papel importante en estas observaciones.
 
 ---
 
-# Microbiología y agua
+## Microbiología y agua
 
 La interacción entre:
 - agua,
@@ -120,7 +120,7 @@ Con el tiempo, gran parte del desarrollo práctico de Wild comenzó precisamente
 
 ---
 
-# Microbiología y Wild
+## Microbiología y Wild
 
 Wild no nace únicamente de intentar generar coloración o extracción vegetal intensa.
 
@@ -145,7 +145,7 @@ afectando también:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La microbiología asociada a sistemas forestales y acuáticos continúa siendo extraordinariamente compleja y dinámica.
 
@@ -161,7 +161,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Transformación vegetal](../transformacion-vegetal/)
 - [Agua](../agua/)

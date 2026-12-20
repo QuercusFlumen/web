@@ -26,7 +26,7 @@ Muchos de los procesos descritos aquí continúan siendo objeto de observación 
 
 ---
 
-# Navegación principal
+## Navegación principal
 
 - [Agua](agua/)
 - [Transformación vegetal](transformacion-vegetal/)
@@ -37,7 +37,7 @@ Muchos de los procesos descritos aquí continúan siendo objeto de observación 
 
 ---
 
-# Filosofía de esta sección
+## Filosofía de esta sección
 
 Quercus Flumen no entiende ciencia y observación como elementos separados.
 
@@ -49,9 +49,9 @@ La intención de esta sección es documentar parte de esas conexiones.
 
 ---
 
-# Áreas principales
+## Áreas principales
 
-## Agua
+### Agua
 
 Relación entre agua, materia orgánica y extracción.
 
@@ -67,7 +67,7 @@ Incluye contenidos relacionados con:
 
 ---
 
-## Transformación vegetal
+### Transformación vegetal
 
 Procesos relacionados con:
 - degradación vegetal,
@@ -80,7 +80,7 @@ Procesos relacionados con:
 
 ---
 
-## Microbiología
+### Microbiología
 
 Relaciones observadas entre:
 - microbiología forestal,
@@ -92,7 +92,7 @@ Relaciones observadas entre:
 
 ---
 
-## Extracción
+### Extracción
 
 Procesos relacionados con:
 - granulometría,
@@ -106,7 +106,7 @@ Procesos relacionados con:
 
 ---
 
-## Bosque
+### Bosque
 
 Contexto forestal relacionado con:
 - Quercus pyrenaica,
@@ -119,7 +119,7 @@ Contexto forestal relacionado con:
 
 ---
 
-## Metodología
+### Metodología
 
 Desarrollo conceptual del proyecto:
 - observación,
@@ -132,7 +132,7 @@ Desarrollo conceptual del proyecto:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los sistemas naturales son complejos y dinámicos.
 
@@ -146,7 +146,7 @@ La intención de Quercus Flumen no es presentar afirmaciones absolutas, sino doc
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de la interacción entre:
 - observación forestal,
@@ -159,7 +159,7 @@ La sección Ciencia representa parte del contexto técnico que ayudó a construi
 
 ---
 
-# Bibliografía
+## Bibliografía
 
 Parte de los conceptos tratados en esta sección se apoyan en bibliografía relacionada con:
 - ecología forestal,

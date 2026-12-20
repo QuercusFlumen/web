@@ -37,7 +37,7 @@ Todos ellos modifican progresivamente:
 
 ---
 
-# EMPEZAR POCO A POCO
+## EMPEZAR POCO A POCO
 
 La mejor forma de comenzar a utilizar Wild suele ser:
 simplemente empezar con poca cantidad y observar cómo responde el acuario.
@@ -68,7 +68,7 @@ el propio acuario termina indicando de forma bastante clara cómo evoluciona el 
 
 ---
 
-# NO EXISTE UNA DOSIS UNIVERSAL
+## NO EXISTE UNA DOSIS UNIVERSAL
 
 Wild no busca funcionar mediante:
 una dosis fija e idéntica para todos los acuarios.
@@ -102,7 +102,7 @@ una herramienta flexible y progresiva.
 
 ---
 
-# DOSIFICACIÓN Y AJUSTE PROGRESIVO
+## DOSIFICACIÓN Y AJUSTE PROGRESIVO
 
 Wild no trabaja desde una única dosis universal para todos los acuarios.
 
@@ -133,7 +133,7 @@ Las recomendaciones orientativas de uso y dosificación pueden consultarse dentr
 
 ---
 
-# OBSERVAR EL ACUARIO
+## OBSERVAR EL ACUARIO
 
 Con frecuencia,
 la acuariofilia moderna tiende a centrarse exclusivamente en:
@@ -160,7 +160,7 @@ Pero observar el sistema sigue siendo igualmente importante.
 
 ---
 
-# EL COLOR NO ES EL ÚNICO OBJETIVO
+## EL COLOR NO ES EL ÚNICO OBJETIVO
 
 Wild puede generar:
 - coloraciones ámbar
@@ -187,7 +187,7 @@ dos acuarios visualmente similares pueden desarrollar dinámicas biológicas com
 
 ---
 
-# EL CONCENTRADO LÍQUIDO COMO BASE DE TRABAJO
+## EL CONCENTRADO LÍQUIDO COMO BASE DE TRABAJO
 
 Quercus Flumen recomienda utilizar Wild principalmente mediante:
 concentrado líquido previamente preparado.
@@ -214,7 +214,7 @@ La filosofía del producto sigue estando mucho más relacionada con:
 
 ---
 
-# CADA ACUARIO EVOLUCIONA DE FORMA DISTINTA
+## CADA ACUARIO EVOLUCIONA DE FORMA DISTINTA
 
 No todos los acuarios reaccionan igual.
 
@@ -242,7 +242,7 @@ que como un producto completamente rígido o cerrado.
 
 ---
 
-# UNA FORMA MÁS NATURAL DE TRABAJAR EL AGUA
+## UNA FORMA MÁS NATURAL DE TRABAJAR EL AGUA
 
 Parte importante de Wild nace precisamente desde:
 - observación forestal
@@ -266,7 +266,7 @@ los resultados más interesantes aparecen precisamente cuando el acuario tiene t
 
 ---
 
-# RECORRER STARTER PACK
+## RECORRER STARTER PACK
 
 → [Preparación](../preparacion/)
 

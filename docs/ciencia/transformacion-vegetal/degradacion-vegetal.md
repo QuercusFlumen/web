@@ -12,7 +12,7 @@ Evolución de la materia vegetal y dinámica orgánica.
 
 ---
 
-# Introducción
+## Introducción
 
 La degradación vegetal representa uno de los procesos centrales de numerosos sistemas forestales y acuáticos naturales.
 
@@ -34,7 +34,7 @@ Con el tiempo, estas transformaciones comenzaron a revelar diferencias important
 
 ---
 
-# La degradación no es un evento único
+## La degradación no es un evento único
 
 En numerosos entornos naturales, la degradación vegetal no ocurre de forma instantánea ni uniforme.
 
@@ -51,7 +51,7 @@ Durante años de observación práctica, comenzó a resultar evidente que peque�
 
 ---
 
-# Fragmentación y pérdida estructural
+## Fragmentación y pérdida estructural
 
 A medida que la hoja evoluciona:
 - pierde rigidez,
@@ -72,7 +72,7 @@ Estas transformaciones desempeñaron un papel importante durante el desarrollo p
 
 ---
 
-# Degradación y microbiología
+## Degradación y microbiología
 
 Gran parte de la degradación vegetal observada en bosque parece estar profundamente relacionada con:
 - actividad microbiana,
@@ -92,7 +92,7 @@ Muchas de estas transformaciones no son inmediatamente visibles, pero con el tie
 
 ---
 
-# Degradación y agua
+## Degradación y agua
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que hojas en distintos estados de degradación producían:
 - dinámicas orgánicas diferentes,
@@ -108,7 +108,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central en
 
 ---
 
-# Degradación y extracción
+## Degradación y extracción
 
 La degradación vegetal modifica continuamente:
 - disponibilidad de compuestos,
@@ -125,7 +125,7 @@ Gran parte de la metodología desarrollada en Wild nace precisamente de esta obs
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild no interpreta la degradación vegetal únicamente como deterioro de la hoja.
 
@@ -145,7 +145,7 @@ La intención es interpretar y seleccionar estados intermedios de transformació
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La degradación vegetal continúa siendo un sistema extraordinariamente complejo y dinámico.
 
@@ -161,7 +161,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fases de hoja](fases-de-hoja.md)
 - [Transformación en suelo](transformacion-en-suelo.md)

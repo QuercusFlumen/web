@@ -12,7 +12,7 @@ Acidez, estabilidad y comportamiento dinámico del agua.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse algo importante:
 - el comportamiento del sistema no podía interpretarse únicamente a través del valor de pH.
@@ -44,7 +44,7 @@ Con el tiempo:
 
 ---
 
-# El pH no explica completamente el sistema
+## El pH no explica completamente el sistema
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es reducir la lectura del acuario únicamente a:
 - acidez,
@@ -72,7 +72,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea central:
 
 ---
 
-# Capacidad tampón y respuesta del agua
+## Capacidad tampón y respuesta del agua
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - la capacidad tampón modifica profundamente la respuesta posterior del agua.
@@ -104,7 +104,7 @@ Estas diferencias reforzaron progresivamente una idea importante:
 
 ---
 
-# Aguas blandas y comportamiento dinámico
+## Aguas blandas y comportamiento dinámico
 
 Gran parte de la experimentación desarrollada en Quercus Flumen se realizó sobre:
 - aguas relativamente blandas,
@@ -130,7 +130,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Acidez y estabilidad no son equivalentes
+## Acidez y estabilidad no son equivalentes
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprender que:
 - valores de pH bajos no implican automáticamente:
@@ -162,7 +162,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea central:
 
 ---
 
-# El agua evoluciona con el tiempo
+## El agua evoluciona con el tiempo
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - el comportamiento ácido del agua también evoluciona progresivamente con el tiempo.
@@ -187,7 +187,7 @@ En numerosos casos:
 
 ---
 
-# Wild y lectura dinámica del agua
+## Wild y lectura dinámica del agua
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -210,7 +210,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como relaciones absolutas,
@@ -242,7 +242,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Conductividad y TDS](conductividad-y-tds.md)
 - [Agua y mineralización](../interpretacion-del-sistema/agua-y-mineralizacion.md)

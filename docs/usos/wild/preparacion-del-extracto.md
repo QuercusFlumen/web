@@ -12,7 +12,7 @@ La extracción forma parte central del comportamiento de Wild.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes dentro de la metodología desarrollada en Quercus Flumen es comprender que:
 - Wild no se desarrolla alrededor de uso directo e instantáneo del producto seco.
@@ -35,7 +35,7 @@ La extracción:
 
 ---
 
-# El agua como medio de transferencia
+## El agua como medio de transferencia
 
 Dentro de la filosofía de Wild:
 - el agua no actúa únicamente como vehículo de coloración.
@@ -67,7 +67,7 @@ Por ello:
 
 ---
 
-# La extracción no busca únicamente color
+## La extracción no busca únicamente color
 
 Uno de los errores más frecuentes dentro de numerosas interpretaciones simplificadas del blackwater es reducir el extracto únicamente a:
 - coloración,
@@ -97,7 +97,7 @@ Por ello:
 
 ---
 
-# Extracción, reducción y comportamiento del sistema
+## Extracción, reducción y comportamiento del sistema
 
 La metodología desarrollada en Wild comenzó progresivamente a trabajar alrededor de:
 - extracción térmica suave,
@@ -127,7 +127,7 @@ Debe entenderse como:
 
 ---
 
-# Concentración y flexibilidad
+## Concentración y flexibilidad
 
 Uno de los aspectos más importantes del formato seco y molido de Wild es precisamente la posibilidad de:
 - modificar intensidad,
@@ -150,7 +150,7 @@ La intención es ofrecer:
 
 ---
 
-# Decantación y observación
+## Decantación y observación
 
 Uno de los aspectos más importantes dentro de la metodología desarrollada en Wild es la observación posterior del extracto.
 
@@ -170,7 +170,7 @@ Por ello:
 
 ---
 
-# La extracción forma parte del biotopo
+## La extracción forma parte del biotopo
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - el extracto no debe entenderse como un producto aislado del sistema.
@@ -194,7 +194,7 @@ La intención es trabajar sobre:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las metodologías presentes dentro de Quercus Flumen:
 - no deben interpretarse como protocolos absolutos,
@@ -216,7 +216,7 @@ La intención es ofrecer:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Extracción estándar](extraccion-estandar.md)
 - [Decantación y filtrado](decantacion-y-filtrado.md)

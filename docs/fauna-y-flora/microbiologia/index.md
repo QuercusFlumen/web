@@ -12,7 +12,7 @@ Colonización biológica, superficies activas y evolución dinámica del sistema
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas forestales y naturalistas:
 - agua,
@@ -52,7 +52,7 @@ Forma parte inseparable de:
 
 ---
 
-# Colonización microbiológica y evolución del sistema
+## Colonización microbiológica y evolución del sistema
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas fue comprobar que:
 - el sistema:
@@ -85,7 +85,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Superficies activas y microecosistemas
+## Superficies activas y microecosistemas
 
 Durante numerosas observaciones relacionadas con sistemas relativamente maduros comenzó a resultar evidente que:
 - hojas,
@@ -112,7 +112,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Microbiología y transformación vegetal
+## Microbiología y transformación vegetal
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas ricos en materia vegetal fue comprobar que:
 - hojas y estructuras vegetales:
@@ -138,7 +138,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Microbiología y estabilidad ecológica
+## Microbiología y estabilidad ecológica
 
 Durante numerosas observaciones relacionadas con acuarios relativamente maduros comenzó a observarse que:
 - estabilidad del sistema:
@@ -169,7 +169,7 @@ En numerosos casos:
 
 ---
 
-# Microbiología y no únicamente “suciedad”
+## Microbiología y no únicamente “suciedad”
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas de la acuariofilia es reducir:
 - biofilm,
@@ -197,7 +197,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Sistemas jóvenes y evolución progresiva
+## Sistemas jóvenes y evolución progresiva
 
 Durante numerosas observaciones relacionadas con acuarios recientes comenzó a resultar evidente que:
 - numerosos sistemas jóvenes:
@@ -222,7 +222,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Wild y sistemas microbiológicamente complejos
+## Wild y sistemas microbiológicamente complejos
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -246,7 +246,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todos los sistemas.
@@ -277,7 +277,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Microbiología y maduración](../../usos/interpretacion-del-sistema/microbiologia-y-maduracion.md)
 - [Gambas y biofilm](../gambas/gambas-y-biofilm.md)

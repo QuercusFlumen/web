@@ -31,7 +31,7 @@ forman parte natural de la vida cotidiana.
 
 ---
 
-# EL CASARITO
+## EL CASARITO
 
 El Casarito no representa únicamente la ubicación del proyecto.
 
@@ -60,7 +60,7 @@ Gran parte de la observación que posteriormente daría lugar a Wild comenzó pr
 
 ---
 
-# LA SIERRA Y LA PEÑA DE FRANCIA
+## LA SIERRA Y LA PEÑA DE FRANCIA
 
 La Sierra y la Peña de Francia forman parte constante del paisaje y del comportamiento del entorno.
 
@@ -92,7 +92,7 @@ Todo este contexto influía profundamente sobre:
 
 ---
 
-# ROBLES Y CASTAÑOS
+## ROBLES Y CASTAÑOS
 
 Gran parte del entorno donde nace Quercus Flumen está formado por:
 - robles *Quercus pyrenaica*
@@ -116,7 +116,7 @@ Parte importante de la identidad de Quercus Flumen nace precisamente observando 
 
 ---
 
-# HUMEDAD, AGUA Y SUELO
+## HUMEDAD, AGUA Y SUELO
 
 La Sierra de Francia desarrolla un comportamiento ambiental muy marcado.
 
@@ -128,7 +128,7 @@ Con el tiempo comenzó a resultar evidente que el comportamiento del agua no pod
 
 ---
 
-# UN BOSQUE VIVIDO
+## UN BOSQUE VIVIDO
 
 Quercus Flumen no observa el bosque desde fuera.
 
@@ -146,7 +146,7 @@ Todo evolucionaba lentamente de forma continua.
 
 ---
 
-# OBSERVAR ANTES DE SIMPLIFICAR
+## OBSERVAR ANTES DE SIMPLIFICAR
 
 Uno de los principios más importantes de Quercus Flumen es:
 observar antes de sacar conclusiones rápidas.
@@ -169,7 +169,7 @@ Gran parte de la identidad de Quercus Flumen nace precisamente de esa forma de o
 
 ---
 
-# TERRITORIO Y CONTINUIDAD
+## TERRITORIO Y CONTINUIDAD
 
 Con el tiempo, Quercus Flumen comenzó a comprender que territorio, agua, humedad, transformación vegetal y estabilidad ecológica no podían interpretarse como elementos separados.
 
@@ -192,7 +192,7 @@ Mucho antes de existir Wild, ya existía observación acumulada alrededor de:
 
 ---
 
-## ARTÍCULOS RELACIONADOS
+### ARTÍCULOS RELACIONADOS
 
 La observación del entorno donde nace Quercus Flumen continúa desarrollándose también dentro de la sección de artículos.
 
@@ -214,7 +214,7 @@ Algunos textos especialmente relacionados con el origen del proyecto son:
 
 ---
 
-# CONTINUIDAD
+## CONTINUIDAD
 
 Quercus Flumen continúa evolucionando constantemente.
 

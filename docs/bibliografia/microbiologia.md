@@ -30,7 +30,7 @@ Todos estos elementos interactúan continuamente mediante actividad microbiológ
 
 ---
 
-# MICROBIOLOGÍA Y BOSQUE
+## MICROBIOLOGÍA Y BOSQUE
 
 Los ecosistemas forestales funcionan mediante interacción constante entre:
 
@@ -53,7 +53,7 @@ También evoluciona mediante interacción microbiológica progresiva.
 
 ---
 
-# DEGRADACIÓN ORGÁNICA
+## DEGRADACIÓN ORGÁNICA
 
 La degradación de materia vegetal representa uno de los procesos microbiológicos más relevantes dentro del contexto de Quercus Flumen.
 
@@ -78,7 +78,7 @@ La microbiología modifica progresivamente:
 
 ---
 
-# MICROBIOLOGÍA Y AGUA
+## MICROBIOLOGÍA Y AGUA
 
 Los sistemas acuáticos naturales también dependen profundamente de dinámica microbiológica continua.
 
@@ -98,7 +98,7 @@ Muchos ecosistemas blackwater funcionan mediante interacción constante entre ag
 
 ---
 
-# BIOFILMS
+## BIOFILMS
 
 Los biofilms representan una de las estructuras microbiológicas más importantes dentro de sistemas naturales.
 
@@ -122,7 +122,7 @@ Quercus Flumen utiliza parte de esta comprensión como referencia conceptual par
 
 ---
 
-# MICROBIOLOGÍA Y ESTABILIDAD
+## MICROBIOLOGÍA Y ESTABILIDAD
 
 Parte importante de la estabilidad ecológica de muchos sistemas acuáticos depende precisamente de equilibrio microbiológico progresivo.
 
@@ -142,7 +142,7 @@ Esta observación conecta directamente con determinadas respuestas observadas du
 
 ---
 
-# DOM Y ACTIVIDAD MICROBIOLÓGICA
+## DOM Y ACTIVIDAD MICROBIOLÓGICA
 
 La materia orgánica disuelta participa activamente en dinámica microbiológica acuática.
 
@@ -165,7 +165,7 @@ pueden modificar profundamente la evolución microbiológica del sistema.
 
 ---
 
-# MICROBIOLOGÍA Y TIEMPO
+## MICROBIOLOGÍA Y TIEMPO
 
 La evolución microbiológica no ocurre de forma instantánea.
 
@@ -185,10 +185,10 @@ Quercus Flumen comparte parcialmente esta visión no instantánea del comportami
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Baldrian, P. (2017)
-### *Forest Microbiome*
+### Baldrian, P. (2017)
+#### *Forest Microbiome*
 
 Referencia moderna muy importante sobre:
 - microbiología forestal
@@ -197,8 +197,8 @@ Referencia moderna muy importante sobre:
 
 ---
 
-## Prescott, C. E., & Grayston, S. J.
-### *Tree Species Influence on Microbial Communities*
+### Prescott, C. E., & Grayston, S. J.
+#### *Tree Species Influence on Microbial Communities*
 
 Trabajo relevante sobre:
 - relación entre vegetación y microbiología
@@ -206,8 +206,8 @@ Trabajo relevante sobre:
 
 ---
 
-## Wardle, D. A. (2002)
-### *Communities and Ecosystems*
+### Wardle, D. A. (2002)
+#### *Communities and Ecosystems*
 
 Base conceptual importante sobre:
 - interacción ecológica
@@ -216,8 +216,8 @@ Base conceptual importante sobre:
 
 ---
 
-## Flemming, H.-C., & Wingender, J.
-### *The Biofilm Matrix*
+### Flemming, H.-C., & Wingender, J.
+#### *The Biofilm Matrix*
 
 Referencia fundamental sobre:
 - biofilms
@@ -226,8 +226,8 @@ Referencia fundamental sobre:
 
 ---
 
-## Costerton, J. W.
-### *Bacterial Biofilms in Nature and Disease*
+### Costerton, J. W.
+#### *Bacterial Biofilms in Nature and Disease*
 
 Trabajo clásico sobre:
 - biofilms bacterianos
@@ -235,8 +235,8 @@ Trabajo clásico sobre:
 
 ---
 
-## Azam, F. et al. (1983)
-### *The Ecological Role of Water-Column Microbes in the Sea*
+### Azam, F. et al. (1983)
+#### *The Ecological Role of Water-Column Microbes in the Sea*
 
 Referencia clásica relacionada con:
 - microbial loop
@@ -245,8 +245,8 @@ Referencia clásica relacionada con:
 
 ---
 
-## Wiebe, W. J., & Pomeroy, L. R. (1972)
-### *Microorganisms and Their Association with Aggregates and Detritus in the Sea*
+### Wiebe, W. J., & Pomeroy, L. R. (1972)
+#### *Microorganisms and Their Association with Aggregates and Detritus in the Sea*
 
 Muy relevante para:
 - detritus
@@ -255,7 +255,7 @@ Muy relevante para:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 La microbiología aporta parte del marco conceptual utilizado para interpretar:
 
@@ -283,7 +283,7 @@ Forma parte de una interacción continua entre:
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 La microbiología no actúa únicamente sobre el agua.
 
@@ -307,7 +307,7 @@ Quercus Flumen intenta comprender mejor cómo interactúan progresivamente todos
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Microbiología](../microbiologia/)
 - [Transformación vegetal](transformacion-vegetal.md)

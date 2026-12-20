@@ -12,7 +12,7 @@ Evolución biológica de materia orgánica y agua.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas naturales, gran parte de la evolución de:
 - hojas,
@@ -46,7 +46,7 @@ Con el tiempo, muchas de estas diferencias comenzaron a interpretarse parcialmen
 
 ---
 
-# Transformación microbiológica y hoja
+## Transformación microbiológica y hoja
 
 A medida que la hoja evoluciona:
 - cambia su estructura,
@@ -69,7 +69,7 @@ Durante años de observación práctica comenzó a resultar evidente que:
 
 ---
 
-# Transformación microbiológica y agua
+## Transformación microbiológica y agua
 
 En numerosos sistemas blackwater:
 - agua,
@@ -96,7 +96,7 @@ La complejidad del agua no puede interpretarse únicamente mediante coloración 
 
 ---
 
-# Oxígeno y dinámica microbiológica
+## Oxígeno y dinámica microbiológica
 
 Durante años de trabajo práctico comenzó a resultar evidente que:
 - humedad,
@@ -120,7 +120,7 @@ La intención era permitir determinadas transformaciones orgánicas observadas p
 
 ---
 
-# Transformación microbiológica y estabilidad
+## Transformación microbiológica y estabilidad
 
 Uno de los aspectos más difíciles de interpretar durante el desarrollo práctico de Wild fue comprender por qué:
 - determinados extractos permanecían relativamente estables,
@@ -140,7 +140,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Microbiología y evolución progresiva
+## Microbiología y evolución progresiva
 
 En Quercus Flumen, la microbiología no se interpreta únicamente como un fenómeno puntual asociado a deterioro orgánico.
 
@@ -157,7 +157,7 @@ Gran parte de las diferencias observadas durante años de trabajo práctico pare
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - transformación vegetal,
@@ -180,7 +180,7 @@ Estas observaciones desempeñaron un papel fundamental en la evolución conceptu
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La transformación microbiológica continúa siendo un sistema extraordinariamente complejo y dinámico.
 
@@ -196,7 +196,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Microbiología forestal](microbiologia-forestal.md)
 - [Transformación aeróbica](../transformacion-vegetal/transformacion-aerobica.md)

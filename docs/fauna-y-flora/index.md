@@ -12,7 +12,7 @@ Organismos vivos, microbiología y evolución ecológica en sistemas acuáticos 
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas naturales:
 - peces,
@@ -51,7 +51,7 @@ Forman parte de:
 
 ---
 
-# Sistemas vivos y no únicamente acuarios
+## Sistemas vivos y no únicamente acuarios
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas fue comprobar que:
 - numerosos acuarios:
@@ -77,7 +77,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Peces y complejidad ambiental
+## Peces y complejidad ambiental
 
 Dentro de numerosos sistemas forestales:
 - peces asociados a:
@@ -113,7 +113,7 @@ parecían modificar profundamente:
 
 ---
 
-# Gambas, biofilm y microvida
+## Gambas, biofilm y microvida
 
 Dentro de numerosos acuarios naturalistas:
 - muchas especies de gambas:
@@ -144,7 +144,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Plantas y sistemas forestales
+## Plantas y sistemas forestales
 
 Determinadas plantas aparecen frecuentemente asociadas a:
 - sistemas relativamente sombríos,
@@ -175,7 +175,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Microbiología y evolución del sistema
+## Microbiología y evolución del sistema
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas fue comprobar que:
 - numerosos procesos ecológicos:
@@ -199,7 +199,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Materia vegetal y transformación ecológica
+## Materia vegetal y transformación ecológica
 
 Dentro de numerosos sistemas forestales:
 - hojas,
@@ -230,7 +230,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Biotopos y dinámica natural
+## Biotopos y dinámica natural
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - los biotopos:
@@ -259,7 +259,7 @@ parecen profundamente relacionados con:
 
 ---
 
-# Wild y sistemas ecológicamente complejos
+## Wild y sistemas ecológicamente complejos
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse únicamente como:
@@ -283,7 +283,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todos los sistemas.
@@ -316,9 +316,9 @@ La intención es desarrollar:
 
 ---
 
-# Secciones
+## Secciones
 
-## Peces
+### Peces
 
 Relación entre peces forestales, refugio, aguas blandas, comportamiento natural y estabilidad ecológica.
 
@@ -329,7 +329,7 @@ Relación entre peces forestales, refugio, aguas blandas, comportamiento natural
 
 ---
 
-## Gambas
+### Gambas
 
 Biofilm, superficies activas, microvida y dinámica bentónica en sistemas relativamente maduros.
 
@@ -339,7 +339,7 @@ Biofilm, superficies activas, microvida y dinámica bentónica en sistemas relat
 
 ---
 
-## Plantas
+### Plantas
 
 Interacción vegetal, iluminación, DOM y adaptación ecológica dentro de sistemas naturalistas y blackwater.
 
@@ -349,7 +349,7 @@ Interacción vegetal, iluminación, DOM y adaptación ecológica dentro de siste
 
 ---
 
-## Microbiología
+### Microbiología
 
 Colonización biológica, evolución del biofilm, microfauna y transformación microbiológica progresiva.
 
@@ -359,7 +359,7 @@ Colonización biológica, evolución del biofilm, microfauna y transformación m
 
 ---
 
-## Biotopos
+### Biotopos
 
 Interpretación ecológica de sistemas forestales, blackwater y dinámicas naturales aplicadas al entorno acuático.
 
@@ -367,7 +367,7 @@ Interpretación ecológica de sistemas forestales, blackwater y dinámicas natur
 
 ---
 
-## Conceptos relacionados
+### Conceptos relacionados
 
 - [Sistemas naturalistas](../usos/aplicaciones/sistemas-naturalistas.md)
 - [Microbiología y maduración](../usos/interpretacion-del-sistema/microbiologia-y-maduracion.md)

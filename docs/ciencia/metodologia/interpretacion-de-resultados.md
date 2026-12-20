@@ -12,7 +12,7 @@ Observación, contexto y lectura de sistemas complejos.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que:
 - numerosos resultados aparentemente simples
@@ -28,7 +28,7 @@ Con el tiempo, comenzó a resultar evidente que:
 
 ---
 
-# El problema de las interpretaciones simples
+## El problema de las interpretaciones simples
 
 En numerosos sistemas relacionados con:
 - blackwater,
@@ -52,7 +52,7 @@ La interpretación del agua y de la materia vegetal no puede reducirse únicamen
 
 ---
 
-# Resultados y contexto
+## Resultados y contexto
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - numerosos resultados solo comenzaban a tener sentido cuando se interpretaban dentro del contexto completo del sistema.
@@ -77,7 +77,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central de
 
 ---
 
-# Diferencias funcionales entre fases
+## Diferencias funcionales entre fases
 
 Durante años de experimentación comenzaron a repetirse diferencias claras entre distintas fases vegetales utilizadas en Wild.
 
@@ -101,7 +101,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esa interpret
 
 ---
 
-# La importancia de la evolución temporal
+## La importancia de la evolución temporal
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que:
 - numerosos extractos continuaban evolucionando mucho después de:
@@ -127,7 +127,7 @@ Interpretar correctamente un sistema requiere observar también su evolución en
 
 ---
 
-# Observación y bibliografía científica
+## Observación y bibliografía científica
 
 A medida que avanzaba el desarrollo práctico de Wild:
 - microbiología,
@@ -152,7 +152,7 @@ Sin embargo:
 
 ---
 
-# Interpretación y Wild
+## Interpretación y Wild
 
 Wild nace directamente de:
 - observación forestal,
@@ -178,7 +178,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esa forma de 
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La interpretación de sistemas relacionados con:
 - transformación vegetal,
@@ -200,7 +200,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Observación y repetición](observacion-y-repeticion.md)
 - [Experimentación](experimentacion.md)

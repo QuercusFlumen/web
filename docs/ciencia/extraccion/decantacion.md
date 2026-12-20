@@ -12,7 +12,7 @@ Separación natural, estabilidad y evolución del extracto.
 
 ---
 
-# Introducción
+## Introducción
 
 La decantación representa uno de los procesos más importantes dentro del comportamiento posterior del extracto de Wild.
 
@@ -34,7 +34,7 @@ Comenzó a entenderse como parte activa de:
 
 ---
 
-# La decantación no es un defecto
+## La decantación no es un defecto
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que:
 - presencia de partículas,
@@ -63,7 +63,7 @@ La complejidad del extracto no puede interpretarse únicamente mediante transpar
 
 ---
 
-# Diferencias reales entre fases
+## Diferencias reales entre fases
 
 Durante años de pruebas prácticas comenzaron a repetirse diferencias claras entre distintas fases vegetales utilizadas en Wild.
 
@@ -92,7 +92,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Decantación y granulometría
+## Decantación y granulometría
 
 La granulometría modifica profundamente:
 - velocidad de sedimentación,
@@ -120,7 +120,7 @@ La decantación depende tanto de granulometría como del estado de transformaci�
 
 ---
 
-# Decantación y evolución del extracto
+## Decantación y evolución del extracto
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - el extracto continuaba evolucionando incluso después de finalizar cocción y reducción.
@@ -140,7 +140,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Filtración y filosofía de extracción
+## Filtración y filosofía de extracción
 
 En Quercus Flumen, la decantación no se interpreta necesariamente como un problema que deba eliminarse completamente mediante filtración extrema.
 
@@ -159,7 +159,7 @@ La intención es trabajar sobre:
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - partículas,
@@ -181,7 +181,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La relación entre decantación, extracción y comportamiento orgánico continúa siendo extraordinariamente compleja.
 
@@ -197,7 +197,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Granulometría](granulometria.md)
 - [Temperatura y reducción](temperatura-y-reduccion.md)

@@ -11,7 +11,7 @@ Biofilm, bentos, sedimentos, microorganismos y evolución ecológica de superfic
 
 ---
 
-# Introducción
+## Introducción
 
 Gran parte de los sistemas acuáticos naturales:
 - no dependen únicamente del agua como volumen físico,
@@ -56,7 +56,7 @@ sobre dinámicas frecuentemente observadas en:
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 - Biofilm
 - Bentos
@@ -71,11 +71,11 @@ sobre dinámicas frecuentemente observadas en:
 
 ---
 
-# Bibliografía seleccionada
+## Bibliografía seleccionada
 
-## Biofilm y superficies activas
+### Biofilm y superficies activas
 
-### Battin, T. J. et al. (2016)
+#### Battin, T. J. et al. (2016)
 
 ```text
 The ecology and biogeochemistry of stream biofilms.
@@ -89,7 +89,7 @@ Relación entre:
 
 ---
 
-### Flemming, H.-C. & Wingender, J. (2010)
+#### Flemming, H.-C. & Wingender, J. (2010)
 
 ```text
 The biofilm matrix.
@@ -100,9 +100,9 @@ Estructura y dinámica microbiológica del biofilm acuático.
 
 ---
 
-## Bentos y sedimentos
+### Bentos y sedimentos
 
-### Wetzel, R. G. (2001)
+#### Wetzel, R. G. (2001)
 
 ```text
 Limnology: Lake and River Ecosystems.
@@ -117,7 +117,7 @@ Obra fundamental sobre:
 
 ---
 
-### Allan, J. D. & Castillo, M. M. (2007)
+#### Allan, J. D. & Castillo, M. M. (2007)
 
 ```text
 Stream Ecology: Structure and Function of Running Waters.
@@ -128,9 +128,9 @@ Ecología bentónica y funcionamiento de ecosistemas acuáticos.
 
 ---
 
-## Transformación vegetal y descomposición
+### Transformación vegetal y descomposición
 
-### Gessner, M. O. et al. (1999)
+#### Gessner, M. O. et al. (1999)
 
 ```text
 A perspective on leaf litter breakdown in streams.
@@ -141,7 +141,7 @@ Transformación de hojarasca y dinámica microbiológica en sistemas acuáticos.
 
 ---
 
-### Webster, J. R. & Benfield, E. F. (1986)
+#### Webster, J. R. & Benfield, E. F. (1986)
 
 ```text
 Vascular plant breakdown in freshwater ecosystems.
@@ -152,9 +152,9 @@ Descomposición vegetal y evolución ecológica del sistema.
 
 ---
 
-## Microorganismos y microbiología acuática
+### Microorganismos y microbiología acuática
 
-### Azam, F. et al. (1983)
+#### Azam, F. et al. (1983)
 
 ```text
 The ecological role of water-column microbes in the sea.
@@ -165,7 +165,7 @@ Concepto de microbial loop y dinámica microbiológica acuática.
 
 ---
 
-### Fenchel, T. (2008)
+#### Fenchel, T. (2008)
 
 ```text
 The microbial loop – 25 years later.
@@ -176,9 +176,9 @@ Relación entre microorganismos y redes ecológicas acuáticas.
 
 ---
 
-## Microfauna y sistemas maduros
+### Microfauna y sistemas maduros
 
-### Schmid-Araya, J. M. (1994)
+#### Schmid-Araya, J. M. (1994)
 
 ```text
 Temporal and spatial distribution of benthic microfauna in sediments.
@@ -189,7 +189,7 @@ Microfauna bentónica y dinámica ecológica de sedimentos.
 
 ---
 
-### Meyer, J. L. (1994)
+#### Meyer, J. L. (1994)
 
 ```text
 The microbial loop in flowing waters.
@@ -200,7 +200,7 @@ Microorganismos y funcionamiento ecológico de sistemas acuáticos dinámicos.
 
 ---
 
-# Relación con Quercus Flumen
+## Relación con Quercus Flumen
 
 Dentro de Quercus Flumen:
 - esta bibliografía ayuda a contextualizar:
@@ -228,7 +228,7 @@ La intención es:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Microbiología](../fauna-y-flora/microbiologia/index.md)
 - [Biofilm](../fauna-y-flora/microbiologia/biofilm.md)

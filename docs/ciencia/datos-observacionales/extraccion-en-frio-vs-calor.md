@@ -12,7 +12,7 @@ Dos dinámicas extractivas diferentes.
 
 ---
 
-# Introducción
+## Introducción
 
 Las primeras pruebas realizadas durante el desarrollo de Quercus Flumen comenzaron trabajando principalmente con:
 - extracciones en frío,
@@ -41,7 +41,7 @@ Estas observaciones desempeñaron un papel fundamental en la evolución conceptu
 
 ---
 
-# Las primeras extracciones en frío
+## Las primeras extracciones en frío
 
 Las primeras pruebas desarrolladas en Quercus Flumen buscaban inicialmente:
 - comprender cómo reaccionaban distintas fases vegetales en agua,
@@ -70,7 +70,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central de
 
 ---
 
-# El papel de la temperatura
+## El papel de la temperatura
 
 A medida que avanzaban las pruebas prácticas:
 - temperatura y reducción comenzaron a modificar profundamente el comportamiento del extracto.
@@ -97,7 +97,7 @@ También modifica profundamente el comportamiento posterior del extracto.
 
 ---
 
-# Diferencias observadas
+## Diferencias observadas
 
 Durante años de pruebas comparativas comenzaron a repetirse diferencias relacionadas con:
 - transparencia,
@@ -125,7 +125,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel importante
 
 ---
 
-# Del concentrado líquido a Wild
+## Del concentrado líquido a Wild
 
 Uno de los descubrimientos más importantes dentro del desarrollo de Quercus Flumen fue comprender que:
 - el comportamiento del extracto dependía profundamente de:
@@ -152,7 +152,7 @@ Comenzó a entenderse como:
 
 ---
 
-# Observación y límites
+## Observación y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como validación científica absoluta,
@@ -173,7 +173,7 @@ La intención es documentar relaciones observadas durante:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Temperatura y reducción](../extraccion/temperatura-y-reduccion.md)
 - [Granulometría](../extraccion/granulometria.md)

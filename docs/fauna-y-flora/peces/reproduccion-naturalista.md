@@ -12,7 +12,7 @@ Estabilidad, refugio y comportamiento reproductivo en sistemas forestales y agua
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas naturales:
 - reproducción,
@@ -47,7 +47,7 @@ El comportamiento reproductivo forma parte de:
 
 ---
 
-# Estabilidad y comportamiento reproductivo
+## Estabilidad y comportamiento reproductivo
 
 Uno de los patrones más frecuentemente observados dentro de sistemas naturalistas relativamente maduros es que:
 - determinadas especies:
@@ -76,7 +76,7 @@ Mientras que:
 
 ---
 
-# Bettas wild y microhábitats forestales
+## Bettas wild y microhábitats forestales
 
 Determinadas especies de:
 - *Betta*
@@ -110,7 +110,7 @@ Estas observaciones:
 
 ---
 
-# Apistogramma y refugio bentónico
+## Apistogramma y refugio bentónico
 
 Distintas especies de:
 - *Apistogramma*
@@ -139,7 +139,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Dicrossus y sistemas maduros
+## Dicrossus y sistemas maduros
 
 Otra de las especies frecuentemente asociadas a:
 - aguas blandas,
@@ -165,7 +165,7 @@ Estas observaciones:
 
 ---
 
-# Gouramis blackwater y sensibilidad ambiental
+## Gouramis blackwater y sensibilidad ambiental
 
 Uno de los grupos más asociados a estabilidad extrema y aguas forestales complejas es el formado por:
 - *Sphaerichthys osphromenoides*
@@ -190,7 +190,7 @@ parecen especialmente relevantes para:
 
 ---
 
-# Discos, altums y sistemas tranquilos
+## Discos, altums y sistemas tranquilos
 
 Determinadas especies amazónicas asociadas a:
 - grandes sistemas forestales,
@@ -220,7 +220,7 @@ parecen especialmente relevantes para:
 
 ---
 
-# Wild y sistemas reproductivos naturalistas
+## Wild y sistemas reproductivos naturalistas
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -244,7 +244,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -274,7 +274,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Comportamiento y refugio](comportamiento-y-refugio.md)
 - [Peces blackwater](peces-blackwater.md)

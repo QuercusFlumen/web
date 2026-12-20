@@ -12,7 +12,7 @@ Contextos de utilización, construcción progresiva y comportamiento del sistema
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes dentro de la filosofía desarrollada en Wild es comprender que:
 - no existe una única forma válida de trabajar con sistemas blackwater y naturalistas.
@@ -40,7 +40,7 @@ La intención es ofrecer:
 
 ---
 
-# Wild como herramienta de construcción del sistema
+## Wild como herramienta de construcción del sistema
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse únicamente como:
@@ -67,7 +67,7 @@ La intención es trabajar sobre:
 
 ---
 
-# Diferentes sistemas, diferentes respuestas
+## Diferentes sistemas, diferentes respuestas
 
 Uno de los descubrimientos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - sistemas aparentemente similares podían desarrollar comportamientos completamente distintos posteriormente.
@@ -97,7 +97,7 @@ Por ello:
 
 ---
 
-# Construcción progresiva y adaptación
+## Construcción progresiva y adaptación
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó progresivamente a resultar evidente que:
 - los sistemas más estables e interesantes suelen construirse gradualmente.
@@ -120,7 +120,7 @@ La intención es:
 
 ---
 
-# Aplicaciones y comportamiento del extracto
+## Aplicaciones y comportamiento del extracto
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - el comportamiento del extracto depende profundamente del contexto del sistema donde se utiliza.
@@ -143,7 +143,7 @@ Por ello:
 
 ---
 
-# Wild y sistemas naturalistas complejos
+## Wild y sistemas naturalistas complejos
 
 Durante la experimentación desarrollada en Quercus Flumen comenzó progresivamente a reforzarse una idea central:
 - los sistemas naturalistas complejos no funcionan como entornos completamente estáticos.
@@ -168,7 +168,7 @@ La intención es:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las aplicaciones y metodologías presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -198,9 +198,9 @@ La intención es desarrollar:
 
 ---
 
-# Navegación principal
+## Navegación principal
 
-## Aplicaciones y contextos de uso
+### Aplicaciones y contextos de uso
 
 - [Transición a blackwater](transicion-a-blackwater.md)
 - [Sistemas naturalistas](sistemas-naturalistas.md)
@@ -212,7 +212,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Wild](../wild/)
 - [Dosificación](../dosificacion/)

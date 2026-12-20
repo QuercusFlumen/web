@@ -12,7 +12,7 @@ Observación, criterio y construcción del perfil vegetal de Wild.
 
 ---
 
-# Introducción
+## Introducción
 
 La selección de fases vegetales representa uno de los aspectos más importantes y diferenciadores del desarrollo de Wild.
 
@@ -28,7 +28,7 @@ Comenzó a desarrollarse como un sistema construido deliberadamente alrededor de
 
 ---
 
-# La hoja como perfil evolutivo
+## La hoja como perfil evolutivo
 
 En numerosos entornos forestales, la hoja atraviesa una evolución continua desde:
 - caída,
@@ -49,7 +49,7 @@ En Quercus Flumen, la hoja comenzó a interpretarse progresivamente como un perf
 
 ---
 
-# Diferencias observadas entre fases
+## Diferencias observadas entre fases
 
 Durante años de pruebas prácticas comenzaron a repetirse patrones relativamente consistentes.
 
@@ -71,7 +71,7 @@ Estas diferencias desempeñaron un papel central en la evolución conceptual de 
 
 ---
 
-# Por qué Wild utiliza varias fases
+## Por qué Wild utiliza varias fases
 
 Wild no utiliza una única fase vegetal.
 
@@ -94,7 +94,7 @@ La intención era generar perfiles vegetales complementarios capaces de producir
 
 ---
 
-# Complementariedad de fases
+## Complementariedad de fases
 
 Con el tiempo, una de las observaciones más importantes dentro de Quercus Flumen fue que distintas fases vegetales parecían complementarse entre sí.
 
@@ -112,7 +112,7 @@ La combinación de fases comenzó a interpretarse no como acumulación de materi
 
 ---
 
-# Selección frente a acumulación
+## Selección frente a acumulación
 
 Uno de los aspectos más importantes del desarrollo de Wild fue comprender que más cantidad de hoja no necesariamente producía sistemas más complejos.
 
@@ -129,7 +129,7 @@ que de simple acumulación de hoja.
 
 ---
 
-# Preservación de fases
+## Preservación de fases
 
 La evolución vegetal en bosque es continua.
 
@@ -152,7 +152,7 @@ La intención era conservar parte del perfil observado en momentos concretos de 
 
 ---
 
-# Selección de fases y Wild
+## Selección de fases y Wild
 
 Gran parte de la identidad conceptual de Wild nace precisamente de esta observación.
 
@@ -169,7 +169,7 @@ Wild trabaja sobre combinación deliberada de fases vegetales seleccionadas por 
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La interpretación de fases vegetales continúa siendo un sistema extraordinariamente complejo y dinámico.
 
@@ -185,7 +185,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fases de hoja](fases-de-hoja.md)
 - [Transformación en suelo](transformacion-en-suelo.md)

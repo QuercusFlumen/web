@@ -12,7 +12,7 @@ Dinámica biológica y evolución de sistemas blackwater.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas acuáticos naturales, la microbiología y el agua mantienen una interacción continua y extraordinariamente compleja.
 
@@ -39,7 +39,7 @@ Con el tiempo, muchas de estas diferencias comenzaron a interpretarse parcialmen
 
 ---
 
-# El agua como entorno biológico
+## El agua como entorno biológico
 
 En Quercus Flumen, el agua no se interpreta únicamente como:
 - medio químico,
@@ -57,7 +57,7 @@ Gran parte de las diferencias observadas durante el desarrollo de Wild parecían
 
 ---
 
-# Diferencias observadas en sistemas blackwater
+## Diferencias observadas en sistemas blackwater
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que:
 - acuarios visualmente similares podían evolucionar de forma completamente distinta,
@@ -76,7 +76,7 @@ La interpretación del agua no puede reducirse únicamente a parámetros químic
 
 ---
 
-# Materia orgánica y microbiología
+## Materia orgánica y microbiología
 
 En numerosos sistemas naturales:
 - agua,
@@ -108,7 +108,7 @@ podían desempeñar un papel tan importante como:
 
 ---
 
-# Oxígeno y estabilidad
+## Oxígeno y estabilidad
 
 Uno de los aspectos más importantes observados durante el desarrollo de determinadas fases vegetales fue la influencia de:
 - oxigenación,
@@ -134,7 +134,7 @@ desempeñaron un papel importante en esa metodología.
 
 ---
 
-# Microbiología y estabilidad del extracto
+## Microbiología y estabilidad del extracto
 
 Uno de los aspectos más difíciles de interpretar durante el desarrollo práctico de Wild fue comprender por qué:
 - determinados extractos permanecían relativamente estables,
@@ -154,7 +154,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild no nace únicamente de intentar generar:
 - coloración intensa,
@@ -176,7 +176,7 @@ Muchas de las diferencias observadas durante años de trabajo práctico parecía
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La relación entre microbiología y agua continúa siendo extraordinariamente compleja y dinámica.
 
@@ -192,7 +192,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Materia orgánica y microbiología](materia-organica-y-microbiologia.md)
 - [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

@@ -12,7 +12,7 @@ Tiempo, transformación y evolución vegetal.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico en Quercus Flumen fue que la hoja no representa un estado vegetal fijo.
 
@@ -40,7 +40,7 @@ Estas observaciones desempeñaron un papel fundamental en la evolución conceptu
 
 ---
 
-# La hoja como sistema evolutivo
+## La hoja como sistema evolutivo
 
 En Quercus Flumen, la hoja no se interpreta únicamente como:
 - materia seca,
@@ -59,7 +59,7 @@ Durante años de observación práctica comenzó a resultar evidente que:
 
 ---
 
-# Diferencias entre fases
+## Diferencias entre fases
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que:
 - distintas fases vegetales no producían simplemente mayor o menor intensidad de extracción.
@@ -86,7 +86,7 @@ Estas diferencias comenzaron progresivamente a desempeñar un papel central dent
 
 ---
 
-# El ciclo vegetal y el entorno
+## El ciclo vegetal y el entorno
 
 La evolución de la hoja depende profundamente de:
 - humedad,
@@ -110,7 +110,7 @@ La hoja no puede interpretarse separada del sistema forestal donde evolucionó.
 
 ---
 
-# Ciclos de hoja y transformación vegetal
+## Ciclos de hoja y transformación vegetal
 
 Gran parte de la metodología desarrollada en Wild nace precisamente de:
 - observar esos ciclos,
@@ -132,7 +132,7 @@ La intención es trabajar sobre:
 
 ---
 
-# Preservación de perfiles vegetales
+## Preservación de perfiles vegetales
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que determinados estados vegetales:
 - desaparecían progresivamente a medida que continuaba la evolución forestal de la hoja.
@@ -148,7 +148,7 @@ La intención era conservar parte del perfil observado en momentos concretos del
 
 ---
 
-# Ciclos de hoja y Wild
+## Ciclos de hoja y Wild
 
 Wild nace directamente de años de observación relacionados con:
 - evolución vegetal,
@@ -169,7 +169,7 @@ Se construye alrededor de la interacción deliberada entre distintos estados evo
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los ciclos vegetales asociados a sistemas forestales continúan siendo extraordinariamente complejos y dinámicos.
 
@@ -185,7 +185,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fases de hoja](../transformacion-vegetal/fases-de-hoja.md)
 - [Selección de fases](../transformacion-vegetal/seleccion-de-fases.md)

@@ -11,7 +11,7 @@ Maduración, sucesión ecológica, equilibrio dinámico y evolución progresiva 
 
 ---
 
-# Introducción
+## Introducción
 
 Numerosos ecosistemas acuáticos:
 - evolucionan continuamente con el tiempo,
@@ -62,7 +62,7 @@ sobre dinámicas frecuentemente observadas en:
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 - Ecological succession
 - Ecological stability
@@ -77,11 +77,11 @@ sobre dinámicas frecuentemente observadas en:
 
 ---
 
-# Bibliografía seleccionada
+## Bibliografía seleccionada
 
-## Estabilidad ecológica
+### Estabilidad ecológica
 
-### Odum, E. P. (1969)
+#### Odum, E. P. (1969)
 
 ```text
 The strategy of ecosystem development.
@@ -92,7 +92,7 @@ Desarrollo de ecosistemas y evolución progresiva de complejidad ecológica.
 
 ---
 
-### Holling, C. S. (1973)
+#### Holling, C. S. (1973)
 
 ```text
 Resilience and stability of ecological systems.
@@ -103,9 +103,9 @@ Concepto de resiliencia ecológica y estabilidad dinámica.
 
 ---
 
-## Sucesión ecológica y evolución temporal
+### Sucesión ecológica y evolución temporal
 
-### Connell, J. H. & Slatyer, R. O. (1977)
+#### Connell, J. H. & Slatyer, R. O. (1977)
 
 ```text
 Mechanisms of succession in natural communities.
@@ -116,7 +116,7 @@ Bases de sucesión ecológica y reorganización progresiva de ecosistemas.
 
 ---
 
-### Begon, M. et al. (2006)
+#### Begon, M. et al. (2006)
 
 ```text
 Ecology: From Individuals to Ecosystems.
@@ -127,9 +127,9 @@ Ecología general, complejidad ambiental y dinámica de sistemas vivos.
 
 ---
 
-## Microbiología y maduración
+### Microbiología y maduración
 
-### Atlas, R. M. & Bartha, R. (1998)
+#### Atlas, R. M. & Bartha, R. (1998)
 
 ```text
 Microbial Ecology: Fundamentals and Applications.
@@ -140,7 +140,7 @@ Ecología microbiana y evolución de comunidades microbiológicas.
 
 ---
 
-### Madigan, M. T. et al. (2014)
+#### Madigan, M. T. et al. (2014)
 
 ```text
 Brock Biology of Microorganisms.
@@ -151,9 +151,9 @@ Microbiología general y evolución de sistemas microbiológicamente complejos.
 
 ---
 
-## Materia orgánica y equilibrio dinámico
+### Materia orgánica y equilibrio dinámico
 
-### Wetzel, R. G. (2001)
+#### Wetzel, R. G. (2001)
 
 ```text
 Limnology: Lake and River Ecosystems.
@@ -164,7 +164,7 @@ Materia orgánica, dinámica acuática y funcionamiento ecológico de ecosistema
 
 ---
 
-### Cole, J. J. (1994)
+#### Cole, J. J. (1994)
 
 ```text
 The microbial loop and nutrient cycling in aquatic ecosystems.
@@ -175,9 +175,9 @@ Relación entre microbiología y equilibrio dinámico acuático.
 
 ---
 
-## Complejidad ecológica y sistemas vivos
+### Complejidad ecológica y sistemas vivos
 
-### Margalef, R. (1968)
+#### Margalef, R. (1968)
 
 ```text
 Perspectives in Ecological Theory.
@@ -188,7 +188,7 @@ Complejidad ecológica y evolución de ecosistemas dinámicos.
 
 ---
 
-### Loreau, M. et al. (2001)
+#### Loreau, M. et al. (2001)
 
 ```text
 Biodiversity and ecosystem functioning.
@@ -199,7 +199,7 @@ Relación entre diversidad ecológica y estabilidad funcional.
 
 ---
 
-# Relación con Quercus Flumen
+## Relación con Quercus Flumen
 
 Dentro de Quercus Flumen:
 - esta bibliografía ayuda a contextualizar:
@@ -227,7 +227,7 @@ La intención es:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Microbiología](../fauna-y-flora/microbiologia/index.md)
 - [Microfauna y sistemas maduros](../fauna-y-flora/microbiologia/microfauna-y-sistemas-maduros.md)

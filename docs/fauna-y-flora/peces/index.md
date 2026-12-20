@@ -12,7 +12,7 @@ Aguas blandas, sistemas forestales y comportamiento naturalista.
 
 ---
 
-# Introducción
+## Introducción
 
 Numerosas especies de peces ornamentales mantenidas en acuariofilia proceden originalmente de:
 - sistemas forestales,
@@ -36,7 +36,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# Peces asociados a aguas blandas y sistemas forestales
+## Peces asociados a aguas blandas y sistemas forestales
 
 Determinadas especies aparecen frecuentemente asociadas a:
 - aguas blandas,
@@ -72,7 +72,7 @@ Sin embargo:
 
 ---
 
-# Refugio y comportamiento natural
+## Refugio y comportamiento natural
 
 Durante numerosas observaciones relacionadas con sistemas naturalistas comenzó a resultar evidente que:
 - estructura visual y refugio parecen modificar profundamente el comportamiento de numerosos peces asociados a entornos forestales.
@@ -100,7 +100,7 @@ En numerosos casos:
 
 ---
 
-# Aguas extremadamente limpias y aguas naturales
+## Aguas extremadamente limpias y aguas naturales
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas de la acuariofilia es asumir que:
 - aguas completamente transparentes, estériles o visualmente vacías
@@ -124,7 +124,7 @@ La estabilidad continúa siendo considerablemente más importante que intensidad
 
 ---
 
-# Sistemas maduros y estabilidad biológica
+## Sistemas maduros y estabilidad biológica
 
 Durante numerosas observaciones relacionadas con acuarios naturalistas comenzó a observarse que:
 - determinados peces asociados a aguas blandas:
@@ -149,7 +149,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y peces de sistemas naturalistas
+## Wild y peces de sistemas naturalistas
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -173,7 +173,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -203,7 +203,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Sistemas naturalistas](../../usos/aplicaciones/sistemas-naturalistas.md)
 - [Microbiología y maduración](../../usos/interpretacion-del-sistema/microbiologia-y-maduracion.md)

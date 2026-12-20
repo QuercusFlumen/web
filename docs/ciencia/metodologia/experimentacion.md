@@ -12,7 +12,7 @@ Pruebas, comparación y evolución metodológica.
 
 ---
 
-# Introducción
+## Introducción
 
 La experimentación representa uno de los pilares fundamentales dentro del desarrollo de Wild.
 
@@ -36,7 +36,7 @@ Con el tiempo, la experimentación comenzó progresivamente a estructurarse alre
 
 ---
 
-# El origen experimental de Wild
+## El origen experimental de Wild
 
 Las primeras pruebas realizadas en Quercus Flumen comenzaron trabajando con:
 - distintas fases de hoja,
@@ -63,7 +63,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esa experimen
 
 ---
 
-# Experimentación y transformación vegetal
+## Experimentación y transformación vegetal
 
 Durante años de trabajo práctico comenzó a resultar evidente que:
 - pequeñas variaciones en:
@@ -87,7 +87,7 @@ Muchas de estas diferencias:
 
 ---
 
-# Temperatura, molienda y extracción
+## Temperatura, molienda y extracción
 
 A medida que avanzaban las pruebas prácticas:
 - trituración,
@@ -113,7 +113,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 
 ---
 
-# Comparación y repetición
+## Comparación y repetición
 
 Uno de los aspectos más importantes dentro del desarrollo experimental de Wild fue:
 - repetir procesos,
@@ -146,7 +146,7 @@ no alrededor de conclusiones rápidas o simplificaciones excesivas.
 
 ---
 
-# Experimentación y bibliografía científica
+## Experimentación y bibliografía científica
 
 A medida que avanzaba el desarrollo práctico de Wild:
 - microbiología,
@@ -170,7 +170,7 @@ Sin embargo:
 
 ---
 
-# Experimentación y Wild
+## Experimentación y Wild
 
 Wild nace directamente de:
 - bosque,
@@ -197,7 +197,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esa relación
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La experimentación práctica no sustituye a validación científica formal.
 
@@ -218,7 +218,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Observación y repetición](observacion-y-repeticion.md)
 - [Selección vegetal](seleccion-vegetal.md)

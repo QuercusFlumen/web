@@ -12,7 +12,7 @@ Intensidad, integración y respuesta progresiva del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - la respuesta del sistema no dependía únicamente de:
@@ -40,7 +40,7 @@ Por ello:
 
 ---
 
-# El aporte orgánico no se interpreta únicamente por color
+## El aporte orgánico no se interpreta únicamente por color
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es reducir:
 - intensidad del sistema,
@@ -63,9 +63,9 @@ Por ello:
 
 ---
 
-# Referencia de uso del extracto
+## Referencia de uso del extracto
 
-## ~0,2 ml/L
+### ~0,2 ml/L
 
 Aproximación suave al sistema blackwater.
 
@@ -88,7 +88,7 @@ Especialmente en:
 
 ---
 
-## ~1 ml/L
+### ~1 ml/L
 
 Referencia estándar actual desarrollada durante gran parte de la experimentación práctica de Wild.
 
@@ -108,7 +108,7 @@ Frecuentemente:
 
 ---
 
-## Concentraciones superiores
+### Concentraciones superiores
 
 Durante distintas pruebas desarrolladas en Quercus Flumen también se trabajó sobre:
 - concentraciones considerablemente más intensas.
@@ -140,7 +140,7 @@ Dentro de la filosofía desarrollada en Wild:
 
 ---
 
-# La respuesta depende del sistema
+## La respuesta depende del sistema
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - el mismo nivel de aporte podía producir resultados completamente distintos dependiendo del sistema.
@@ -172,7 +172,7 @@ Mientras que:
 
 ---
 
-# Pequeñas incorporaciones y estabilidad
+## Pequeñas incorporaciones y estabilidad
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a repetirse un patrón relativamente consistente:
 - pequeñas incorporaciones repetidas:
@@ -189,7 +189,7 @@ Por ello:
 
 ---
 
-# Intensidad y complejidad no son equivalentes
+## Intensidad y complejidad no son equivalentes
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprender que:
 - aumentar intensidad visual no implica necesariamente:
@@ -210,7 +210,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las referencias presentes en esta documentación:
 - no deben interpretarse como dosificaciones absolutas,
@@ -240,7 +240,7 @@ La intención es ofrecer:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Construcción progresiva](construccion-progresiva.md)
 - [Interpretación del color](interpretacion-del-color.md)

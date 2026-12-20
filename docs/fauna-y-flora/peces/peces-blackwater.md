@@ -12,7 +12,7 @@ Especies asociadas a aguas forestales, DOM y sistemas ricos en materia vegetal.
 
 ---
 
-# Introducción
+## Introducción
 
 Numerosas especies mantenidas en acuariofilia naturalista y blackwater proceden originalmente de:
 - sistemas forestales,
@@ -44,7 +44,7 @@ Gran parte de estas especies:
 
 ---
 
-# Blackwater real y no únicamente coloración
+## Blackwater real y no únicamente coloración
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - cualquier agua visualmente oscura representa automáticamente un sistema blackwater complejo.
@@ -68,7 +68,7 @@ La estabilidad general del sistema continúa siendo considerablemente más impor
 
 ---
 
-# Discos y sistemas amazónicos forestales
+## Discos y sistemas amazónicos forestales
 
 Uno de los grupos más representativos dentro de la acuariofilia asociada a sistemas blackwater es el formado por:
 - *Symphysodon aequifasciatus*
@@ -99,7 +99,7 @@ Sin embargo:
 
 ---
 
-# Altums y aguas forestales profundas
+## Altums y aguas forestales profundas
 
 Otra de las especies más asociadas a sistemas blackwater complejos es:
 - *Pterophyllum altum*
@@ -123,7 +123,7 @@ parecen especialmente importantes para:
 
 ---
 
-# Bettas wild y sistemas ricos en hojarasca
+## Bettas wild y sistemas ricos en hojarasca
 
 Dentro del nicho de peces asociados a sistemas forestales y aguas blandas:
 - los bettas wild representan uno de los grupos más estrechamente relacionados con:
@@ -155,7 +155,7 @@ En numerosos casos:
 
 ---
 
-# Apistogramma y microhábitats forestales
+## Apistogramma y microhábitats forestales
 
 Determinadas especies de:
 - *Apistogramma*
@@ -184,7 +184,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Gouramis blackwater y estabilidad extrema
+## Gouramis blackwater y estabilidad extrema
 
 Uno de los ejemplos más representativos de peces asociados a blackwater complejo es:
 - *Sphaerichthys osphromenoides*
@@ -208,7 +208,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Wild y peces asociados a sistemas blackwater
+## Wild y peces asociados a sistemas blackwater
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -232,7 +232,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -262,7 +262,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Peces](index.md)
 - [Sistemas naturalistas](../../usos/aplicaciones/sistemas-naturalistas.md)

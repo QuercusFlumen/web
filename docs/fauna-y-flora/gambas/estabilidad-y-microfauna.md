@@ -12,7 +12,7 @@ Microorganismos, superficies vivas y evolución biológica en sistemas maduros.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas naturalistas relativamente maduros:
 - microorganismos,
@@ -52,7 +52,7 @@ En numerosos casos:
 
 ---
 
-# Microfauna y sistemas maduros
+## Microfauna y sistemas maduros
 
 Durante numerosas observaciones relacionadas con acuarios naturalistas comenzó a resultar evidente que:
 - determinados sistemas relativamente maduros:
@@ -84,7 +84,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Gambas y superficies vivas
+## Gambas y superficies vivas
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas con gambas fue comprobar que:
 - numerosas especies:
@@ -112,7 +112,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Acuarios jóvenes y superficies biológicamente pobres
+## Acuarios jóvenes y superficies biológicamente pobres
 
 Durante numerosas observaciones relacionadas con acuarios recientes o poco maduros comenzó a observarse que:
 - determinados sistemas jóvenes:
@@ -137,7 +137,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Microvida y no únicamente “suciedad”
+## Microvida y no únicamente “suciedad”
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas de la acuariofilia es reducir:
 - microorganismos,
@@ -164,7 +164,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Estabilidad microbiológica y equilibrio dinámico
+## Estabilidad microbiológica y equilibrio dinámico
 
 Durante numerosas observaciones relacionadas con sistemas relativamente maduros comenzó a resultar evidente que:
 - estabilidad del sistema:
@@ -194,7 +194,7 @@ En numerosos casos:
 
 ---
 
-# Wild y sistemas microbiológicamente complejos
+## Wild y sistemas microbiológicamente complejos
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -218,7 +218,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -248,7 +248,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Gambas y biofilm](gambas-y-biofilm.md)
 - [Materia orgánica y pastoreo](materia-organica-y-pastoreo.md)

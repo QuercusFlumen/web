@@ -12,7 +12,7 @@ Wild como herramienta de construcción de biotopo.
 
 ---
 
-# Introducción
+## Introducción
 
 La sección de usos reúne:
 - metodologías prácticas de extracción,
@@ -33,7 +33,7 @@ Wild se desarrolla como:
 
 ---
 
-# Qué es Wild
+## Qué es Wild
 
 Wild es un concentrado botánico forestal seco y molido desarrollado a partir de:
 - distintas fases vegetales de Quercus pyrenaica,
@@ -55,7 +55,7 @@ Wild se construye precisamente alrededor de:
 
 ---
 
-# La extracción forma parte de Wild
+## La extracción forma parte de Wild
 
 Uno de los aspectos más importantes dentro de la filosofía de Wild es comprender que:
 - Wild no se desarrolla alrededor de uso instantáneo del producto seco.
@@ -79,7 +79,7 @@ Por ello:
 
 ---
 
-# Una herramienta, no una receta cerrada
+## Una herramienta, no una receta cerrada
 
 Uno de los aspectos más importantes dentro de la filosofía de Wild es comprender que:
 - no existe una única forma correcta de trabajar con él.
@@ -107,7 +107,7 @@ La intención es ofrecer:
 
 ---
 
-# Construcción progresiva del sistema
+## Construcción progresiva del sistema
 
 Durante el desarrollo práctico de Wild comenzó a resultar evidente que:
 - los sistemas blackwater complejos y relativamente estables suelen construirse progresivamente.
@@ -127,7 +127,7 @@ En numerosos casos:
 
 ---
 
-# Interpretar el sistema
+## Interpretar el sistema
 
 Uno de los aspectos más importantes dentro del uso de Wild es comprender que:
 - coloración,
@@ -157,9 +157,9 @@ Por ello, Wild debe entenderse siempre dentro del contexto completo del biotopo.
 
 ---
 
-# Navegación principal
+## Navegación principal
 
-## Wild
+### Wild
 
 - [¿Qué es Wild?](wild/que-es-wild.md)
 - [Preparación del extracto](wild/preparacion-del-extracto.md)
@@ -171,7 +171,7 @@ Por ello, Wild debe entenderse siempre dentro del contexto completo del biotopo.
 
 ---
 
-## Dosificación
+### Dosificación
 
 - [Construcción progresiva](dosificacion/construccion-progresiva.md)
 - [Niveles de aporte orgánico](dosificacion/niveles-de-aporte-organico.md)
@@ -181,7 +181,7 @@ Por ello, Wild debe entenderse siempre dentro del contexto completo del biotopo.
 
 ---
 
-## Aplicaciones
+### Aplicaciones
 
 - [Transición a blackwater](aplicaciones/transicion-a-blackwater.md)
 - [Sistemas naturalistas](aplicaciones/sistemas-naturalistas.md)
@@ -193,7 +193,7 @@ Por ello, Wild debe entenderse siempre dentro del contexto completo del biotopo.
 
 ---
 
-## Interpretación del sistema
+### Interpretación del sistema
 
 - [Lectura del biotopo](interpretacion-del-sistema/lectura-del-biotopo.md)
 - [Agua y mineralización](interpretacion-del-sistema/agua-y-mineralizacion.md)
@@ -203,7 +203,7 @@ Por ello, Wild debe entenderse siempre dentro del contexto completo del biotopo.
 
 ---
 
-## Límites y observación
+### Límites y observación
 
 - [Exceso vs estabilidad](limites-y-observacion/exceso-vs-estabilidad.md)
 - [Oxigenación y carga orgánica](limites-y-observacion/oxigenacion-y-carga-organica.md)
@@ -212,7 +212,7 @@ Por ello, Wild debe entenderse siempre dentro del contexto completo del biotopo.
 
 ---
 
-# Wild y Quercus Flumen
+## Wild y Quercus Flumen
 
 Wild nace directamente de:
 - observación forestal,
@@ -235,7 +235,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esa relación
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los usos y metodologías presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -256,7 +256,7 @@ La intención es ofrecer:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Ciencia](../ciencia/)
 - [Metodología](../ciencia/metodologia/)

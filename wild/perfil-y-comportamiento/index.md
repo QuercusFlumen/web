@@ -38,7 +38,7 @@ Precisamente ahí es donde Wild empieza a desarrollar gran parte de su profundid
 
 ---
 
-# UN AGUA MÁS COMPLEJA
+## UN AGUA MÁS COMPLEJA
 
 En numerosos entornos ricos en materia vegetal, el agua deja de comportarse como un medio químicamente simple.
 
@@ -62,7 +62,7 @@ Wild intenta aproximarse a parte de esos comportamientos mediante la recomposici
 
 ---
 
-# DOM Y EVOLUCIÓN ORGÁNICA
+## DOM Y EVOLUCIÓN ORGÁNICA
 
 Durante la transformación vegetal aparecen progresivamente perfiles orgánicos cada vez más complejos.
 
@@ -94,7 +94,7 @@ Gran parte de su comportamiento parece surgir precisamente de la interacción en
 
 ---
 
-# COLOR Y PROFUNDIDAD
+## COLOR Y PROFUNDIDAD
 
 Dentro de Wild, mayor oscuridad no siempre significa mayor complejidad.
 
@@ -123,7 +123,7 @@ Parte importante de Wild consiste precisamente en equilibrar esos comportamiento
 
 ---
 
-# UN CONCENTRADO LÍQUIDO VIVO
+## UN CONCENTRADO LÍQUIDO VIVO
 
 La extracción de Wild genera un líquido:
 - concentrado
@@ -151,7 +151,7 @@ El producto continúa evolucionando progresivamente después de la extracción.
 
 ---
 
-# SUSPENSIÓN Y DECANTACIÓN
+## SUSPENSIÓN Y DECANTACIÓN
 
 Wild trabaja desde molienda fina y fracciones orgánicas activas.
 
@@ -187,7 +187,7 @@ Wild no intenta comportarse como un líquido completamente filtrado o químicame
 
 ---
 
-# EL AGUA CONTINÚA EVOLUCIONANDO
+## EL AGUA CONTINÚA EVOLUCIONANDO
 
 El agua no permanece estática después de utilizar Wild.
 
@@ -214,7 +214,7 @@ Otros necesitan estabilidad y tiempo para evolucionar.
 
 ---
 
-# MICROBIOLOGÍA Y BIOFILM
+## MICROBIOLOGÍA Y BIOFILM
 
 La materia orgánica disuelta, el biofilm y determinadas estructuras vegetales parecen influir progresivamente sobre la dinámica microbiológica del entorno acuático.
 
@@ -235,7 +235,7 @@ Parte importante de los sistemas naturalistas maduros parece relacionarse precis
 
 ---
 
-# FLEXIBILIDAD Y ADAPTACIÓN
+## FLEXIBILIDAD Y ADAPTACIÓN
 
 Cada acuario evoluciona de forma distinta.
 
@@ -265,7 +265,7 @@ No existe una única manera exacta de interpretar Wild.
 
 ---
 
-# UNA BASE DE EXTRACCIÓN RECOMENDADA
+## UNA BASE DE EXTRACCIÓN RECOMENDADA
 
 Después de numerosas pruebas y desarrollo acumulado, Quercus Flumen trabaja actualmente desde una extracción base que considera:
 equilibrada,
@@ -305,7 +305,7 @@ A partir de esa base, cada usuario puede:
 
 ---
 
-# UNA INTERPRETACIÓN ABIERTA
+## UNA INTERPRETACIÓN ABIERTA
 
 Quercus Flumen no interpreta Wild como un producto completamente predecible.
 
@@ -335,7 +335,7 @@ Sino participar progresivamente en la evolución orgánica del entorno acuático
 
 ---
 
-## ARTÍCULOS RELACIONADOS
+### ARTÍCULOS RELACIONADOS
 
 El comportamiento progresivo de Wild dentro del agua también se desarrolla de forma más profunda dentro de distintos artículos relacionados con:
 - materia orgánica disuelta
@@ -358,7 +358,7 @@ El comportamiento progresivo de Wild dentro del agua también se desarrolla de f
 
 ---
 
-# RECORRER WILD
+## RECORRER WILD
 
 → [Qué es Wild](../que-es-wild/)
 

@@ -39,7 +39,7 @@ Debe entenderse como una herramienta capaz de modificar progresivamente el conte
 
 ---
 
-# WILD COMO CONTEXTO
+## WILD COMO CONTEXTO
 
 Wild no trabaja desde un único efecto aislado.
 
@@ -71,7 +71,7 @@ La intención fue aproximarse a determinados comportamientos observados en aguas
 
 ---
 
-# COMPLEJIDAD ORGÁNICA
+## COMPLEJIDAD ORGÁNICA
 
 Wild trabaja desde distintas fases de transformación vegetal de hoja de *Quercus pyrenaica*.
 
@@ -105,7 +105,7 @@ La combinación de esos perfiles es precisamente una de las bases más important
 
 ---
 
-# ADAPTACIÓN Y COMPORTAMIENTO
+## ADAPTACIÓN Y COMPORTAMIENTO
 
 Muchas especies asociadas a aguas blandas y entornos ricos en materia vegetal parecen responder mejor a:
 - menor exposición
@@ -136,7 +136,7 @@ En muchos casos, el comportamiento de determinadas especies cambia más por el e
 
 ---
 
-# ESTRÉS Y ESTABILIDAD AMBIENTAL
+## ESTRÉS Y ESTABILIDAD AMBIENTAL
 
 Wild no elimina el estrés por sí solo.
 
@@ -162,7 +162,7 @@ Muchas especies parecen desarrollar comportamientos más tranquilos cuando el en
 
 ---
 
-# RECUPERACIÓN AMBIENTAL
+## RECUPERACIÓN AMBIENTAL
 
 Wild tampoco debe entenderse como un tratamiento.
 
@@ -195,7 +195,7 @@ Depende del conjunto del entorno.
 
 ---
 
-# CRÍA Y COMPORTAMIENTO REPRODUCTIVO
+## CRÍA Y COMPORTAMIENTO REPRODUCTIVO
 
 Muchos organismos asociados a entornos blackwater desarrollan parte de su comportamiento reproductivo dentro de:
 - aguas blandas
@@ -233,7 +233,7 @@ Pero sí puede ayudar a construir condiciones potencialmente más coherentes par
 
 ---
 
-# HUEVOS Y PRIMERAS FASES
+## HUEVOS Y PRIMERAS FASES
 
 Las aguas ricas en materia orgánica disuelta forman parte natural de numerosos entornos donde evolucionan huevos y primeras fases de muchas especies.
 
@@ -265,7 +265,7 @@ Debe entenderse como una herramienta capaz de ayudar a construir determinados co
 
 ---
 
-# FLORA, BIOFILM Y MICROVIDA
+## FLORA, BIOFILM Y MICROVIDA
 
 Wild no se desarrolla como fertilizante vegetal.
 
@@ -300,7 +300,7 @@ también pueden integrarse especialmente bien dentro de este tipo de acuarios.
 
 ---
 
-# PARÁMETROS Y LIMITACIONES
+## PARÁMETROS Y LIMITACIONES
 
 El comportamiento de Wild depende enormemente del agua utilizada.
 
@@ -332,7 +332,7 @@ siguen siendo fundamentales para interpretar correctamente el comportamiento del
 
 ---
 
-# WILD COMO HERRAMIENTA
+## WILD COMO HERRAMIENTA
 
 Wild no intenta reproducir exactamente un entorno natural salvaje.
 
@@ -369,7 +369,7 @@ Sino desde:
 
 ---
 
-# UNA VISIÓN PRUDENTE
+## UNA VISIÓN PRUDENTE
 
 Quercus Flumen intenta mantener siempre:
 - prudencia
@@ -397,7 +397,7 @@ Debe entenderse como una herramienta botánica capaz de ayudar a construir entor
 
 ---
 
-# RECORRER WILD
+## RECORRER WILD
 
 → [Qué es Wild](../que-es-wild/)
 

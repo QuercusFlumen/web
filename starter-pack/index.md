@@ -32,7 +32,7 @@ Sino para ayudarte a empezar a utilizar Wild de una forma:
 
 ---
 
-# WILD COMO HERRAMIENTA
+## WILD COMO HERRAMIENTA
 
 Wild es un Concentrado Botánico Forestal natural de perfil complejo para sistemas Blackwater y acuarios naturalistas.
 
@@ -70,7 +70,7 @@ sino permitir que el sistema evolucione junto al acuario.
 
 ---
 
-# LA EXTRACCIÓN STANDARD
+## LA EXTRACCIÓN STANDARD
 
 Aunque Wild puede trabajarse de múltiples maneras,
 Tras un largo proceso de  desarrollo y experimentación esta es la extracción base que consideramos más:
@@ -95,7 +95,7 @@ El resultado suele generar aproximadamente:
 
 ---
 
-# FORMATO "Starter Pack 20G"
+## FORMATO "Starter Pack 20G"
 
 Wild se desarrolla actualmente sobre un formato comercial inicial de:
 20 g de Concentrado Botánico Forestal.
@@ -108,7 +108,7 @@ La extracción standard recomendada trabaja precisamente desde ese formato (Tamb
 
 ---
 
-# 20g = 50 hojas
+## 20g = 50 hojas
 
 Como referencia aproximada,
 20 g de Wild equivalen al comportamiento vegetal de unas 50 hojas de roble recién caídas.
@@ -135,7 +135,7 @@ El objetivo es obtener un concentrado líquido:
 
 ---
 
-# UNA BASE, NO UNA REGLA CERRADA
+## UNA BASE, NO UNA REGLA CERRADA
 
 La extracción standard no debe interpretarse como una norma fija o inmutable.
 
@@ -159,7 +159,7 @@ Y precisamente ahí Wild comienza a convertirse en una herramienta personal y ev
 
 ---
 
-# EXTRAER, OBSERVAR Y AJUSTAR
+## EXTRAER, OBSERVAR Y AJUSTAR
 
 Wild no está diseñado para utilizarse de una única manera exacta.
 
@@ -183,7 +183,7 @@ muchos usuarios terminan desarrollando formas propias de trabajar Wild según:
 
 ---
 
-# EL RESULTADO FINAL
+## EL RESULTADO FINAL
 
 Aunque Wild se presenta en formato sólido,
 el objetivo final del sistema es la obtención de un concentrado líquido fresco y complejo.
@@ -216,7 +216,7 @@ El objetivo es construir un entorno blackwater:
 
 ---
 
-# USO DEL PRODUCTO
+## USO DEL PRODUCTO
 
 Wild ha sido desarrollado exclusivamente para uso en acuariofilia.
 
@@ -229,55 +229,55 @@ Wild no se comercializa ni se distribuye como:
 - complemento
 - ni producto destinado a consumo humano.
 
-# RECORRER STARTER PACK
+## RECORRER STARTER PACK
 
 Dentro de esta sección encontrarás:
 
 ---
 
-## PREPARACIÓN
+### PREPARACIÓN
 Cómo realizar la extracción base recomendada de Wild.
 
 → [Entrar en Preparación](preparacion/)
 
 ---
 
-## CONSERVACIÓN
+### CONSERVACIÓN
 Refrigeración, congelación y estabilidad del concentrado.
 
 → [Entrar en Conservación](conservacion/)
 
 ---
 
-## USO EN EL ACUARIO
+### USO EN EL ACUARIO
 Cómo empezar a utilizar Wild y adaptar el sistema a tu acuario.
 
 → [Entrar en Uso en el acuario](uso-en-el-acuario/)
 
 ---
 
-## DOSIFICACIÓN
+### DOSIFICACIÓN
 Puntos de partida recomendados y construcción progresiva del entorno blackwater.
 
 → [Entrar en Dosificación](dosificacion/)
 
 ---
 
-## FRACCIÓN SÓLIDA
+### FRACCIÓN SÓLIDA
 Qué ocurre después de la extracción y cómo interpretar la fracción vegetal residual.
 
 → [Entrar en Fracción sólida](fraccion-solida/)
 
 ---
 
-## PREGUNTAS FRECUENTES
+### PREGUNTAS FRECUENTES
 Dudas habituales sobre preparación, suspensión, conservación y comportamiento de Wild.
 
 → [Entrar en Preguntas frecuentes](preguntas-frecuentes/)
 
 ---
 
-# EMPEZAR
+## EMPEZAR
 
 No necesitas comprender todo el sistema desde el primer día.
 

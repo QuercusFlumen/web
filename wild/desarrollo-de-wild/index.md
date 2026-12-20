@@ -34,7 +34,7 @@ El verdadero interés estaba en comprender:
 
 ---
 
-# EL DESCUBRIMIENTO DEL BLACKWATER
+## EL DESCUBRIMIENTO DEL BLACKWATER
 
 Uno de los descubrimientos más importantes dentro de Quercus Flumen fue comprender que los sistemas blackwater no dependían únicamente de:
 - color
@@ -56,7 +56,7 @@ Y precisamente ahí comenzó a cambiar completamente la forma de interpretar los
 
 ---
 
-# LOS PRIMEROS BOTÁNICOS
+## LOS PRIMEROS BOTÁNICOS
 
 Gran parte del desarrollo inicial se produjo trabajando directamente con:
 - hojas
@@ -82,7 +82,7 @@ Otros:
 
 ---
 
-# EL PROBLEMA DE LA ESTABILIDAD
+## EL PROBLEMA DE LA ESTABILIDAD
 
 Con el paso del tiempo comenzó a aparecer uno de los retos más importantes de todo el proyecto:
 la estabilidad.
@@ -121,7 +121,7 @@ El verdadero reto era intentar construir entornos:
 
 ---
 
-# EL ROBLE
+## EL ROBLE
 
 Dentro de todas las pruebas desarrolladas, el roble fue mostrando progresivamente uno de los comportamientos más interesantes y equilibrados.
 
@@ -151,7 +151,7 @@ Sino en cómo esa misma hoja evolucionaba con:
 
 ---
 
-# LA HOJA COMO PERFIL EVOLUTIVO
+## LA HOJA COMO PERFIL EVOLUTIVO
 
 Ese cambio fue probablemente uno de los momentos más importantes dentro del desarrollo de Wild.
 
@@ -186,7 +186,7 @@ Y precisamente ahí empezó a aparecer la verdadera arquitectura conceptual de W
 
 ---
 
-# PRESERVAR LA TRANSFORMACIÓN
+## PRESERVAR LA TRANSFORMACIÓN
 
 Dentro del bosque, la hoja continuaría evolucionando constantemente.
 
@@ -212,7 +212,7 @@ El objetivo era conservar determinados comportamientos observados durante la evo
 
 ---
 
-# LA MOLIENDA
+## LA MOLIENDA
 
 Con el tiempo también comenzó a resultar evidente que la molienda modificaba profundamente el comportamiento del producto.
 
@@ -234,7 +234,7 @@ Precisamente ahí Wild comenzó a separarse progresivamente del uso tradicional 
 
 ---
 
-# EL PASO AL CONCENTRADO LÍQUIDO
+## EL PASO AL CONCENTRADO LÍQUIDO
 
 Quercus Flumen comenzó a comprender que trabajar desde extracción líquida permitía desarrollar un entorno:
 - más interpretable
@@ -261,7 +261,7 @@ Especialmente en acuarios:
 
 ---
 
-# PERFIL ORGÁNICO Y COMPLEJIDAD
+## PERFIL ORGÁNICO Y COMPLEJIDAD
 
 Durante todo ese proceso comenzó a resultar evidente que Wild no funcionaba únicamente desde:
 - coloración
@@ -286,7 +286,7 @@ un comportamiento orgánico amplio, progresivo y relativamente equilibrado dentr
 
 ---
 
-# LOS BOTÁNICOS SIGUEN SIENDO IMPORTANTES
+## LOS BOTÁNICOS SIGUEN SIENDO IMPORTANTES
 
 Wild no nace intentando sustituir completamente:
 - hojas
@@ -310,7 +310,7 @@ Intenta reinterpretar parte de sus comportamientos desde una herramienta más fl
 
 ---
 
-# WILD CONTINÚA EVOLUCIONANDO
+## WILD CONTINÚA EVOLUCIONANDO
 
 Wild no debe entenderse como un producto completamente cerrado.
 
@@ -341,7 +341,7 @@ Y sinceramente, probablemente esa parte nunca termine del todo.
 
 ---
 
-## ARTÍCULOS RELACIONADOS
+### ARTÍCULOS RELACIONADOS
 
 Parte importante del desarrollo de Wild también se conecta con distintos artículos relacionados con:
 - transformación vegetal
@@ -363,7 +363,7 @@ Parte importante del desarrollo de Wild también se conecta con distintos artíc
 
 ---
 
-# RECORRER WILD
+## RECORRER WILD
 
 → [Qué es Wild](../que-es-wild/)
 

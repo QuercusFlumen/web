@@ -12,7 +12,7 @@ Cómo cambia el extracto cuando cambia la estructura física.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - la granulometría modificaba profundamente el comportamiento del extracto.
@@ -38,7 +38,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 
 ---
 
-# El paso hacia la molienda
+## El paso hacia la molienda
 
 Durante las primeras fases experimentales:
 - gran parte del trabajo se centraba en:
@@ -62,7 +62,7 @@ Estas observaciones comenzaron progresivamente a transformar el desarrollo metod
 
 ---
 
-# Turbidez y comportamiento real
+## Turbidez y comportamiento real
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - una mayor presencia de partículas no implicaba necesariamente:
@@ -91,7 +91,7 @@ La complejidad del extracto no puede interpretarse únicamente desde transparenc
 
 ---
 
-# Granulometría y extracción
+## Granulometría y extracción
 
 Durante años de pruebas prácticas comenzó a resultar evidente que:
 - partículas más finas aumentaban:
@@ -118,7 +118,7 @@ Estas diferencias comenzaron progresivamente a reforzar la idea de que:
 
 ---
 
-# El formato seco como herramienta
+## El formato seco como herramienta
 
 Uno de los descubrimientos más importantes dentro del desarrollo de Wild fue comprender que:
 - el formato seco y molido ofrecía ventajas metodológicas y funcionales muy importantes frente al concentrado líquido tradicional.
@@ -140,7 +140,7 @@ Comenzó a entenderse como:
 
 ---
 
-# Observación y límites
+## Observación y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como validación científica absoluta,
@@ -161,7 +161,7 @@ La intención es documentar relaciones observadas durante:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Granulometría](../extraccion/granulometria.md)
 - [Wild vs fases individuales](wild-vs-fases-individuales.md)

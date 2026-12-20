@@ -12,7 +12,7 @@ Observación dinámica del sistema y comportamiento del entorno acuático.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante el desarrollo práctico de Wild comenzó a resultar evidente que:
 - muchos aspectos importantes del sistema no podían interpretarse únicamente mediante:
@@ -45,7 +45,7 @@ Con el tiempo:
 
 ---
 
-# El biotopo no es estático
+## El biotopo no es estático
 
 Uno de los patrones más consistentes observados durante la experimentación práctica de Wild fue comprobar que:
 - el sistema cambia continuamente con el tiempo.
@@ -69,7 +69,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# La observación va más allá del color
+## La observación va más allá del color
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es reducir la lectura del sistema únicamente a:
 - oscuridad,
@@ -97,7 +97,7 @@ Por ello:
 
 ---
 
-# El agua responde como un sistema completo
+## El agua responde como un sistema completo
 
 Durante la experimentación práctica de Wild comenzó a observarse que:
 - pequeñas modificaciones relacionadas con:
@@ -123,7 +123,7 @@ Estas diferencias comenzaron progresivamente a reforzar una idea central:
 
 ---
 
-# Tiempo y maduración
+## Tiempo y maduración
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - muchos comportamientos del sistema solo aparecían después de largos periodos de estabilidad y evolución progresiva.
@@ -146,7 +146,7 @@ Por ello:
 
 ---
 
-# Parámetros y comportamiento real
+## Parámetros y comportamiento real
 
 Valores como:
 - pH,
@@ -174,7 +174,7 @@ La estabilidad del biotopo depende profundamente de:
 
 ---
 
-# Wild como herramienta de observación
+## Wild como herramienta de observación
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse únicamente como:
@@ -198,7 +198,7 @@ La intención es:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como explicaciones absolutas,
@@ -230,7 +230,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Agua y mineralización](agua-y-mineralizacion.md)
 - [Evolución temporal](evolucion-temporal.md)

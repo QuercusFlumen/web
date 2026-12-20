@@ -12,7 +12,7 @@ Preservación funcional del extracto Wild.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los descubrimientos más importantes observados durante el desarrollo práctico de Wild fue el comportamiento del extracto bajo congelación.
 
@@ -30,7 +30,7 @@ sino como:
 
 ---
 
-# Wild como sistema progresivo de preservación
+## Wild como sistema progresivo de preservación
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe entenderse únicamente como un producto seco.
@@ -51,7 +51,7 @@ De esta forma:
 
 ---
 
-# Conservación prolongada del extracto
+## Conservación prolongada del extracto
 
 Durante distintas pruebas desarrolladas en Quercus Flumen:
 - la congelación mostró una capacidad considerablemente alta para:
@@ -70,7 +70,7 @@ Estas observaciones comenzaron progresivamente a reforzar la interpretación de 
 
 ---
 
-# Cubiteras y dosificación progresiva
+## Cubiteras y dosificación progresiva
 
 Uno de los sistemas más prácticos desarrollados durante la experimentación de Wild fue:
 - la congelación del extracto mediante cubiteras.
@@ -92,7 +92,7 @@ Además:
 
 ---
 
-# Congelación y comportamiento del extracto
+## Congelación y comportamiento del extracto
 
 Uno de los aspectos más interesantes observados durante las pruebas desarrolladas en Quercus Flumen fue comprobar que:
 - el extracto congelado mantenía posteriormente:
@@ -119,7 +119,7 @@ pueden variar dependiendo de:
 
 ---
 
-# La congelación como extensión metodológica de Wild
+## La congelación como extensión metodológica de Wild
 
 La congelación no debe entenderse únicamente como:
 - una solución logística,
@@ -139,7 +139,7 @@ La congelación permite precisamente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -168,7 +168,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Conservación del extracto](conservacion-del-extracto.md)
 - [Preparación del extracto](preparacion-del-extracto.md)

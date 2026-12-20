@@ -12,7 +12,7 @@ Microvida, superficies activas y evolución ecológica progresiva en sistemas na
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas forestales y naturalistas relativamente maduros:
 - microorganismos,
@@ -52,7 +52,7 @@ En numerosos casos:
 
 ---
 
-# Microfauna y superficies vivas
+## Microfauna y superficies vivas
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas relativamente maduros fue comprobar que:
 - hojas,
@@ -86,7 +86,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Sistemas maduros y evolución progresiva
+## Sistemas maduros y evolución progresiva
 
 Durante numerosas observaciones relacionadas con acuarios naturalistas comenzó a resultar evidente que:
 - numerosos sistemas:
@@ -115,7 +115,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Microfauna y comportamiento bentónico
+## Microfauna y comportamiento bentónico
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas ricos en materia vegetal fue comprobar que:
 - la microfauna:
@@ -140,7 +140,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Gambas, peces y microvida del sistema
+## Gambas, peces y microvida del sistema
 
 Dentro de numerosos acuarios naturalistas:
 - numerosas especies de gambas y peces
@@ -170,7 +170,7 @@ Estas observaciones:
 
 ---
 
-# Microfauna y no únicamente “suciedad”
+## Microfauna y no únicamente “suciedad”
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas de la acuariofilia es reducir:
 - microorganismos,
@@ -197,7 +197,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Microfauna, equilibrio y límites ecológicos
+## Microfauna, equilibrio y límites ecológicos
 
 Durante numerosas observaciones relacionadas con sistemas intensivos comenzó a resultar evidente que:
 - complejidad microbiológica:
@@ -222,7 +222,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Wild y sistemas ecológicamente complejos
+## Wild y sistemas ecológicamente complejos
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -246,7 +246,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todos los sistemas.
@@ -278,7 +278,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Biofilm](biofilm.md)
 - [Descomposición vegetal](descomposicion-vegetal.md)

@@ -12,7 +12,7 @@ Luz, aguas blandas y adaptación vegetal en sistemas naturalistas y blackwater.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas forestales y naturalistas:
 - plantas,
@@ -49,7 +49,7 @@ Forman parte de:
 
 ---
 
-# Plantas y sistemas forestales
+## Plantas y sistemas forestales
 
 Determinadas plantas aparecen frecuentemente asociadas a:
 - sistemas relativamente sombríos,
@@ -79,7 +79,7 @@ Estas observaciones:
 
 ---
 
-# Luz, DOM y coloración del agua
+## Luz, DOM y coloración del agua
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas es que:
 - elevada presencia de DOM y coloración del agua
@@ -111,7 +111,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Epífitas y superficies biológicas
+## Epífitas y superficies biológicas
 
 Dentro de numerosos acuarios naturalistas:
 - plantas epífitas y musgos
@@ -142,7 +142,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Plantas flotantes y estabilidad visual
+## Plantas flotantes y estabilidad visual
 
 Determinadas especies flotantes aparecen frecuentemente asociadas a:
 - sistemas relativamente tranquilos,
@@ -167,7 +167,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Sistemas blackwater y límites vegetales
+## Sistemas blackwater y límites vegetales
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - todas las plantas:
@@ -190,7 +190,7 @@ La estabilidad ecológica continúa siendo considerablemente más importante que
 
 ---
 
-# Plantas, refugio y estructura ecológica
+## Plantas, refugio y estructura ecológica
 
 Durante numerosas observaciones relacionadas con acuarios naturalistas comenzó a resultar evidente que:
 - las plantas:
@@ -213,7 +213,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y sistemas plantados naturalistas
+## Wild y sistemas plantados naturalistas
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -237,7 +237,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -268,7 +268,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Sistemas naturalistas](../../usos/aplicaciones/sistemas-naturalistas.md)
 - [Microbiología y maduración](../../usos/interpretacion-del-sistema/microbiologia-y-maduracion.md)

@@ -12,7 +12,7 @@ Tiempo, transformación y comportamiento de la materia vegetal.
 
 ---
 
-# Introducción
+## Introducción
 
 La observación de distintas fases de transformación de la hoja representa uno de los núcleos conceptuales más importantes de Quercus Flumen y del desarrollo de Wild.
 
@@ -38,7 +38,7 @@ Con el tiempo, gran parte del desarrollo práctico de Wild comenzó precisamente
 
 ---
 
-# La observación que inició todo
+## La observación que inició todo
 
 En las primeras fases de trabajo práctico, muchas hojas aparentemente similares producían comportamientos completamente distintos en agua.
 
@@ -63,7 +63,7 @@ Esa observación terminó convirtiéndose en uno de los pilares conceptuales de 
 
 ---
 
-# La hoja no es un estado único
+## La hoja no es un estado único
 
 En numerosos entornos forestales, las hojas atraviesan múltiples estados intermedios antes de integrarse completamente en el suelo.
 
@@ -82,7 +82,7 @@ En Quercus Flumen, esta evolución progresiva comenzó a interpretarse como una 
 
 ---
 
-# Diferencias observadas entre fases
+## Diferencias observadas entre fases
 
 Con el tiempo, comenzaron a repetirse patrones relativamente consistentes entre distintas fases vegetales.
 
@@ -105,7 +105,7 @@ Sin embargo, tras años de observación práctica comenzaron a repetirse de form
 
 ---
 
-# Relación entre fases y extracción
+## Relación entre fases y extracción
 
 La transformación progresiva de la hoja modifica continuamente:
 - disponibilidad de compuestos,
@@ -128,7 +128,7 @@ Esta observación fue una de las razones por las que Wild dejó progresivamente 
 
 ---
 
-# Relación entre fases y agua
+## Relación entre fases y agua
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que distintas fases vegetales parecían modificar no solo:
 - color,
@@ -149,7 +149,7 @@ Con el tiempo, esta observación comenzó a desempeñar un papel fundamental en 
 
 ---
 
-# Por qué Wild utiliza 3 fases
+## Por qué Wild utiliza 3 fases
 
 Wild no utiliza una única fase vegetal.
 
@@ -171,7 +171,7 @@ La intención era trabajar sobre perfiles vegetales complementarios capaces de g
 
 ---
 
-# Selección y preservación de fases
+## Selección y preservación de fases
 
 Con el tiempo, una de las ideas más importantes del desarrollo práctico de Wild fue comprender que la evolución de la hoja no era infinita ni lineal.
 
@@ -192,7 +192,7 @@ La intención era conservar parte del perfil observado en fases concretas antes 
 
 ---
 
-# Lo que Wild no intenta hacer
+## Lo que Wild no intenta hacer
 
 Wild no intenta reproducir artificialmente un único parámetro aislado.
 
@@ -209,7 +209,7 @@ La intención de Wild es trabajar sobre relaciones observadas entre:
 
 ---
 
-# Observación y reinterpretación
+## Observación y reinterpretación
 
 Muchas de las observaciones relacionadas con fases de hoja aparecieron antes de encontrar referencias bibliográficas concretas capaces de contextualizarlas parcialmente.
 
@@ -228,7 +228,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relación con bosque
+## Relación con bosque
 
 La observación de fases vegetales no puede separarse completamente del entorno forestal donde se desarrollan.
 
@@ -249,7 +249,7 @@ Por ello, en Quercus Flumen la hoja no se interpreta únicamente como materia ve
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Transformación en suelo](transformacion-en-suelo.md)
 - [Degradación vegetal](degradacion-vegetal.md)

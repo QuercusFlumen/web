@@ -33,7 +33,7 @@ Gran parte del comportamiento posterior de Wild depende precisamente de esa inte
 
 ---
 
-# AGUA COMO SISTEMA QUÍMICO COMPLEJO
+## AGUA COMO SISTEMA QUÍMICO COMPLEJO
 
 Las aguas naturales funcionan mediante equilibrio dinámico entre múltiples procesos químicos simultáneos.
 
@@ -63,7 +63,7 @@ Quercus Flumen intenta comprender mejor parte de esa interacción.
 
 ---
 
-# QUÍMICA Y MATERIA ORGÁNICA
+## QUÍMICA Y MATERIA ORGÁNICA
 
 Gran parte de la química natural de sistemas forestales y blackwater se encuentra relacionada con interacción entre agua y materia orgánica.
 
@@ -84,7 +84,7 @@ Muchos de estos procesos continúan evolucionando incluso después de finalizar 
 
 ---
 
-# pH Y ESTABILIDAD
+## pH Y ESTABILIDAD
 
 El pH representa uno de los parámetros más relevantes dentro de sistemas acuáticos naturales y extractos orgánicos.
 
@@ -110,7 +110,7 @@ Lo interpreta como parte de una interacción química mucho más amplia.
 
 ---
 
-# CONDUCTIVIDAD Y COMPORTAMIENTO DEL SISTEMA
+## CONDUCTIVIDAD Y COMPORTAMIENTO DEL SISTEMA
 
 La conductividad permite observar parcialmente la presencia de compuestos disueltos dentro del agua.
 
@@ -138,7 +138,7 @@ Estas observaciones reforzaron nuevamente uno de los principios fundamentales de
 
 ---
 
-# AGUA NATURAL Y GEOQUÍMICA
+## AGUA NATURAL Y GEOQUÍMICA
 
 Parte importante del comportamiento químico del agua depende también de:
 
@@ -159,7 +159,7 @@ Quercus Flumen intenta mantener coherencia conceptual con esa visión dinámica 
 
 ---
 
-# QUÍMICA Y SISTEMAS BLACKWATER
+## QUÍMICA Y SISTEMAS BLACKWATER
 
 Los sistemas blackwater representan uno de los ejemplos más interesantes de interacción entre:
 
@@ -179,10 +179,10 @@ Quercus Flumen utiliza parte de esta comprensión como referencia conceptual den
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Stumm, W., & Morgan, J. J. (1996)
-### *Aquatic Chemistry*
+### Stumm, W., & Morgan, J. J. (1996)
+#### *Aquatic Chemistry*
 
 Una de las referencias más importantes de química acuática moderna.
 
@@ -194,8 +194,8 @@ Especialmente relevante para:
 
 ---
 
-## Thurman, E. M. (1985)
-### *Organic Geochemistry of Natural Waters*
+### Thurman, E. M. (1985)
+#### *Organic Geochemistry of Natural Waters*
 
 Referencia central para comprender:
 - materia orgánica disuelta
@@ -205,8 +205,8 @@ Referencia central para comprender:
 
 ---
 
-## Drever, J. I.
-### *The Geochemistry of Natural Waters*
+### Drever, J. I.
+#### *The Geochemistry of Natural Waters*
 
 Referencia importante sobre:
 - geoquímica acuática
@@ -215,8 +215,8 @@ Referencia importante sobre:
 
 ---
 
-## Hem, J. D.
-### *Study and Interpretation of the Chemical Characteristics of Natural Water*
+### Hem, J. D.
+#### *Study and Interpretation of the Chemical Characteristics of Natural Water*
 
 Obra clásica sobre:
 - química natural del agua
@@ -225,7 +225,7 @@ Obra clásica sobre:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 La química acuática aporta parte de la base conceptual utilizada para interpretar:
 
@@ -246,7 +246,7 @@ Las utiliza para comprender mejor cómo interactúan progresivamente agua, mater
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 El agua no funciona como un elemento aislado o estático.
 
@@ -267,7 +267,7 @@ Quercus Flumen intenta comprender mejor parte de esa interacción química progr
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Agua](/docs/ciencia/agua/)
 - [Química](/articulos/agua-y-quimica/)

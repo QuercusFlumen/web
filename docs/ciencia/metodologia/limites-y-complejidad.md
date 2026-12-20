@@ -12,7 +12,7 @@ La dificultad de interpretar sistemas orgánicos reales.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que:
 - agua,
@@ -34,7 +34,7 @@ no intentando simplificarla artificialmente.
 
 ---
 
-# Sistemas dinámicos y no lineales
+## Sistemas dinámicos y no lineales
 
 En numerosos sistemas relacionados con:
 - blackwater,
@@ -70,7 +70,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central de
 
 ---
 
-# Los límites de la interpretación
+## Los límites de la interpretación
 
 Uno de los aspectos más importantes aprendidos durante el desarrollo práctico de Wild fue comprender que:
 - observar patrones repetidos
@@ -92,7 +92,7 @@ La intención no es presentar:
 
 ---
 
-# Complejidad y metodología
+## Complejidad y metodología
 
 Durante años de observación práctica comenzó a resultar evidente que:
 - simplificar excesivamente el comportamiento del agua y de la materia vegetal
@@ -111,7 +111,7 @@ no alrededor de:
 
 ---
 
-# Complejidad y bibliografía científica
+## Complejidad y bibliografía científica
 
 A medida que avanzaba el desarrollo práctico de Wild:
 - microbiología,
@@ -135,7 +135,7 @@ Sin embargo:
 
 ---
 
-# Complejidad y Wild
+## Complejidad y Wild
 
 Wild nace directamente de:
 - observación forestal,
@@ -160,7 +160,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de aceptar:
 
 ---
 
-# Una metodología abierta
+## Una metodología abierta
 
 Uno de los aspectos más importantes dentro de Quercus Flumen es comprender que:
 - Wild no pretende cerrar completamente el sistema.
@@ -189,7 +189,7 @@ puede interactuar de forma diferente con:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La intención de Quercus Flumen no es sustituir:
 - validación científica formal,
@@ -209,7 +209,7 @@ Gran parte de esta documentación debe entenderse como:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Interpretación de resultados](interpretacion-de-resultados.md)
 - [Observación y repetición](observacion-y-repeticion.md)

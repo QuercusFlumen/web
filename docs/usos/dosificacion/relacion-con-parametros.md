@@ -12,7 +12,7 @@ Agua, mineralización y respuesta del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse un patrón repetido:
 - el mismo extracto podía producir comportamientos completamente distintos dependiendo del agua utilizada y de las condiciones generales del sistema.
@@ -39,7 +39,7 @@ Con el tiempo:
 
 ---
 
-# Los parámetros ayudan, pero no explican completamente el sistema
+## Los parámetros ayudan, pero no explican completamente el sistema
 
 Valores como:
 - pH,
@@ -74,7 +74,7 @@ Por ello:
 
 ---
 
-# Aguas blandas y sistemas de baja mineralización
+## Aguas blandas y sistemas de baja mineralización
 
 Durante gran parte de la experimentación desarrollada en Quercus Flumen:
 - las aguas:
@@ -97,7 +97,7 @@ En numerosos casos:
 
 ---
 
-# Sistemas mineralizados y respuesta diferente
+## Sistemas mineralizados y respuesta diferente
 
 Durante distintas pruebas también comenzó a observarse que:
 - aguas considerablemente mineralizadas:
@@ -120,7 +120,7 @@ Estas diferencias reforzaron progresivamente una idea importante:
 
 ---
 
-# pH y comportamiento del agua
+## pH y comportamiento del agua
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprender que:
 - el pH no debe interpretarse de forma aislada.
@@ -145,7 +145,7 @@ Por ello:
 
 ---
 
-# Conductividad y carga soluble
+## Conductividad y carga soluble
 
 Durante las pruebas desarrolladas con distintas fases vegetales comenzaron a observarse diferencias importantes relacionadas con:
 - conductividad,
@@ -170,7 +170,7 @@ Estas observaciones reforzaron una idea importante:
 
 ---
 
-# La respuesta del sistema evoluciona con el tiempo
+## La respuesta del sistema evoluciona con el tiempo
 
 Durante numerosas pruebas realizadas en Quercus Flumen comenzó a repetirse otro patrón importante:
 - la respuesta del sistema cambiaba progresivamente con la maduración del biotopo.
@@ -196,7 +196,7 @@ Por ello:
 
 ---
 
-# Parámetros y observación del biotopo
+## Parámetros y observación del biotopo
 
 Wild no pretende:
 - imponer:
@@ -218,7 +218,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como relaciones absolutas,
@@ -249,7 +249,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Construcción progresiva](construccion-progresiva.md)
 - [Interpretación del color](interpretacion-del-color.md)

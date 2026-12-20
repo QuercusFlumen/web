@@ -12,7 +12,7 @@ Interacción entre transformación vegetal, agua y extracción.
 
 ---
 
-# Introducción
+## Introducción
 
 La liberación de compuestos representa uno de los procesos más importantes dentro de la interacción entre:
 - materia vegetal,
@@ -35,7 +35,7 @@ En Quercus Flumen, gran parte del desarrollo conceptual de Wild nace precisament
 
 ---
 
-# La liberación no es uniforme
+## La liberación no es uniforme
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que la liberación de compuestos no ocurría de forma lineal ni homogénea.
 
@@ -52,7 +52,7 @@ Estas diferencias comenzaron progresivamente a desempeñar un papel central en e
 
 ---
 
-# Transformación vegetal y disponibilidad de compuestos
+## Transformación vegetal y disponibilidad de compuestos
 
 A medida que la hoja evoluciona:
 - cambia su estructura,
@@ -76,7 +76,7 @@ pueden alterar profundamente:
 
 ---
 
-# Temperatura y extracción
+## Temperatura y extracción
 
 La temperatura influye directamente sobre:
 - velocidad de liberación,
@@ -97,7 +97,7 @@ En numerosos casos:
 
 ---
 
-# Liberación progresiva
+## Liberación progresiva
 
 Uno de los aspectos más importantes observados en determinados estados vegetales fue que algunas fases parecían:
 - liberar compuestos rápidamente,
@@ -116,7 +116,7 @@ sino también sobre:
 
 ---
 
-# Liberación de compuestos y agua
+## Liberación de compuestos y agua
 
 La interacción entre:
 - agua,
@@ -136,7 +136,7 @@ La complejidad del agua no puede interpretarse únicamente mediante coloración 
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - transformación vegetal,
@@ -156,7 +156,7 @@ Gran parte de esa metodología se construyó precisamente alrededor de la combin
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La liberación de compuestos en sistemas vegetales continúa siendo un proceso extraordinariamente complejo y dinámico.
 
@@ -172,7 +172,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fases de hoja](fases-de-hoja.md)
 - [Selección de fases](seleccion-de-fases.md)

@@ -28,7 +28,7 @@ Participa activamente en:
 
 ---
 
-# EL SUELO COMO SISTEMA VIVO
+## EL SUELO COMO SISTEMA VIVO
 
 Los suelos forestales funcionan mediante interacción continua entre:
 
@@ -46,7 +46,7 @@ La hojarasca evoluciona progresivamente mediante interacción constante con ese 
 
 ---
 
-# HUMEDAD Y TRANSFORMACIÓN
+## HUMEDAD Y TRANSFORMACIÓN
 
 La humedad representa uno de los factores más importantes dentro de la evolución del suelo forestal.
 
@@ -66,7 +66,7 @@ Muchos procesos de transformación vegetal dependen profundamente de interacció
 
 ---
 
-# MICROBIOLOGÍA DEL SUELO
+## MICROBIOLOGÍA DEL SUELO
 
 Los microorganismos del suelo participan activamente en:
 
@@ -91,7 +91,7 @@ Todos ellos forman parte activa de la evolución forestal del sistema.
 
 ---
 
-# SUELO Y HUMIFICACIÓN
+## SUELO Y HUMIFICACIÓN
 
 Parte importante de la formación de materia orgánica estable depende precisamente de interacción prolongada entre:
 
@@ -107,7 +107,7 @@ Los procesos de humificación representan una evolución lenta y progresiva de m
 
 ---
 
-# INTERACCIÓN SUELO-HOJA
+## INTERACCIÓN SUELO-HOJA
 
 La hoja no evoluciona aislada tras caer al bosque.
 
@@ -128,7 +128,7 @@ Parte importante de las diferencias observadas posteriormente durante extracció
 
 ---
 
-# SUELO Y AGUA
+## SUELO Y AGUA
 
 Los suelos forestales también modifican profundamente el comportamiento del agua mediante:
 
@@ -144,7 +144,7 @@ La relación entre suelo y agua forma parte de una misma dinámica ecológica co
 
 ---
 
-# ESTABILIDAD Y TIEMPO
+## ESTABILIDAD Y TIEMPO
 
 Los procesos forestales relacionados con suelo y transformación orgánica necesitan:
 
@@ -160,10 +160,10 @@ Quercus Flumen comparte parcialmente esta visión lenta y acumulativa de la evol
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Jenny, H.
-### *Factors of Soil Formation*
+### Jenny, H.
+#### *Factors of Soil Formation*
 
 Obra clásica sobre:
 - formación de suelos
@@ -172,8 +172,8 @@ Obra clásica sobre:
 
 ---
 
-## Brady, N. C., & Weil, R. R.
-### *The Nature and Properties of Soils*
+### Brady, N. C., & Weil, R. R.
+#### *The Nature and Properties of Soils*
 
 Referencia importante sobre:
 - comportamiento del suelo
@@ -183,8 +183,8 @@ Referencia importante sobre:
 
 ---
 
-## Paul, E. A.
-### *Soil Microbiology, Ecology and Biochemistry*
+### Paul, E. A.
+#### *Soil Microbiology, Ecology and Biochemistry*
 
 Base importante relacionada con:
 - microbiología del suelo
@@ -193,8 +193,8 @@ Base importante relacionada con:
 
 ---
 
-## Stevenson, F. J. (1994)
-### *Humus Chemistry*
+### Stevenson, F. J. (1994)
+#### *Humus Chemistry*
 
 Muy relevante para:
 - humificación
@@ -203,7 +203,7 @@ Muy relevante para:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 La documentación relacionada con suelos y transformación forestal aporta parte del marco conceptual utilizado para interpretar:
 
@@ -224,7 +224,7 @@ Forma parte activa de la evolución posterior del sistema vegetal.
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 El suelo forestal no funciona como un entorno pasivo.
 
@@ -246,7 +246,7 @@ Quercus Flumen intenta comprender mejor cómo parte de esa evolución puede infl
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Transformación vegetal](transformacion-vegetal.md)
 - [Microbiología](microbiologia.md)

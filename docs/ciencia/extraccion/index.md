@@ -13,7 +13,7 @@ Agua, materia vegetal y construcción del extracto.
 
 ---
 
-# Introducción
+## Introducción
 
 La extracción representa uno de los núcleos metodológicos más importantes dentro del desarrollo de Wild.
 
@@ -41,7 +41,7 @@ Comenzó a desarrollarse como un sistema construido alrededor de:
 
 ---
 
-# Navegación principal
+## Navegación principal
 
 - [Fundamentos de extracción](fundamentos-de-extraccion.md)
 - [Granulometría](granulometria.md)
@@ -53,7 +53,7 @@ Comenzó a desarrollarse como un sistema construido alrededor de:
 
 ---
 
-# Extracción y transformación vegetal
+## Extracción y transformación vegetal
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que distintas fases vegetales reaccionaban de forma considerablemente diferente durante extracción.
 
@@ -77,7 +77,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central de
 
 ---
 
-# El agua como parte activa del proceso
+## El agua como parte activa del proceso
 
 En Quercus Flumen, el agua no se interpreta únicamente como un medio pasivo de extracción.
 
@@ -103,7 +103,7 @@ Gran parte del desarrollo práctico de Wild se realizó precisamente en:
 
 ---
 
-# Extracción y observación práctica
+## Extracción y observación práctica
 
 Durante años de trabajo práctico comenzaron a repetirse observaciones importantes:
 - extractos visualmente similares evolucionaban de forma completamente distinta,
@@ -118,7 +118,7 @@ Con el tiempo, Wild comenzó progresivamente a construirse alrededor de:
 
 ---
 
-# Extracción y Wild
+## Extracción y Wild
 
 Wild no nace únicamente de intentar generar:
 - coloración intensa,
@@ -142,7 +142,7 @@ Muchas de las diferencias observadas durante años de trabajo práctico parecía
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La extracción vegetal continúa siendo un sistema extraordinariamente complejo y dinámico.
 
@@ -158,7 +158,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Transformación vegetal](../transformacion-vegetal/)
 - [Agua](../agua/)

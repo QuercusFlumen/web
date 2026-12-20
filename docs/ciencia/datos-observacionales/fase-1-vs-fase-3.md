@@ -12,7 +12,7 @@ Comparativa observacional entre perfiles vegetales distintos.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - distintas fases vegetales producían comportamientos claramente diferentes en extracción y evolución posterior del agua.
@@ -32,7 +32,7 @@ La comparativa entre fase 1 y fase 3 representa uno de los ejemplos más claros 
 
 ---
 
-# Contexto de la prueba
+## Contexto de la prueba
 
 Las pruebas realizadas en Quercus Flumen comenzaron inicialmente trabajando con:
 - distintas fases vegetales,
@@ -62,7 +62,7 @@ Estas diferencias comenzaron progresivamente a desempeñar un papel central dent
 
 ---
 
-# Diferencias observadas
+## Diferencias observadas
 
 En numerosas comparativas prácticas comenzaron a repetirse diferencias relacionadas con:
 
@@ -92,7 +92,7 @@ Representan perfiles funcionales distintos.
 
 ---
 
-# Conductividad y carga soluble
+## Conductividad y carga soluble
 
 Durante distintas pruebas observacionales comenzó a resultar evidente que:
 - determinados perfiles más evolucionados parecían generar:
@@ -111,7 +111,7 @@ Estas observaciones comenzaron progresivamente a reforzar la idea de que:
 
 ---
 
-# Interpretación dentro de Wild
+## Interpretación dentro de Wild
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - no parecía existir una única fase “superior” universal.
@@ -134,7 +134,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esta interpre
 
 ---
 
-# Observación y límites
+## Observación y límites
 
 Las observaciones presentes en esta comparativa:
 - no deben interpretarse como validación científica absoluta,
@@ -155,7 +155,7 @@ La intención es documentar diferencias observadas durante años de:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fases de hoja](../transformacion-vegetal/fases-de-hoja.md)
 - [Selección de fases](../transformacion-vegetal/seleccion-de-fases.md)

@@ -12,7 +12,7 @@ Mineralización, materia orgánica y comportamiento del agua.
 
 ---
 
-# Introducción
+## Introducción
 
 La conductividad representa una medida indirecta de la capacidad del agua para transportar corriente eléctrica mediante iones disueltos.
 
@@ -31,7 +31,7 @@ la interpretación de la conductividad puede resultar considerablemente más com
 
 ---
 
-# Conductividad y mineralización
+## Conductividad y mineralización
 
 En términos generales, aguas con mayor cantidad de sales e iones disueltos presentan conductividades más elevadas.
 
@@ -50,7 +50,7 @@ Por ello, aguas de ósmosis o aguas extremadamente blandas suelen presentar valo
 
 ---
 
-# Conductividad y materia orgánica
+## Conductividad y materia orgánica
 
 En sistemas blackwater, la conductividad no depende únicamente de mineralización clásica.
 
@@ -69,7 +69,7 @@ En numerosos casos:
 
 ---
 
-# Conductividad y extracción
+## Conductividad y extracción
 
 Durante procesos de extracción vegetal, la conductividad puede aumentar debido a la liberación de:
 - compuestos orgánicos,
@@ -85,7 +85,7 @@ La composición del extracto, el grado de transformación vegetal y el agua util
 
 ---
 
-# Conductividad y estabilidad
+## Conductividad y estabilidad
 
 La conductividad tampoco debe interpretarse como un indicador absoluto de estabilidad biológica o calidad del agua.
 
@@ -99,7 +99,7 @@ Por ello, en Quercus Flumen la conductividad se interpreta como:
 
 ---
 
-# Conductividad en sistemas blackwater
+## Conductividad en sistemas blackwater
 
 Muchos entornos blackwater naturales presentan:
 - mineralización extremadamente baja,
@@ -116,7 +116,7 @@ Gran parte del desarrollo práctico de Wild se realizó precisamente en aguas de
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 La interacción entre Wild y el agua utilizada puede modificar significativamente:
 - conductividad,
@@ -128,7 +128,7 @@ Por ello, la interpretación de resultados en Quercus Flumen no se basa únicame
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La relación entre conductividad, materia orgánica y comportamiento del agua continúa siendo extraordinariamente compleja.
 
@@ -141,7 +141,7 @@ La intención de Quercus Flumen no es reducir estos sistemas a explicaciones sim
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Blackwater](blackwater.md)
 - [DOM, DOC y CDOM](dom.md)

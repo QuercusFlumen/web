@@ -12,7 +12,7 @@ Estructura visual, complejidad ambiental y ocupación natural del espacio.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas forestales y naturalistas:
 - raíces,
@@ -44,7 +44,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# Refugio y comportamiento natural
+## Refugio y comportamiento natural
 
 Durante numerosas observaciones relacionadas con acuarios naturalistas comenzó a resultar evidente que:
 - determinadas especies asociadas a sistemas forestales:
@@ -71,7 +71,7 @@ En numerosos casos:
 
 ---
 
-# Líneas de visión y complejidad ambiental
+## Líneas de visión y complejidad ambiental
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas fue comprobar que:
 - la complejidad visual del entorno parece modificar profundamente el comportamiento de numerosas especies.
@@ -106,7 +106,7 @@ Mientras que:
 
 ---
 
-# Bettas wild y microhábitats forestales
+## Bettas wild y microhábitats forestales
 
 Determinadas especies de bettas wild aparecen especialmente asociadas a:
 - sistemas ricos en:
@@ -134,7 +134,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Cíclidos enanos y ocupación territorial
+## Cíclidos enanos y ocupación territorial
 
 Dentro de numerosos sistemas naturalistas:
 - distintas especies de:
@@ -162,7 +162,7 @@ En numerosos casos:
 
 ---
 
-# Discos, altums y verticalidad visual
+## Discos, altums y verticalidad visual
 
 Determinadas especies asociadas a grandes sistemas amazónicos forestales parecen especialmente relacionadas con:
 - verticalidad,
@@ -191,7 +191,7 @@ Estas observaciones:
 
 ---
 
-# Refugio, estabilidad y no únicamente decoración
+## Refugio, estabilidad y no únicamente decoración
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del naturalismo es reducir:
 - hojas,
@@ -214,7 +214,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y estructura ambiental del sistema
+## Wild y estructura ambiental del sistema
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse únicamente como:
@@ -237,7 +237,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -267,7 +267,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Peces blackwater](peces-blackwater.md)
 - [Sistemas naturalistas](../../usos/aplicaciones/sistemas-naturalistas.md)

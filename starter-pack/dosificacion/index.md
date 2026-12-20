@@ -30,10 +30,10 @@ la mejor forma de utilizar Wild suele ser:
 
 ---
 
-# DOSIFICACIÓN ORIENTATIVA
+## DOSIFICACIÓN ORIENTATIVA
 
-## 0,2 mL/L  
-### Construcción progresiva
+### 0,2 mL/L  
+#### Construcción progresiva
 
 Uso suave y especialmente interesante para:
 - primeros contactos con Wild
@@ -48,8 +48,8 @@ introducir Wild lentamente y observar cómo evoluciona el sistema con estabilida
 
 ---
 
-## 1 mL/L  
-### Uso standard recomendado
+### 1 mL/L  
+#### Uso standard recomendado
 
 La dosificación que mejor representa:
 el comportamiento general de Wild dentro de la mayoría de sistemas.
@@ -72,8 +72,8 @@ representa el mejor punto de equilibrio entre:
 
 ---
 
-## 2 mL/L  
-### Blackwater profundo
+### 2 mL/L  
+#### Blackwater profundo
 
 Uso más intenso y normalmente orientado a:
 - sistemas más maduros
@@ -90,7 +90,7 @@ la evolución del sistema suele requerir:
 
 ---
 
-# DOSIS MÁS ALTAS
+## DOSIS MÁS ALTAS
 
 Wild puede utilizarse en concentraciones superiores.
 
@@ -105,7 +105,7 @@ dentro de sistemas relativamente estables y con usuarios que ya comprenden bien:
 
 ---
 
-# WILD NO BUSCA SOLO OSCURECER
+## WILD NO BUSCA SOLO OSCURECER
 
 Muy importante:
 
@@ -138,7 +138,7 @@ La observación debe centrarse también en:
 
 ---
 
-# CADA ACUARIO RESPONDE DISTINTO
+## CADA ACUARIO RESPONDE DISTINTO
 
 No existe:
 una única dosificación perfecta para todos los sistemas.
@@ -162,7 +162,7 @@ la progresividad suele funcionar mejor que los cambios bruscos.
 
 ---
 
-# UNA EVOLUCIÓN PROGRESIVA
+## UNA EVOLUCIÓN PROGRESIVA
 
 Muchos de los comportamientos más interesantes de Wild:
 aparecen con el tiempo.
@@ -180,7 +180,7 @@ forman parte importante del comportamiento natural de Wild.
 
 ---
 
-# RELACIONADO
+## RELACIONADO
 
 → [Preparación](../preparacion/)
 

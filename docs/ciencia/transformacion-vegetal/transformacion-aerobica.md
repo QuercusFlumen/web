@@ -12,7 +12,7 @@ Oxígeno, humedad y evolución controlada de materia vegetal.
 
 ---
 
-# Introducción
+## Introducción
 
 En determinados entornos forestales, parte de la materia vegetal acumulada atraviesa procesos de transformación relacionados con:
 - humedad,
@@ -32,7 +32,7 @@ Con el tiempo, estas observaciones comenzaron a interpretarse como parte de proc
 
 ---
 
-# Transformación aeróbica y materia vegetal
+## Transformación aeróbica y materia vegetal
 
 La transformación aeróbica no debe interpretarse como un proceso único o perfectamente lineal.
 
@@ -53,7 +53,7 @@ En Quercus Flumen, estos estados comenzaron a resultar especialmente interesante
 
 ---
 
-# Cambios observados durante transformación
+## Cambios observados durante transformación
 
 Durante años de observación en bosque y pruebas prácticas, determinadas fases asociadas a transformación aeróbica parecían modificar:
 - velocidad de extracción,
@@ -76,7 +76,7 @@ Sin embargo, comenzaban a resultar evidentes durante:
 
 ---
 
-# Oxígeno y evolución controlada
+## Oxígeno y evolución controlada
 
 Uno de los aspectos más importantes dentro del desarrollo conceptual de Wild fue comprender que pequeñas variaciones en:
 - humedad,
@@ -102,7 +102,7 @@ La intención era permitir determinadas transformaciones orgánicas aeróbicas o
 
 ---
 
-# Transformación aeróbica y agua
+## Transformación aeróbica y agua
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que determinadas fases vegetales asociadas a transformación aeróbica parecían modificar profundamente:
 - dinámica orgánica,
@@ -120,7 +120,7 @@ La materia vegetal no puede interpretarse únicamente mediante apariencia visual
 
 ---
 
-# Transformación aeróbica y extracción
+## Transformación aeróbica y extracción
 
 La evolución aeróbica modifica progresivamente:
 - disponibilidad de compuestos,
@@ -140,7 +140,7 @@ Estas diferencias desempeñaron un papel importante en la evolución conceptual 
 
 ---
 
-# Preservación de fases
+## Preservación de fases
 
 La evolución vegetal continúa progresivamente en bosque hasta integrarse completamente en sistemas de transformación orgánica y suelo forestal.
 
@@ -155,7 +155,7 @@ La intención era conservar parte del perfil observado en momentos específicos 
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - humedad,
@@ -175,7 +175,7 @@ La intención es trabajar sobre comprensión y selección de determinados estado
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los procesos relacionados con transformación vegetal aeróbica continúan siendo extraordinariamente complejos y dinámicos.
 
@@ -191,7 +191,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fases de hoja](fases-de-hoja.md)
 - [Transformación en suelo](transformacion-en-suelo.md)

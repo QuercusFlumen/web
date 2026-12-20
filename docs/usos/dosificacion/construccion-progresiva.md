@@ -12,7 +12,7 @@ Evolución gradual del sistema y adaptación progresiva del biotopo.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a repetirse un patrón bastante consistente:
 - los sistemas más estables rara vez aparecían de forma inmediata.
@@ -28,7 +28,7 @@ Con el tiempo:
 
 ---
 
-# El sistema cambia con el tiempo
+## El sistema cambia con el tiempo
 
 La incorporación de extracto vegetal:
 - no modifica únicamente coloración o apariencia visual del agua.
@@ -53,7 +53,7 @@ Estas diferencias comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Incorporaciones pequeñas y repetidas
+## Incorporaciones pequeñas y repetidas
 
 En numerosos casos:
 - pequeñas incorporaciones repetidas de extracto:
@@ -77,7 +77,7 @@ Estas observaciones comenzaron a repetirse especialmente en:
 
 ---
 
-# Intensidad y estabilidad no son equivalentes
+## Intensidad y estabilidad no son equivalentes
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - mayor intensidad visual implica automáticamente:
@@ -106,7 +106,7 @@ Por ello:
 
 ---
 
-# La respuesta depende del estado del biotopo
+## La respuesta depende del estado del biotopo
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprender que:
 - el mismo extracto podía comportarse de forma completamente distinta dependiendo del estado general del sistema.
@@ -141,7 +141,7 @@ Mientras que:
 
 ---
 
-# Construcción progresiva y lectura del sistema
+## Construcción progresiva y lectura del sistema
 
 La construcción progresiva no debe interpretarse únicamente como:
 - añadir pequeñas cantidades de extracto.
@@ -167,7 +167,7 @@ Por ello:
 
 ---
 
-# Wild como herramienta dinámica
+## Wild como herramienta dinámica
 
 Wild no pretende:
 - imponer una única intensidad,
@@ -184,7 +184,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -215,7 +215,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Niveles de aporte orgánico](niveles-de-aporte-organico.md)
 - [Interpretación del color](interpretacion-del-color.md)

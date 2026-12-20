@@ -11,7 +11,7 @@ Refugio, estructuras, territorialidad y relación entre organismos y entorno acu
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos ecosistemas acuáticos:
 - raíces,
@@ -62,7 +62,7 @@ sobre dinámicas frecuentemente observadas en:
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 - Habitat complexity
 - Shelter behavior
@@ -77,11 +77,11 @@ sobre dinámicas frecuentemente observadas en:
 
 ---
 
-# Bibliografía seleccionada
+## Bibliografía seleccionada
 
-## Complejidad ambiental
+### Complejidad ambiental
 
-### Tews, J. et al. (2004)
+#### Tews, J. et al. (2004)
 
 ```text
 Animal species diversity driven by habitat heterogeneity/diversity.
@@ -92,7 +92,7 @@ Relación entre heterogeneidad ambiental y complejidad ecológica.
 
 ---
 
-### Bell, S. S. et al. (1991)
+#### Bell, S. S. et al. (1991)
 
 ```text
 Habitat structure: the physical arrangement of objects in space.
@@ -103,9 +103,9 @@ Importancia ecológica de las estructuras físicas en hábitats naturales.
 
 ---
 
-## Refugio y comportamiento
+### Refugio y comportamiento
 
-### Kopp, R. et al. (2007)
+#### Kopp, R. et al. (2007)
 
 ```text
 The influence of environmental complexity on fish behaviour.
@@ -116,7 +116,7 @@ Relación entre complejidad ambiental y comportamiento de peces.
 
 ---
 
-### Huntingford, F. A. (2004)
+#### Huntingford, F. A. (2004)
 
 ```text
 Implications of domestication and rearing conditions for the behaviour of cultivated fishes.
@@ -127,9 +127,9 @@ Estrés, comportamiento y entorno estructural en peces.
 
 ---
 
-## Territorialidad y ocupación espacial
+### Territorialidad y ocupación espacial
 
-### Grant, J. W. A. & Kramer, D. L. (1990)
+#### Grant, J. W. A. & Kramer, D. L. (1990)
 
 ```text
 Territory size as a predictor of the upper limit to population density.
@@ -140,7 +140,7 @@ Territorialidad y organización espacial de organismos acuáticos.
 
 ---
 
-### Sloman, K. A. et al. (2000)
+#### Sloman, K. A. et al. (2000)
 
 ```text
 Socially induced changes in oxygen consumption and recovery in brown trout.
@@ -151,9 +151,9 @@ Relación entre interacción social, estrés y entorno.
 
 ---
 
-## Refugio vegetal y raíces sumergidas
+### Refugio vegetal y raíces sumergidas
 
-### Gregory, S. V. et al. (1991)
+#### Gregory, S. V. et al. (1991)
 
 ```text
 An ecosystem perspective of riparian zones.
@@ -164,7 +164,7 @@ Relación entre vegetación, refugio y funcionamiento ecológico acuático.
 
 ---
 
-### Ward, J. V. et al. (1999)
+#### Ward, J. V. et al. (1999)
 
 ```text
 Biodiversity of floodplain river ecosystems.
@@ -175,9 +175,9 @@ Importancia de estructuras naturales complejas en ecosistemas acuáticos.
 
 ---
 
-## Complejidad ecológica y estabilidad
+### Complejidad ecológica y estabilidad
 
-### Begon, M. et al. (2006)
+#### Begon, M. et al. (2006)
 
 ```text
 Ecology: From Individuals to Ecosystems.
@@ -188,7 +188,7 @@ Ecología general y relación entre organismos y entorno.
 
 ---
 
-### Odum, E. P. (1969)
+#### Odum, E. P. (1969)
 
 ```text
 The strategy of ecosystem development.
@@ -199,7 +199,7 @@ Complejidad ecológica y evolución progresiva de ecosistemas.
 
 ---
 
-# Relación con Quercus Flumen
+## Relación con Quercus Flumen
 
 Dentro de Quercus Flumen:
 - esta bibliografía ayuda a contextualizar:
@@ -227,7 +227,7 @@ La intención es:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Peces blackwater](../fauna-y-flora/peces/peces-blackwater.md)
 - [Comportamiento y refugio](../fauna-y-flora/peces/comportamiento-y-refugio.md)

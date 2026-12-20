@@ -12,7 +12,7 @@ Estabilidad, comportamiento dinámico y complejidad del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes dentro de la filosofía desarrollada en Quercus Flumen es comprender que:
 - los sistemas blackwater y naturalistas complejos no deben interpretarse como:
@@ -40,7 +40,7 @@ Por ello:
 
 ---
 
-# Complejidad y estabilidad
+## Complejidad y estabilidad
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - aumentar intensidad orgánica implica automáticamente:
@@ -70,7 +70,7 @@ La intención es trabajar sobre:
 
 ---
 
-# El sistema responde como un conjunto
+## El sistema responde como un conjunto
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - los distintos elementos del sistema no funcionan de forma aislada.
@@ -102,7 +102,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# Oxigenación y carga orgánica
+## Oxigenación y carga orgánica
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó progresivamente a resultar evidente que:
 - la relación entre:
@@ -130,7 +130,7 @@ Por ello:
 
 ---
 
-# Parámetros y comportamiento real del sistema
+## Parámetros y comportamiento real del sistema
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - parámetros aislados no explican completamente el comportamiento real del sistema.
@@ -159,7 +159,7 @@ Por ello:
 
 ---
 
-# La observación forma parte de la metodología
+## La observación forma parte de la metodología
 
 Uno de los aspectos centrales desarrollados en Wild es comprender que:
 - la observación continua forma parte inseparable de la construcción del sistema.
@@ -186,7 +186,7 @@ resultan considerablemente más importantes que perseguir resultados extremos in
 
 ---
 
-# Wild y los límites del sistema
+## Wild y los límites del sistema
 
 Wild no debe interpretarse como:
 - solución universal,
@@ -208,7 +208,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como reglas absolutas,
@@ -239,9 +239,9 @@ La intención es desarrollar:
 
 ---
 
-# Navegación principal
+## Navegación principal
 
-## Límites y comportamiento del sistema
+### Límites y comportamiento del sistema
 
 - [Exceso vs estabilidad](exceso-vs-estabilidad.md)
 - [Oxigenación y carga orgánica](oxigenacion-y-carga-organica.md)
@@ -250,7 +250,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Wild](../wild/)
 - [Dosificación](../dosificacion/)

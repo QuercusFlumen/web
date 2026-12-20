@@ -12,7 +12,7 @@ Interacción orgánica profunda, sistemas avanzados y límites dinámicos del bi
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - determinados sistemas relativamente maduros y estables:
@@ -35,7 +35,7 @@ Con el tiempo:
 
 ---
 
-# Intensidad y complejidad del sistema
+## Intensidad y complejidad del sistema
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - determinados niveles elevados de interacción orgánica:
@@ -63,7 +63,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Sistemas avanzados y evolución dinámica
+## Sistemas avanzados y evolución dinámica
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - determinados sistemas avanzados:
@@ -96,7 +96,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Materia vegetal y perfiles extremos
+## Materia vegetal y perfiles extremos
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - determinados perfiles intensivos:
@@ -128,7 +128,7 @@ Sin embargo:
 
 ---
 
-# Riesgos y límites dinámicos
+## Riesgos y límites dinámicos
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - interacción orgánica excesiva y sistemas poco equilibrados:
@@ -154,7 +154,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea central:
 
 ---
 
-# Sistemas maduros y estabilidad profunda
+## Sistemas maduros y estabilidad profunda
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse otro patrón importante:
 - determinados sistemas relativamente maduros:
@@ -180,7 +180,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Wild y exploración avanzada del biotopo
+## Wild y exploración avanzada del biotopo
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse únicamente como:
@@ -205,7 +205,7 @@ La intención es:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -237,7 +237,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Sistemas naturalistas](sistemas-naturalistas.md)
 - [Exceso vs estabilidad](../limites-y-observacion/exceso-vs-estabilidad.md)

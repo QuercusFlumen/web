@@ -12,7 +12,7 @@ Adaptación progresiva del sistema y evolución del entorno acuático.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - muchos sistemas reaccionaban considerablemente mejor cuando la transición hacia entornos blackwater se realizaba de forma progresiva.
@@ -40,7 +40,7 @@ Con el tiempo:
 
 ---
 
-# La transición no es únicamente visual
+## La transición no es únicamente visual
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es reducir la transición del sistema únicamente a:
 - oscurecer el agua,
@@ -67,7 +67,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Incorporaciones progresivas
+## Incorporaciones progresivas
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - pequeñas incorporaciones repetidas:
@@ -92,7 +92,7 @@ Mientras que:
 
 ---
 
-# El agua evoluciona con el sistema
+## El agua evoluciona con el sistema
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - el comportamiento del agua cambia progresivamente con la evolución del biotopo.
@@ -120,7 +120,7 @@ En numerosos casos:
 
 ---
 
-# Aguas blandas y respuesta dinámica
+## Aguas blandas y respuesta dinámica
 
 Gran parte de la experimentación desarrollada en Quercus Flumen se realizó sobre:
 - aguas relativamente blandas,
@@ -146,7 +146,7 @@ Estas diferencias reforzaron progresivamente una idea importante:
 
 ---
 
-# Estabilidad antes que intensidad
+## Estabilidad antes que intensidad
 
 Uno de los patrones más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - intensidad extrema y estabilidad no evolucionan necesariamente juntas.
@@ -172,7 +172,7 @@ Por ello:
 
 ---
 
-# Wild como herramienta de transición
+## Wild como herramienta de transición
 
 Wild no debe interpretarse únicamente como:
 - sistema de coloración,
@@ -195,7 +195,7 @@ La intención es:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -226,7 +226,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Sistemas naturalistas](sistemas-naturalistas.md)
 - [Construcción progresiva](../dosificacion/construccion-progresiva.md)

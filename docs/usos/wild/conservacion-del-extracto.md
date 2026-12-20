@@ -12,7 +12,7 @@ Tiempo, estabilidad y preservación progresiva del perfil vegetal.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes dentro de la filosofía desarrollada en Wild es comprender que:
 - la extracción líquida forma parte de un sistema progresivo de transformación y preservación vegetal.
@@ -39,7 +39,7 @@ Debe entenderse como:
 
 ---
 
-# Conservación después de la extracción
+## Conservación después de la extracción
 
 Una vez preparado el extracto:
 - el comportamiento posterior del concentrado puede modificarse progresivamente con el tiempo.
@@ -71,7 +71,7 @@ también puede ofrecer resultados razonablemente adecuados durante periodos rela
 
 ---
 
-# Decantación y estabilidad del concentrado
+## Decantación y estabilidad del concentrado
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a resultar evidente que:
 - una buena decantación previa mejoraba considerablemente:
@@ -92,7 +92,7 @@ Por ello:
 
 ---
 
-# Conservación con fracción sólida
+## Conservación con fracción sólida
 
 Durante algunas pruebas experimentales desarrolladas en Quercus Flumen también se trabajó sobre:
 - conservación refrigerada del extracto junto con parte de la fracción sólida vegetal residual.
@@ -111,7 +111,7 @@ Por ello:
 
 ---
 
-# La congelación como sistema de preservación
+## La congelación como sistema de preservación
 
 Uno de los descubrimientos más importantes observados durante el desarrollo práctico de Wild fue el comportamiento del extracto bajo congelación.
 
@@ -144,7 +144,7 @@ La congelación permite posteriormente:
 
 ---
 
-# Cubiteras y conservación práctica
+## Cubiteras y conservación práctica
 
 Durante las pruebas desarrolladas en Quercus Flumen:
 - la conservación mediante cubiteras comenzó progresivamente a resultar especialmente práctica.
@@ -169,7 +169,7 @@ sino como:
 
 ---
 
-# Tiempo, evolución y comportamiento del extracto
+## Tiempo, evolución y comportamiento del extracto
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue comprender que:
 - el extracto no debe interpretarse como una sustancia completamente estática.
@@ -194,7 +194,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las metodologías y observaciones presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos válidos para todos los sistemas o condiciones de conservación.
@@ -222,7 +222,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Preparación del extracto](preparacion-del-extracto.md)
 - [Decantación y filtrado](decantacion-y-filtrado.md)

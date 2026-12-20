@@ -25,7 +25,7 @@ No intentando reducir sistemas complejos a respuestas rápidas o fórmulas cerra
 
 ---
 
-# OBSERVACIÓN ANTES QUE RESPUESTAS RÁPIDAS
+## OBSERVACIÓN ANTES QUE RESPUESTAS RÁPIDAS
 
 Quercus Flumen intenta evitar:
 - soluciones universales
@@ -57,7 +57,7 @@ Todo interactúa continuamente dentro del tiempo.
 
 ---
 
-# UNA MIRADA OBSERVACIONAL
+## UNA MIRADA OBSERVACIONAL
 
 Quercus Flumen no trabaja desde certezas absolutas.
 
@@ -84,7 +84,7 @@ Parte importante del trabajo consiste precisamente en interpretar cuidadosamente
 
 ---
 
-# EVITAR LA SIMPLIFICACIÓN EXCESIVA
+## EVITAR LA SIMPLIFICACIÓN EXCESIVA
 
 Uno de los riesgos más frecuentes dentro del blackwater es simplificar demasiado.
 
@@ -105,7 +105,7 @@ forman parte de un mismo conjunto.
 
 ---
 
-# PRUDENCIA Y HONESTIDAD
+## PRUDENCIA Y HONESTIDAD
 
 Quercus Flumen intenta mantener siempre prudencia, honestidad y coherencia observacional.
 
@@ -124,7 +124,7 @@ Precisamente por ese motivo, la observación continuada sigue formando parte ese
 
 ---
 
-# INVESTIGACIÓN CONTINUA
+## INVESTIGACIÓN CONTINUA
 
 Quercus Flumen no entiende la investigación como un proceso completamente terminado.
 
@@ -143,7 +143,7 @@ Por ese motivo, el proyecto continúa evolucionando constantemente.
 
 ---
 
-# EL BOSQUE COMO REFERENCIA
+## EL BOSQUE COMO REFERENCIA
 
 El entorno forestal donde nace Quercus Flumen continúa funcionando como referencia observacional.
 No para copiar literalmente la naturaleza.
@@ -160,7 +160,7 @@ Gran parte de la filosofía del proyecto nace precisamente de esa forma de obser
 
 ---
 
-# UNA FILOSOFÍA ABIERTA
+## UNA FILOSOFÍA ABIERTA
 
 Quercus Flumen no busca imponer una única manera de interpretar el blackwater.
 
@@ -187,7 +187,7 @@ seguir observando cómo agua, transformación vegetal y tiempo interactúan entr
 
 ---
 
-## ARTÍCULOS RELACIONADOS
+### ARTÍCULOS RELACIONADOS
 
 Parte de la filosofía observacional de Quercus Flumen también continúa desarrollándose dentro de distintos artículos del proyecto.
 
@@ -213,7 +213,7 @@ Especialmente en textos relacionados con:
 
 ---
 
-# RECORRER QUERCUS FLUMEN
+## RECORRER QUERCUS FLUMEN
 
 → [Origen](../origen/)
 

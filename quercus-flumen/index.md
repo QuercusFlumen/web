@@ -37,7 +37,7 @@ Mucho antes de existir Wild, ya existía observación acumulada.
 
 ---
 
-# UN ENTORNO REAL
+## UN ENTORNO REAL
 
 Quercus Flumen se desarrolla dentro del entorno de:
 - la Sierra de Francia
@@ -75,7 +75,7 @@ Todo evolucionaba lentamente de forma continua.
 
 ---
 
-# OBSERVAR ANTES DE SIMPLIFICAR
+## OBSERVAR ANTES DE SIMPLIFICAR
 
 Uno de los principios más importantes de Quercus Flumen es:
 observar antes de sacar conclusiones rápidas.
@@ -102,7 +102,7 @@ Precisamente por ese motivo, Quercus Flumen intenta trabajar desde:
 
 ---
 
-# EL BOSQUE COMO APRENDIZAJE
+## EL BOSQUE COMO APRENDIZAJE
 
 Quercus Flumen no interpreta el bosque como decoración o narrativa estética.
 
@@ -131,7 +131,7 @@ Y precisamente ahí empezó a aparecer una de las bases más importantes del pro
 
 ---
 
-# EL BLACKWATER COMO COMPORTAMIENTO
+## EL BLACKWATER COMO COMPORTAMIENTO
 
 Quercus Flumen no interpreta el blackwater únicamente como agua oscura.
 
@@ -156,7 +156,7 @@ Wild nace posteriormente como consecuencia práctica de esa observación acumula
 
 ---
 
-# EL ACUARIO COMO INTERPRETACIÓN
+## EL ACUARIO COMO INTERPRETACIÓN
 
 El acuario apareció después como un espacio donde reinterpretar parte de esas dinámicas naturales.
 
@@ -180,7 +180,7 @@ Con el tiempo, el proyecto comenzó a trabajar profundamente sobre:
 
 ---
 
-# TERRITORIO Y TERROIR
+## TERRITORIO Y TERROIR
 
 Quercus Flumen entiende el terroir como la interacción continua entre:
 - territorio
@@ -209,7 +209,7 @@ Parte importante de la identidad de Wild nace precisamente de ese contexto.
 
 ---
 
-# RIGOR Y PRUDENCIA
+## RIGOR Y PRUDENCIA
 
 Quercus Flumen intenta mantener siempre:
 - observación
@@ -242,13 +242,13 @@ Representa un proyecto en evolución constante alrededor de:
 
 ---
 
-# RECORRER QUERCUS FLUMEN
+## RECORRER QUERCUS FLUMEN
 
 Dentro de esta sección encontrarás:
 
 ---
 
-## ORIGEN
+### ORIGEN
 
 El contexto territorial y ecológico desde el que nace el proyecto.
 
@@ -256,7 +256,7 @@ El contexto territorial y ecológico desde el que nace el proyecto.
 
 ---
 
-## FILOSOFÍA
+### FILOSOFÍA
 
 Los principios observacionales y metodológicos de Quercus Flumen.
 
@@ -264,7 +264,7 @@ Los principios observacionales y metodológicos de Quercus Flumen.
 
 ---
 
-## BLACKWATER
+### BLACKWATER
 
 La interpretación ecológica y progresiva del entorno blackwater.
 
@@ -272,7 +272,7 @@ La interpretación ecológica y progresiva del entorno blackwater.
 
 ---
 
-## TERROIR
+### TERROIR
 
 La relación entre territorio, transformación vegetal y comportamiento del agua.
 
@@ -280,7 +280,7 @@ La relación entre territorio, transformación vegetal y comportamiento del agua
 
 ---
 
-# CONTINUIDAD
+## CONTINUIDAD
 
 Quercus Flumen continúa evolucionando constantemente.
 

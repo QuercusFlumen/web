@@ -13,7 +13,7 @@ Origen, observación y dinámica forestal.
 
 ---
 
-# Introducción
+## Introducción
 
 El bosque representa el núcleo conceptual de Quercus Flumen.
 
@@ -53,7 +53,7 @@ Comenzó a entenderse como un sistema dinámico donde interactúan continuamente
 
 ---
 
-# Navegación principal
+## Navegación principal
 
 - [Quercus pyrenaica](quercus-pyrenaica.md)
 - [Suelo forestal](suelo-forestal.md)
@@ -64,7 +64,7 @@ Comenzó a entenderse como un sistema dinámico donde interactúan continuamente
 
 ---
 
-# El Casarito y la Sierra de Francia
+## El Casarito y la Sierra de Francia
 
 El entorno forestal donde nace gran parte de Quercus Flumen se caracteriza por:
 - masas de Quercus pyrenaica,
@@ -91,7 +91,7 @@ Durante años de observación práctica, este entorno permitió estudiar:
 
 ---
 
-# El bosque como sistema dinámico
+## El bosque como sistema dinámico
 
 Durante años de observación práctica comenzó a resultar evidente que:
 - pequeñas variaciones en humedad,
@@ -113,7 +113,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central de
 
 ---
 
-# Bosque y transformación vegetal
+## Bosque y transformación vegetal
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que:
 - gran parte de la transformación vegetal más interesante ocurría precisamente en interacción continua con entorno forestal.
@@ -140,7 +140,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 
 ---
 
-# El bosque y la observación
+## El bosque y la observación
 
 En Quercus Flumen, el bosque no se interpreta únicamente como:
 - paisaje,
@@ -162,7 +162,7 @@ nacieron inicialmente de observaciones repetidas en entorno forestal real.
 
 ---
 
-# Bosque y Wild
+## Bosque y Wild
 
 Wild nace directamente del bosque.
 
@@ -185,7 +185,7 @@ Gran parte de esas observaciones nacieron precisamente en los bosques de roble m
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los sistemas forestales continúan siendo extraordinariamente complejos y dinámicos.
 
@@ -201,7 +201,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Transformación vegetal](../transformacion-vegetal/)
 - [Microbiología](../microbiologia/)

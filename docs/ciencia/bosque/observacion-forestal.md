@@ -12,7 +12,7 @@ Años de observación, repetición y aprendizaje práctico.
 
 ---
 
-# Introducción
+## Introducción
 
 La observación forestal representa uno de los pilares fundamentales de Quercus Flumen.
 
@@ -38,7 +38,7 @@ nacieron inicialmente como observaciones repetidas en entorno forestal real.
 
 ---
 
-# El bosque como lugar de aprendizaje
+## El bosque como lugar de aprendizaje
 
 Durante años de trabajo práctico en:
 - El Casarito,
@@ -65,7 +65,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central de
 
 ---
 
-# Observación antes que conclusión
+## Observación antes que conclusión
 
 Uno de los aspectos más importantes dentro del desarrollo de Quercus Flumen fue aprender a:
 - observar repetidamente,
@@ -89,7 +89,7 @@ comenzaron a aportar contexto y posibles explicaciones parciales a muchas de esa
 
 ---
 
-# El valor de las diferencias pequeñas
+## El valor de las diferencias pequeñas
 
 Durante años de observación práctica comenzó a resultar evidente que:
 - diferencias aparentemente pequeñas podían producir cambios muy importantes posteriormente en agua.
@@ -114,7 +114,7 @@ La complejidad del agua y de la materia vegetal no puede interpretarse mediante 
 
 ---
 
-# Observación y metodología
+## Observación y metodología
 
 Con el tiempo, la observación dejó progresivamente de ser únicamente una herramienta exploratoria.
 
@@ -141,7 +141,7 @@ Wild comenzó progresivamente a construirse alrededor de:
 
 ---
 
-# Observación forestal y Wild
+## Observación forestal y Wild
 
 Wild nace directamente de años de:
 - observación forestal,
@@ -164,7 +164,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esa relación
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La observación práctica no sustituye a la validación científica formal.
 
@@ -185,7 +185,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Ciclos de hoja](ciclos-de-hoja.md)
 - [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

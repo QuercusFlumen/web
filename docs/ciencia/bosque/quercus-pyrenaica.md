@@ -12,7 +12,7 @@ El roble melojo como núcleo vegetal de Wild.
 
 ---
 
-# Introducción
+## Introducción
 
 Quercus pyrenaica, conocido comúnmente como:
 - roble melojo,
@@ -33,7 +33,7 @@ Comenzó a entenderse como el núcleo vegetal sobre el que se construyó toda la
 
 ---
 
-# Entorno forestal
+## Entorno forestal
 
 Gran parte de las observaciones desarrolladas en Quercus Flumen se realizaron en bosques de Quercus pyrenaica situados:
 - en El Casarito,
@@ -54,7 +54,7 @@ Durante años de observación práctica comenzaron a hacerse evidentes:
 
 ---
 
-# La hoja de Quercus pyrenaica
+## La hoja de Quercus pyrenaica
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que las hojas de Quercus pyrenaica:
 - evolucionaban profundamente tras su caída,
@@ -80,7 +80,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 
 ---
 
-# Quercus pyrenaica y transformación vegetal
+## Quercus pyrenaica y transformación vegetal
 
 La evolución de la hoja de Quercus pyrenaica comenzó progresivamente a revelar:
 - distintos perfiles de extracción,
@@ -101,7 +101,7 @@ Comenzó a entenderse como un perfil evolutivo dinámico.
 
 ---
 
-# Quercus pyrenaica y agua
+## Quercus pyrenaica y agua
 
 Durante años de observación práctica comenzó a resultar evidente que:
 - distintas fases de Quercus pyrenaica producían:
@@ -125,7 +125,7 @@ Estas observaciones desempeñaron un papel central en la evolución conceptual d
 
 ---
 
-# El roble como sistema orgánico
+## El roble como sistema orgánico
 
 En Quercus Flumen, Quercus pyrenaica no se interpreta únicamente como:
 - árbol,
@@ -145,7 +145,7 @@ Gran parte del desarrollo conceptual de Wild nace precisamente de observar esa i
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - Quercus pyrenaica,
@@ -166,7 +166,7 @@ Gran parte de esa metodología se construyó precisamente alrededor de la evoluc
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La evolución orgánica y química asociada a Quercus pyrenaica continúa siendo extraordinariamente compleja.
 
@@ -182,7 +182,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [Fases de hoja](../transformacion-vegetal/fases-de-hoja.md)

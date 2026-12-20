@@ -12,7 +12,7 @@ Metodología base recomendada para preparación de extracto Wild.
 
 ---
 
-# Introducción
+## Introducción
 
 La metodología de extracción desarrollada en Quercus Flumen no pretende funcionar como:
 - una receta rígida,
@@ -34,7 +34,7 @@ La metodología presentada en este documento corresponde precisamente a:
 
 ---
 
-# Objetivo de la extracción estándar
+## Objetivo de la extracción estándar
 
 La intención de esta metodología no es:
 - maximizar únicamente coloración,
@@ -54,9 +54,9 @@ La extracción estándar desarrollada en Wild busca generar:
 
 ---
 
-# Protocolo base recomendado
+## Protocolo base recomendado
 
-## Relación Wild / agua
+### Relación Wild / agua
 
 Extracción base recomendada:
 
@@ -65,7 +65,7 @@ Extracción base recomendada:
 
 ---
 
-# Extracción térmica
+## Extracción térmica
 
 La metodología principal desarrollada en Quercus Flumen se basa generalmente en:
 - extracción térmica suave,
@@ -114,7 +114,7 @@ Wild se desarrolla precisamente como:
 
 ---
 
-# Reducción aproximada
+## Reducción aproximada
 
 La metodología estándar desarrollada en Wild trabaja generalmente alrededor de:
 - reducción aproximada cercana al 30%.
@@ -131,7 +131,7 @@ La reducción:
 
 ---
 
-# Decantación
+## Decantación
 
 Una vez finalizada la extracción:
 - el extracto debe dejarse reposar antes de utilización.
@@ -154,7 +154,7 @@ En numerosos casos:
 
 ---
 
-# El extracto no debe interpretarse únicamente por color
+## El extracto no debe interpretarse únicamente por color
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue comprender que:
 - coloración visual e intensidad aparente no representan por sí solas la complejidad real del extracto.
@@ -175,7 +175,7 @@ Por ello:
 
 ---
 
-# La extracción estándar no es un límite
+## La extracción estándar no es un límite
 
 Uno de los aspectos más importantes dentro de la filosofía de Wild es comprender que:
 - la extracción estándar no representa:
@@ -208,7 +208,7 @@ Sin embargo:
 
 ---
 
-# La extracción forma parte de la construcción del sistema
+## La extracción forma parte de la construcción del sistema
 
 Dentro de la metodología desarrollada en Quercus Flumen:
 - la extracción no debe entenderse únicamente como preparación previa.
@@ -231,7 +231,7 @@ La intención es trabajar sobre:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las metodologías presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -253,7 +253,7 @@ La intención es ofrecer:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Preparación del extracto](preparacion-del-extracto.md)
 - [Decantación y filtrado](decantacion-y-filtrado.md)

@@ -12,7 +12,7 @@ Interacción entre agua, temperatura y materia vegetal.
 
 ---
 
-# Introducción
+## Introducción
 
 La extracción vegetal representa uno de los procesos centrales dentro del desarrollo metodológico de Wild.
 
@@ -41,7 +41,7 @@ Comenzó a desarrollarse como un sistema construido alrededor de:
 
 ---
 
-# La extracción no es solo color
+## La extracción no es solo color
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que:
 - extractos visualmente similares podían evolucionar de forma completamente distinta,
@@ -64,7 +64,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central de
 
 ---
 
-# Diferencias reales entre fases
+## Diferencias reales entre fases
 
 Durante años de pruebas prácticas comenzaron a repetirse diferencias claras entre determinadas fases vegetales utilizadas durante extracción.
 
@@ -96,7 +96,7 @@ Estas observaciones desempeñaron un papel fundamental en la construcción conce
 
 ---
 
-# Agua y extracción
+## Agua y extracción
 
 El agua desempeña un papel activo durante extracción.
 
@@ -123,7 +123,7 @@ Gran parte del desarrollo práctico de Wild se realizó precisamente utilizando:
 
 ---
 
-# Transformación vegetal y extracción
+## Transformación vegetal y extracción
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que distintas fases vegetales reaccionaban de forma considerablemente distinta frente a:
 - temperatura,
@@ -149,7 +149,7 @@ Estas observaciones desempeñaron un papel central en el desarrollo posterior de
 
 ---
 
-# Temperatura y evolución del extracto
+## Temperatura y evolución del extracto
 
 Durante años de pruebas prácticas comenzó a resultar evidente que:
 - pequeñas variaciones de temperatura o tiempo modificaban profundamente el resultado final del extracto.
@@ -171,7 +171,7 @@ Con el tiempo, estas observaciones comenzaron progresivamente a formar parte cen
 
 ---
 
-# Granulometría y superficie de extracción
+## Granulometría y superficie de extracción
 
 La granulometría modifica profundamente:
 - superficie de contacto,
@@ -194,7 +194,7 @@ Estas observaciones desempeñaron un papel importante en el desarrollo metodoló
 
 ---
 
-# Extracción y evolución temporal
+## Extracción y evolución temporal
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que:
 - la extracción no terminaba necesariamente durante cocción o reducción.
@@ -216,7 +216,7 @@ Estas diferencias comenzaron progresivamente a desempeñar un papel central en:
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - extracción vegetal,
@@ -246,7 +246,7 @@ dentro de un único sistema de extracción.
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La extracción vegetal continúa siendo un sistema extraordinariamente complejo y dinámico.
 
@@ -262,7 +262,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Granulometría](granulometria.md)
 - [Temperatura y reducción](temperatura-y-reduccion.md)

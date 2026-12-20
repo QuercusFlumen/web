@@ -24,7 +24,7 @@ Todos ellos representan distintas formas de interpretar cómo interactúa la mat
 
 ---
 
-# DOM — DISSOLVED ORGANIC MATTER
+## DOM — DISSOLVED ORGANIC MATTER
 
 DOM (*Dissolved Organic Matter*) hace referencia al conjunto de materia orgánica disuelta presente dentro del agua.
 
@@ -46,7 +46,7 @@ La DOM representa uno de los componentes más importantes en muchos ecosistemas 
 
 ---
 
-# DOC — DISSOLVED ORGANIC CARBON
+## DOC — DISSOLVED ORGANIC CARBON
 
 DOC (*Dissolved Organic Carbon*) representa específicamente la fracción de carbono orgánico disuelto dentro del agua.
 
@@ -66,7 +66,7 @@ La relación entre DOM y DOC resulta especialmente relevante para comprender có
 
 ---
 
-# CDOM — COLORED DISSOLVED ORGANIC MATTER
+## CDOM — COLORED DISSOLVED ORGANIC MATTER
 
 CDOM (*Colored Dissolved Organic Matter*) hace referencia a la fracción cromófora de la materia orgánica disuelta.
 
@@ -88,7 +88,7 @@ El CDOM influye especialmente sobre:
 
 ---
 
-# COLOR Y COMPLEJIDAD ORGÁNICA
+## COLOR Y COMPLEJIDAD ORGÁNICA
 
 Uno de los aspectos más importantes relacionados con DOM y CDOM es que:
 
@@ -114,7 +114,7 @@ Estas observaciones reforzaron nuevamente uno de los principios fundamentales de
 
 ---
 
-# DOM Y SISTEMAS BLACKWATER
+## DOM Y SISTEMAS BLACKWATER
 
 Muchos ecosistemas blackwater naturales funcionan mediante acumulación progresiva de materia orgánica disuelta procedente de:
 
@@ -141,7 +141,7 @@ Quercus Flumen utiliza parte de esta comprensión como referencia conceptual par
 
 ---
 
-# COMPORTAMIENTO ÓPTICO DEL AGUA
+## COMPORTAMIENTO ÓPTICO DEL AGUA
 
 Parte importante del comportamiento visual de sistemas blackwater depende de cómo interactúa la materia orgánica disuelta con la luz.
 
@@ -163,7 +163,7 @@ Cambia también su comportamiento óptico.
 
 ---
 
-# DOM Y MICROBIOLOGÍA
+## DOM Y MICROBIOLOGÍA
 
 La materia orgánica disuelta también participa activamente en:
 
@@ -178,10 +178,10 @@ DOM, química y microbiología forman parte de una misma interacción orgánica 
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Thurman, E. M. (1985)
-### *Organic Geochemistry of Natural Waters*
+### Thurman, E. M. (1985)
+#### *Organic Geochemistry of Natural Waters*
 
 Referencia fundamental para:
 - DOM
@@ -191,8 +191,8 @@ Referencia fundamental para:
 
 ---
 
-## Aiken, G. R. et al. (2011)
-### *Dissolved Organic Matter in Aquatic Systems*
+### Aiken, G. R. et al. (2011)
+#### *Dissolved Organic Matter in Aquatic Systems*
 
 Referencia importante sobre:
 - dinámica de DOM
@@ -201,8 +201,8 @@ Referencia importante sobre:
 
 ---
 
-## Coble, P. G. (2007)
-### *Marine Optical Biogeochemistry*
+### Coble, P. G. (2007)
+#### *Marine Optical Biogeochemistry*
 
 Muy relevante para:
 - fluorescencia
@@ -212,8 +212,8 @@ Muy relevante para:
 
 ---
 
-## Weishaar, J. L. et al. (2003)
-### *Evaluation of Specific Ultraviolet Absorbance as an Indicator of the Chemical Composition and Reactivity of Dissolved Organic Carbon*
+### Weishaar, J. L. et al. (2003)
+#### *Evaluation of Specific Ultraviolet Absorbance as an Indicator of the Chemical Composition and Reactivity of Dissolved Organic Carbon*
 
 Referencia importante sobre:
 - SUVA
@@ -225,8 +225,8 @@ DOI:
 
 ---
 
-## Fellman, J. B. et al. (2010)
-### *Fluorescence Spectroscopy Open New Windows into Dissolved Organic Matter Dynamics in Freshwater Ecosystems*
+### Fellman, J. B. et al. (2010)
+#### *Fluorescence Spectroscopy Open New Windows into Dissolved Organic Matter Dynamics in Freshwater Ecosystems*
 
 Trabajo relevante sobre:
 - fluorescencia
@@ -235,8 +235,8 @@ Trabajo relevante sobre:
 
 ---
 
-## D’Andrilli, J. et al. (2019)
-### *The Composition of Dissolved Organic Matter Shapes Ecosystem Functioning*
+### D’Andrilli, J. et al. (2019)
+#### *The Composition of Dissolved Organic Matter Shapes Ecosystem Functioning*
 
 Muy relevante para:
 - composición de DOM
@@ -246,7 +246,7 @@ Muy relevante para:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 Los conceptos DOM, DOC y CDOM ayudan a interpretar parte de los comportamientos observados dentro de Wild relacionados con:
 
@@ -268,7 +268,7 @@ Los utiliza como herramientas conceptuales para comprender mejor la dinámica or
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 La materia orgánica disuelta no modifica únicamente el color del agua.
 
@@ -288,7 +288,7 @@ Quercus Flumen intenta comprender mejor cómo interactúan progresivamente todos
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Química](/articulos/agua-y-quimica/)
 - [Agua](/docs/ciencia/agua/)

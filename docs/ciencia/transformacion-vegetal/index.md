@@ -13,7 +13,7 @@ Tiempo, degradación y evolución de materia orgánica vegetal.
 
 ---
 
-# Introducción
+## Introducción
 
 La transformación vegetal representa uno de los pilares conceptuales más importantes de Quercus Flumen y del desarrollo de Wild.
 
@@ -31,7 +31,7 @@ Gran parte del desarrollo conceptual de Wild nace precisamente de la observació
 
 ---
 
-# Navegación principal
+## Navegación principal
 
 - [Fases de hoja](fases-de-hoja.md)
 - [Degradación vegetal](degradacion-vegetal.md)
@@ -43,7 +43,7 @@ Gran parte del desarrollo conceptual de Wild nace precisamente de la observació
 
 ---
 
-# Filosofía de esta sección
+## Filosofía de esta sección
 
 En Quercus Flumen, la materia vegetal no se interpreta únicamente como un recurso estático o decorativo.
 
@@ -59,7 +59,7 @@ La observación de estas transformaciones desempeñó un papel fundamental duran
 
 ---
 
-# Tiempo y transformación
+## Tiempo y transformación
 
 Muchos de los procesos observados en bosque ocurren de forma progresiva y acumulativa.
 
@@ -75,7 +75,7 @@ En Quercus Flumen, esta evolución progresiva se interpreta como una parte funda
 
 ---
 
-# Transformación vegetal y agua
+## Transformación vegetal y agua
 
 La interacción entre:
 - agua,
@@ -97,7 +97,7 @@ está directamente relacionado con procesos de transformación orgánica.
 
 ---
 
-# Transformación vegetal y Wild
+## Transformación vegetal y Wild
 
 Wild nace directamente de años de observación relacionados con:
 - evolución de hojas,
@@ -115,7 +115,7 @@ La intención es interpretar cómo distintos estados de transformación pueden m
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los procesos de transformación vegetal son extraordinariamente complejos y dinámicos.
 
@@ -131,7 +131,7 @@ La intención es documentar relaciones observadas durante años de trabajo exper
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Agua](../agua/)
 - [Blackwater](../agua/blackwater.md)

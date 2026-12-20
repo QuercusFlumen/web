@@ -12,7 +12,7 @@ Superficie de contacto, extracción y comportamiento del extracto.
 
 ---
 
-# Introducción
+## Introducción
 
 La granulometría representa uno de los factores más importantes dentro del comportamiento de extracción de Wild.
 
@@ -30,7 +30,7 @@ La reducción controlada de tamaño comenzó a desempeñar un papel central dent
 
 ---
 
-# Superficie de contacto y extracción
+## Superficie de contacto y extracción
 
 La reducción del tamaño de partícula aumenta considerablemente la superficie de contacto entre:
 - agua,
@@ -54,7 +54,7 @@ También modificaban:
 
 ---
 
-# Wild no busca una molienda ultrafina homogénea
+## Wild no busca una molienda ultrafina homogénea
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que una molienda extremadamente homogénea no necesariamente producía el comportamiento más interesante en agua.
 
@@ -77,7 +77,7 @@ Estas diferencias comenzaron progresivamente a desempeñar un papel importante e
 
 ---
 
-# Granulometría y comportamiento visual
+## Granulometría y comportamiento visual
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que:
 - diferentes granulometrías producían comportamientos visuales completamente distintos.
@@ -97,7 +97,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel importante
 
 ---
 
-# Granulometría y fases vegetales
+## Granulometría y fases vegetales
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que:
 - distintas fases vegetales reaccionaban de forma muy diferente frente a reducción de tamaño de partícula.
@@ -118,7 +118,7 @@ La granulometría no puede interpretarse separada del estado de transformación 
 
 ---
 
-# Granulometría y decantación
+## Granulometría y decantación
 
 Durante años de pruebas prácticas comenzó a resultar evidente que:
 - extractos aparentemente similares podían presentar velocidades de decantación completamente distintas.
@@ -141,7 +141,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Granulometría y dinámica orgánica
+## Granulometría y dinámica orgánica
 
 La reducción del tamaño de partícula no modifica únicamente el comportamiento físico del extracto.
 
@@ -161,7 +161,7 @@ mantenían una relación considerablemente más compleja de lo esperado inicialm
 
 ---
 
-# Granulometría y Wild
+## Granulometría y Wild
 
 Wild no interpreta la molienda únicamente como un formato comercial o una forma práctica de uso.
 
@@ -185,7 +185,7 @@ La intención es trabajar sobre:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La relación entre granulometría, extracción y comportamiento orgánico continúa siendo extraordinariamente compleja.
 
@@ -201,7 +201,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fundamentos de extracción](fundamentos-de-extraccion.md)
 - [Temperatura y reducción](temperatura-y-reduccion.md)

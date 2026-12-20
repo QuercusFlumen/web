@@ -12,7 +12,7 @@ Más que coloración del agua.
 
 ---
 
-# Introducción
+## Introducción
 
 En acuariofilia, el término blackwater suele asociarse principalmente a aguas oscuras o teñidas por taninos.
 
@@ -32,7 +32,7 @@ interactúan de forma continua.
 
 ---
 
-# Sistemas dinámicos
+## Sistemas dinámicos
 
 Los entornos blackwater naturales no funcionan como sistemas estáticos.
 
@@ -49,7 +49,7 @@ Gran parte de las propiedades observadas en estos sistemas aparecen precisamente
 
 ---
 
-# Blackwater y materia orgánica
+## Blackwater y materia orgánica
 
 La acumulación y transformación de materia vegetal desempeña un papel fundamental en muchos sistemas blackwater.
 
@@ -66,7 +66,7 @@ En numerosos casos, color y transparencia representan únicamente una pequeña p
 
 ---
 
-# Blackwater y DOM
+## Blackwater y DOM
 
 Gran parte del comportamiento químico y óptico asociado a sistemas blackwater está relacionado con la presencia de:
 - DOM,
@@ -85,7 +85,7 @@ Estas relaciones continúan siendo objeto de investigación dentro de múltiples
 
 ---
 
-# Blackwater en acuario
+## Blackwater en acuario
 
 En acuariofilia, muchos enfoques blackwater se reducen únicamente a:
 - coloración visual,
@@ -102,7 +102,7 @@ En Quercus Flumen, la interpretación blackwater intenta aproximarse más a:
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - transformación vegetal,
@@ -120,7 +120,7 @@ La intención es construir extractos vegetales complejos a partir de procesos re
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los sistemas blackwater naturales son extraordinariamente complejos.
 
@@ -136,7 +136,7 @@ Pretende documentar parte de la complejidad observada durante el desarrollo de W
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [DOM, DOC y CDOM](dom.md)
 - [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

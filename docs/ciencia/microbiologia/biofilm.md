@@ -12,7 +12,7 @@ Superficies biológicas y dinámica orgánica del agua.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas acuáticos naturales, gran parte de la actividad biológica no ocurre únicamente en columna de agua.
 
@@ -35,7 +35,7 @@ Durante años de observación práctica en sistemas blackwater y acuarios de baj
 
 ---
 
-# Superficie y colonización biológica
+## Superficie y colonización biológica
 
 A medida que la materia vegetal evoluciona en agua:
 - cambia su estructura,
@@ -56,7 +56,7 @@ La transformación vegetal continúa incluso después de la extracción o introd
 
 ---
 
-# Biofilm y materia orgánica
+## Biofilm y materia orgánica
 
 En numerosos sistemas naturales:
 - biofilm,
@@ -87,7 +87,7 @@ podían modificar profundamente:
 
 ---
 
-# Biofilm y sistemas blackwater
+## Biofilm y sistemas blackwater
 
 En determinados sistemas blackwater:
 - agua,
@@ -112,7 +112,7 @@ Estas observaciones comenzaron a desempeñar un papel importante en:
 
 ---
 
-# Biofilm y estabilidad del sistema
+## Biofilm y estabilidad del sistema
 
 En Quercus Flumen, la presencia de biofilm no se interpreta automáticamente como un indicador positivo o negativo.
 
@@ -135,7 +135,7 @@ La evolución progresiva del sistema parecía desempeñar un papel mucho más im
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - superficies vegetales,
@@ -157,7 +157,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La formación y evolución de biofilm continúa siendo un sistema extraordinariamente complejo y dinámico.
 
@@ -173,7 +173,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Materia orgánica y microbiología](materia-organica-y-microbiologia.md)
 - [Microbiología y agua](microbiologia-y-agua.md)

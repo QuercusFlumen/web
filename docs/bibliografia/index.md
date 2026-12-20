@@ -12,7 +12,7 @@ Base conceptual y ecológica relacionada con agua, microbiología, transformaci�
 
 ---
 
-# Introducción
+## Introducción
 
 La documentación de Quercus Flumen se desarrolla a partir de:
 - observación,
@@ -56,9 +56,9 @@ La intención es:
 
 ---
 
-# Áreas principales
+## Áreas principales
 
-## Agua y limnología
+### Agua y limnología
 
 Bases relacionadas con:
 - funcionamiento del agua,
@@ -71,7 +71,7 @@ Bases relacionadas con:
 
 ---
 
-## DOM y compuestos orgánicos
+### DOM y compuestos orgánicos
 
 Materia orgánica disuelta, humificación, coloración y compuestos vegetales en el agua.
 
@@ -79,7 +79,7 @@ Materia orgánica disuelta, humificación, coloración y compuestos vegetales en
 
 ---
 
-## Ecosistemas forestales
+### Ecosistemas forestales
 
 Relación entre bosque, materia vegetal, ciclos ecológicos y dinámica natural.
 
@@ -87,7 +87,7 @@ Relación entre bosque, materia vegetal, ciclos ecológicos y dinámica natural.
 
 ---
 
-## Transformación vegetal
+### Transformación vegetal
 
 Descomposición, evolución microbiológica y transformación progresiva de materia vegetal.
 
@@ -95,7 +95,7 @@ Descomposición, evolución microbiológica y transformación progresiva de mate
 
 ---
 
-## Microbiología
+### Microbiología
 
 Colonización biológica, biofilm, microorganismos y dinámica microbiológica acuática.
 
@@ -103,7 +103,7 @@ Colonización biológica, biofilm, microorganismos y dinámica microbiológica a
 
 ---
 
-## Aguas negras amazónicas
+### Aguas negras amazónicas
 
 Blackwater, aguas blandas, sedimentos forestales y ecosistemas amazónicos.
 
@@ -111,7 +111,7 @@ Blackwater, aguas blandas, sedimentos forestales y ecosistemas amazónicos.
 
 ---
 
-## Óptica del agua y coloración
+### Óptica del agua y coloración
 
 Coloración natural del agua, absorción lumínica y percepción visual en sistemas forestales.
 
@@ -119,7 +119,7 @@ Coloración natural del agua, absorción lumínica y percepción visual en siste
 
 ---
 
-## Ecología bentónica y microbiología acuática
+### Ecología bentónica y microbiología acuática
 
 Bentos, superficies activas, biofilm, sedimentos y microfauna acuática.
 
@@ -127,7 +127,7 @@ Bentos, superficies activas, biofilm, sedimentos y microfauna acuática.
 
 ---
 
-## Estabilidad ecológica y sistemas maduros
+### Estabilidad ecológica y sistemas maduros
 
 Maduración, resiliencia, sucesión ecológica y evolución progresiva de sistemas vivos.
 
@@ -135,7 +135,7 @@ Maduración, resiliencia, sucesión ecológica y evolución progresiva de sistem
 
 ---
 
-## Comportamiento y complejidad ambiental
+### Comportamiento y complejidad ambiental
 
 Refugio, estructuras, territorialidad y relación entre organismos y entorno natural.
 
@@ -143,7 +143,7 @@ Refugio, estructuras, territorialidad y relación entre organismos y entorno nat
 
 ---
 
-# Filosofía de uso de la bibliografía
+## Filosofía de uso de la bibliografía
 
 Dentro de Quercus Flumen:
 - la bibliografía no debe interpretarse como:
@@ -168,7 +168,7 @@ Por ello:
 
 ---
 
-# Relación con la documentación
+## Relación con la documentación
 
 Gran parte de esta bibliografía se encuentra conectada con:
 - microbiología,
@@ -189,7 +189,7 @@ Especialmente en:
 
 ---
 
-# Nota final
+## Nota final
 
 La intención de esta sección no es:
 - convertir Quercus Flumen en una publicación académica,

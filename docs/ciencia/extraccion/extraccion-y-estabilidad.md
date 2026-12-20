@@ -12,7 +12,7 @@ Evolución del extracto y comportamiento dinámico del agua.
 
 ---
 
-# Introducción
+## Introducción
 
 La estabilidad representa uno de los aspectos más complejos observados durante el desarrollo práctico de Wild.
 
@@ -45,7 +45,7 @@ Comenzó a entenderse como parte activa de la dinámica orgánica del sistema.
 
 ---
 
-# La estabilidad no es inmovilidad
+## La estabilidad no es inmovilidad
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue comprender que:
 - un extracto puede permanecer visualmente estable
@@ -70,7 +70,7 @@ La estabilidad en sistemas orgánicos complejos no significa ausencia total de c
 
 ---
 
-# Diferencias observadas entre fases
+## Diferencias observadas entre fases
 
 Durante años de pruebas prácticas comenzaron a repetirse diferencias claras entre distintas fases vegetales utilizadas en Wild.
 
@@ -93,7 +93,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de combinar esas
 
 ---
 
-# Estabilidad y granulometría
+## Estabilidad y granulometría
 
 La granulometría modifica profundamente:
 - comportamiento físico del extracto,
@@ -121,7 +121,7 @@ La estabilidad no depende únicamente de eliminar partículas o maximizar clarid
 
 ---
 
-# Estabilidad y microbiología
+## Estabilidad y microbiología
 
 Uno de los aspectos más difíciles de interpretar durante el desarrollo práctico de Wild fue comprender por qué:
 - determinados extractos permanecían relativamente estables,
@@ -144,7 +144,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Estabilidad y comportamiento del agua
+## Estabilidad y comportamiento del agua
 
 Durante años de observación práctica comenzó a resultar evidente que:
 - comportamiento posterior del agua dependía profundamente del tipo de extracto utilizado.
@@ -168,7 +168,7 @@ Estas observaciones desempeñaron un papel fundamental en la evolución conceptu
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild no nace únicamente de intentar generar:
 - coloración intensa,
@@ -194,7 +194,7 @@ La intención es trabajar sobre:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La estabilidad asociada a extractos vegetales complejos continúa siendo extraordinariamente difícil de interpretar.
 
@@ -210,7 +210,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Conservación](conservacion.md)
 - [Decantación](decantacion.md)

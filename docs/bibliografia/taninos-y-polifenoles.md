@@ -33,7 +33,7 @@ Y participan activamente en interacción entre:
 
 ---
 
-# POLIFENOLES VEGETALES
+## POLIFENOLES VEGETALES
 
 Los polifenoles constituyen una familia amplia y compleja de compuestos orgánicos producidos naturalmente por las plantas.
 
@@ -53,7 +53,7 @@ Durante procesos de transformación vegetal y extracción, parte de estos compue
 
 ---
 
-# TANINOS
+## TANINOS
 
 Los taninos representan uno de los grupos fenólicos más conocidos dentro de sistemas forestales y acuáticos naturales.
 
@@ -73,7 +73,7 @@ Muchos ecosistemas blackwater naturales presentan concentraciones importantes de
 
 ---
 
-# TANINOS Y COLORACIÓN
+## TANINOS Y COLORACIÓN
 
 Parte importante de la coloración típica de muchos sistemas forestales y blackwater se encuentra relacionada con presencia de compuestos fenólicos y materia orgánica disuelta.
 
@@ -106,7 +106,7 @@ Estas observaciones reforzaron nuevamente uno de los principios fundamentales de
 
 ---
 
-# TRANSFORMACIÓN VEGETAL Y FENÓLICOS
+## TRANSFORMACIÓN VEGETAL Y FENÓLICOS
 
 La evolución de la materia vegetal puede modificar progresivamente:
 
@@ -131,7 +131,7 @@ participan activamente en esa transformación.
 
 ---
 
-# TANINOS Y MICROBIOLOGÍA
+## TANINOS Y MICROBIOLOGÍA
 
 Los compuestos fenólicos también interactúan con dinámica microbiológica natural.
 
@@ -151,7 +151,7 @@ Quercus Flumen utiliza esta información principalmente como contexto conceptual
 
 ---
 
-# POLIFENOLES Y AGUA
+## POLIFENOLES Y AGUA
 
 La interacción entre agua y compuestos fenólicos puede modificar progresivamente:
 
@@ -167,10 +167,10 @@ Muchos de estos procesos continúan evolucionando incluso después de finalizar 
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Haslam, E. (1989)
-### *Plant Polyphenols*
+### Haslam, E. (1989)
+#### *Plant Polyphenols*
 
 Referencia fundamental sobre:
 - polifenoles vegetales
@@ -179,8 +179,8 @@ Referencia fundamental sobre:
 
 ---
 
-## Scalbert, A. (1991)
-### *Antimicrobial Properties of Tannins*
+### Scalbert, A. (1991)
+#### *Antimicrobial Properties of Tannins*
 
 Trabajo importante relacionado con:
 - taninos
@@ -189,8 +189,8 @@ Trabajo importante relacionado con:
 
 ---
 
-## Waterman, P. G., & Mole, S.
-### *Analysis of Phenolic Plant Metabolites*
+### Waterman, P. G., & Mole, S.
+#### *Analysis of Phenolic Plant Metabolites*
 
 Referencia importante sobre:
 - metabolitos fenólicos
@@ -199,7 +199,7 @@ Referencia importante sobre:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 La documentación relacionada con taninos y polifenoles ayuda a interpretar parte de los comportamientos observados dentro de Wild relacionados con:
 
@@ -220,7 +220,7 @@ Forman parte de una interacción orgánica mucho más compleja.
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 Los compuestos fenólicos no modifican únicamente el aspecto visual del agua.
 
@@ -240,7 +240,7 @@ Quercus Flumen intenta comprender mejor cómo evolucionan e interactúan todos e
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Química](/articulos/agua-y-quimica/)
 - [DOM, DOC y CDOM](dom-doc-cdom.md)

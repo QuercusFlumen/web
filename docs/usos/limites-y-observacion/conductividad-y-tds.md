@@ -12,7 +12,7 @@ Carga soluble, mineralización y lectura dinámica del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse algo importante:
 - sistemas visualmente similares podían desarrollar:
@@ -41,7 +41,7 @@ Con el tiempo:
 
 ---
 
-# Conductividad y comportamiento del agua
+## Conductividad y comportamiento del agua
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - el mismo extracto podía producir conductividades considerablemente distintas dependiendo del contexto general del agua.
@@ -73,7 +73,7 @@ Mientras que:
 
 ---
 
-# Conductividad y color no son equivalentes
+## Conductividad y color no son equivalentes
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzaron a observarse diferencias importantes entre:
 - apariencia visual,
@@ -100,7 +100,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# TDS y complejidad del biotopo
+## TDS y complejidad del biotopo
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - valores extremadamente bajos de TDS representan automáticamente:
@@ -134,7 +134,7 @@ Estas observaciones reforzaron progresivamente una idea central:
 
 ---
 
-# Diferencias entre perfiles vegetales
+## Diferencias entre perfiles vegetales
 
 Durante las pruebas realizadas con distintas fases vegetales comenzaron a observarse patrones especialmente interesantes relacionados con:
 - conductividad,
@@ -168,7 +168,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de:
 
 ---
 
-# La respuesta del sistema evoluciona con el tiempo
+## La respuesta del sistema evoluciona con el tiempo
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse otro patrón importante:
 - la respuesta del agua y de la conductividad también evoluciona progresivamente con la maduración del sistema.
@@ -194,7 +194,7 @@ En numerosos casos:
 
 ---
 
-# Conductividad y lectura dinámica del sistema
+## Conductividad y lectura dinámica del sistema
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - conductividad y TDS no deben interpretarse como:
@@ -217,7 +217,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como relaciones absolutas,
@@ -249,7 +249,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [pH y capacidad tampón](ph-y-capacidad-tampon.md)
 - [Agua y mineralización](../interpretacion-del-sistema/agua-y-mineralizacion.md)

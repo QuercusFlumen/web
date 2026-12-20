@@ -12,7 +12,7 @@ Biofilm, superficies orgánicas y estabilidad microbiológica en sistemas natura
 
 ---
 
-# Introducción
+## Introducción
 
 Numerosas especies de gambas mantenidas en acuariofilia naturalista aparecen frecuentemente asociadas a:
 - biofilm,
@@ -44,7 +44,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# Gambas y biofilm
+## Gambas y biofilm
 
 Uno de los aspectos más frecuentemente observados en numerosos sistemas naturalistas es la fuerte relación entre muchas especies de gambas y:
 - biofilm,
@@ -74,7 +74,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Superficies orgánicas y comportamiento de pastoreo
+## Superficies orgánicas y comportamiento de pastoreo
 
 Durante numerosas observaciones relacionadas con sistemas ricos en materia vegetal comenzó a resultar evidente que:
 - muchas gambas:
@@ -101,7 +101,7 @@ Estas observaciones:
 
 ---
 
-# Caridinas y estabilidad del sistema
+## Caridinas y estabilidad del sistema
 
 Determinadas especies de:
 - *Caridina*
@@ -130,7 +130,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Neocaridinas y sistemas orgánicamente activos
+## Neocaridinas y sistemas orgánicamente activos
 
 Dentro de la acuariofilia naturalista:
 - *Neocaridina davidi*
@@ -153,7 +153,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Gambas filtradoras y micropartículas orgánicas
+## Gambas filtradoras y micropartículas orgánicas
 
 Determinadas especies filtradoras aparecen especialmente relacionadas con:
 - circulación moderada,
@@ -179,7 +179,7 @@ parece especialmente relevante para:
 
 ---
 
-# Materia vegetal y no únicamente alimentación
+## Materia vegetal y no únicamente alimentación
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas de las gambas en sistemas naturalistas es asumir que:
 - hojas y materia vegetal funcionan únicamente como:
@@ -200,7 +200,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y sistemas con gambas
+## Wild y sistemas con gambas
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -224,7 +224,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -254,7 +254,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Microbiología y maduración](../../usos/interpretacion-del-sistema/microbiologia-y-maduracion.md)
 - [Sistemas naturalistas](../../usos/aplicaciones/sistemas-naturalistas.md)

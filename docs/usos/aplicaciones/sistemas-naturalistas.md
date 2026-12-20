@@ -12,7 +12,7 @@ Materia vegetal, evolución orgánica y comportamiento dinámico del biotopo.
 
 ---
 
-# Introducción
+## Introducción
 
 Desde las primeras pruebas desarrolladas en Quercus Flumen comenzó a resultar evidente que:
 - Wild funcionaba especialmente bien dentro de sistemas orientados a:
@@ -33,7 +33,7 @@ Wild comenzó progresivamente a desarrollarse como:
 
 ---
 
-# El naturalismo va más allá de la estética
+## El naturalismo va más allá de la estética
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas de los sistemas blackwater es reducir el naturalismo únicamente a:
 - coloración,
@@ -59,7 +59,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea central:
 
 ---
 
-# Materia vegetal y comportamiento del agua
+## Materia vegetal y comportamiento del agua
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - interacción entre:
@@ -87,7 +87,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Evolución progresiva del biotopo
+## Evolución progresiva del biotopo
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - numerosos sistemas naturalistas evolucionaban progresivamente con el tiempo.
@@ -114,7 +114,7 @@ En numerosos casos:
 
 ---
 
-# Sistemas dinámicos y equilibrio
+## Sistemas dinámicos y equilibrio
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - los sistemas naturalistas relativamente estables:
@@ -138,7 +138,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Sistemas complejos y observación
+## Sistemas complejos y observación
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - los sistemas naturalistas complejos no siempre responden de forma completamente predecible o lineal.
@@ -163,7 +163,7 @@ Por ello:
 
 ---
 
-# Wild como herramienta naturalista
+## Wild como herramienta naturalista
 
 Wild no debe interpretarse únicamente como:
 - extracto vegetal,
@@ -187,7 +187,7 @@ La intención es:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como explicaciones absolutas,
@@ -219,7 +219,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Transición a blackwater](transicion-a-blackwater.md)
 - [Lectura del biotopo](../interpretacion-del-sistema/lectura-del-biotopo.md)

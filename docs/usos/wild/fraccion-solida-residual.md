@@ -12,7 +12,7 @@ Materia vegetal, comportamiento orgánico y límites del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - la extracción líquida no destruye completamente la dinámica vegetal original de la materia utilizada.
@@ -35,7 +35,7 @@ La utilización posterior de la fracción sólida residual debe entenderse como:
 
 ---
 
-# La extracción ya ha cumplido su función
+## La extracción ya ha cumplido su función
 
 Uno de los aspectos más importantes dentro de la metodología desarrollada en Wild es comprender que:
 - una correcta extracción no debe interpretarse como:
@@ -55,7 +55,7 @@ Dentro de la metodología principal desarrollada en Quercus Flumen:
 
 ---
 
-# Comportamiento de la fracción sólida residual
+## Comportamiento de la fracción sólida residual
 
 Durante distintas pruebas prácticas desarrolladas en Quercus Flumen:
 - la fracción sólida residual mostró todavía:
@@ -79,7 +79,7 @@ Estas observaciones comenzaron progresivamente a reforzar la idea de que:
 
 ---
 
-# Riesgos e inestabilidad potencial
+## Riesgos e inestabilidad potencial
 
 Uno de los aspectos más importantes observados durante la experimentación con fracción sólida residual fue comprender que:
 - este tipo de metodología puede aumentar considerablemente complejidad e inestabilidad del sistema.
@@ -110,7 +110,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# Aerobiosis, evolución y sistemas complejos
+## Aerobiosis, evolución y sistemas complejos
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó progresivamente a resultar evidente que:
 - el comportamiento de la fracción sólida residual dependía profundamente de:
@@ -135,7 +135,7 @@ La complejidad del comportamiento aumenta considerablemente en comparación con 
 
 ---
 
-# La fracción líquida continúa siendo el núcleo de Wild
+## La fracción líquida continúa siendo el núcleo de Wild
 
 Aunque las pruebas realizadas con fracción sólida residual mostraron resultados muy interesantes en determinados sistemas:
 - la metodología principal desarrollada en Wild continúa construyéndose alrededor de:
@@ -159,7 +159,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -190,7 +190,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Preparación del extracto](preparacion-del-extracto.md)
 - [Decantación y filtrado](decantacion-y-filtrado.md)

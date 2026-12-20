@@ -36,7 +36,7 @@ Se desarrolla como un sistema híbrido entre:
 
 ---
 
-# OBSERVACIÓN COMO PUNTO DE PARTIDA
+## OBSERVACIÓN COMO PUNTO DE PARTIDA
 
 Gran parte del proyecto nace desde observación prolongada sobre:
 
@@ -72,7 +72,7 @@ La observación constituye uno de los pilares fundamentales de Quercus Flumen.
 
 ---
 
-# LA CIENCIA COMO BASE, NO COMO DECORACIÓN
+## LA CIENCIA COMO BASE, NO COMO DECORACIÓN
 
 La bibliografía y literatura científica no se utilizan como un recurso estético o decorativo.
 
@@ -97,7 +97,7 @@ Quercus Flumen no replica literalmente papers científicos ni intenta convertir 
 
 ---
 
-# SISTEMAS COMPLEJOS
+## SISTEMAS COMPLEJOS
 
 Parte importante de la documentación utilizada estudia ecosistemas naturales enormemente complejos.
 
@@ -125,7 +125,7 @@ La intención del proyecto es comprender mejor determinados comportamientos obse
 
 ---
 
-# OBSERVACIÓN Y DOCUMENTACIÓN
+## OBSERVACIÓN Y DOCUMENTACIÓN
 
 Quercus Flumen no separa completamente:
 
@@ -147,7 +147,7 @@ La experimentación permite reinterpretar posteriormente el sistema.
 
 ---
 
-# LIMITACIONES Y PRUDENCIA
+## LIMITACIONES Y PRUDENCIA
 
 Quercus Flumen no presenta esta documentación como validación científica absoluta de todos los comportamientos observados dentro del proyecto.
 
@@ -166,7 +166,7 @@ El proyecto intenta mantener una aproximación razonablemente prudente y abierta
 
 ---
 
-# UNA ESTRUCTURA DOCUMENTAL VIVA
+## UNA ESTRUCTURA DOCUMENTAL VIVA
 
 La documentación de Quercus Flumen continúa evolucionando constantemente.
 
@@ -182,7 +182,7 @@ Es desarrollar una base documental viva, coherente y conectada con la evolución
 
 ---
 
-# ENTRE BOSQUE Y BIOTOPO
+## ENTRE BOSQUE Y BIOTOPO
 
 Quercus Flumen se sitúa conceptualmente entre distintos ámbitos simultáneamente:
 
@@ -203,33 +203,33 @@ Parte importante de su identidad nace precisamente de la interacción entre toda
 
 ---
 
-# EL PAPEL DE LA BIBLIOGRAFÍA
+## EL PAPEL DE LA BIBLIOGRAFÍA
 
 La bibliografía utilizada dentro de Quercus Flumen tiene principalmente cuatro funciones:
 
 <br>
 
-## Comprender procesos naturales
+### Comprender procesos naturales
 Interpretar mejor cómo interactúan agua, bosque, materia orgánica y microbiología.
 
 <br>
 
-## Construir lenguaje técnico correcto
+### Construir lenguaje técnico correcto
 Utilizar terminología coherente y conceptos adecuadamente contextualizados.
 
 <br>
 
-## Contrastar observaciones
+### Contrastar observaciones
 Relacionar determinadas observaciones experimentales con procesos conocidos en sistemas naturales.
 
 <br>
 
-## Ampliar líneas de investigación
+### Ampliar líneas de investigación
 Abrir nuevas preguntas y nuevas direcciones documentales dentro del proyecto.
 
 ---
 
-# UNA APROXIMACIÓN NO REDUCCIONISTA
+## UNA APROXIMACIÓN NO REDUCCIONISTA
 
 Quercus Flumen no intenta reducir completamente la naturaleza a un conjunto simple de parámetros aislados.
 
@@ -252,7 +252,7 @@ Parte importante del sistema consiste precisamente en aceptar que muchos proceso
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 Quercus Flumen no utiliza la ciencia como argumento de autoridad.
 
@@ -282,7 +282,7 @@ Es comprender mejor parte de su comportamiento.
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Bibliografía](index.md)
 - [Investigación](/quercus-flumen/science/)

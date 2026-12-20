@@ -29,7 +29,7 @@ Por ello, la calidad ambiental del bosque representa un factor importante dentro
 
 ---
 
-# EL BOSQUE NO EXISTE AISLADO
+## EL BOSQUE NO EXISTE AISLADO
 
 Con frecuencia, los entornos forestales se interpretan de forma excesivamente simplificada como espacios completamente “puros”.
 
@@ -51,7 +51,7 @@ La calidad potencial de la materia vegetal depende también de la calidad ambien
 
 ---
 
-# DEPOSICIÓN ATMOSFÉRICA
+## DEPOSICIÓN ATMOSFÉRICA
 
 Parte importante de la contaminación ambiental se incorpora progresivamente al entorno mediante:
 
@@ -73,7 +73,7 @@ Pueden acumularse lentamente mediante exposición prolongada.
 
 ---
 
-# CONTAMINACIÓN DEL SUELO
+## CONTAMINACIÓN DEL SUELO
 
 El suelo forestal también puede verse condicionado por:
 
@@ -95,7 +95,7 @@ Estos procesos pueden modificar progresivamente:
 
 ---
 
-# METALES PESADOS
+## METALES PESADOS
 
 Parte de la literatura científica relacionada con contaminación ambiental estudia acumulación progresiva de:
 
@@ -126,7 +126,7 @@ La intención del proyecto es mantener una aproximación razonablemente prudente
 
 ---
 
-# ENTORNO FORESTAL Y PRESIÓN HUMANA
+## ENTORNO FORESTAL Y PRESIÓN HUMANA
 
 La estabilidad ambiental de un bosque puede variar enormemente según:
 
@@ -147,7 +147,7 @@ La selección del entorno forma parte activa del sistema.
 
 ---
 
-# OBSERVACIÓN Y PRUDENCIA
+## OBSERVACIÓN Y PRUDENCIA
 
 Quercus Flumen no utiliza el concepto de contaminación ambiental desde una lógica alarmista.
 
@@ -170,7 +170,7 @@ La complejidad ambiental forma parte natural de cualquier ecosistema real.
 
 ---
 
-# BOSQUE, AGUA Y ATMÓSFERA
+## BOSQUE, AGUA Y ATMÓSFERA
 
 Bosque, suelo, agua y atmósfera forman parte de una misma interacción ecológica continua.
 
@@ -190,10 +190,10 @@ Quercus Flumen intenta comprender mejor cómo interactúan todos esos procesos.
 
 ---
 
-# REFERENCIAS RELACIONADAS
+## REFERENCIAS RELACIONADAS
 
-## Chapin, F. S. et al. (2011)
-### *Principles of Terrestrial Ecosystem Ecology*
+### Chapin, F. S. et al. (2011)
+#### *Principles of Terrestrial Ecosystem Ecology*
 
 Referencia importante sobre:
 - interacción ambiental
@@ -202,8 +202,8 @@ Referencia importante sobre:
 
 ---
 
-## Brady, N. C., & Weil, R. R.
-### *The Nature and Properties of Soils*
+### Brady, N. C., & Weil, R. R.
+#### *The Nature and Properties of Soils*
 
 Muy relevante para:
 - dinámica del suelo
@@ -212,8 +212,8 @@ Muy relevante para:
 
 ---
 
-## Stevenson, F. J. (1994)
-### *Humus Chemistry*
+### Stevenson, F. J. (1994)
+#### *Humus Chemistry*
 
 Importante para comprender:
 - interacción orgánica
@@ -222,8 +222,8 @@ Importante para comprender:
 
 ---
 
-## Wetzel, R. G. (2001)
-### *Limnology: Lake and River Ecosystems*
+### Wetzel, R. G. (2001)
+#### *Limnology: Lake and River Ecosystems*
 
 Relacionado con:
 - interacción agua-entorno
@@ -231,7 +231,7 @@ Relacionado con:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 La documentación relacionada con contaminación ambiental aporta parte del marco conceptual utilizado para interpretar:
 
@@ -251,7 +251,7 @@ La intención es mantener una aproximación razonablemente coherente y prudente 
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 La materia vegetal no evoluciona aislada del entorno.
 
@@ -273,7 +273,7 @@ Quercus Flumen intenta comprender mejor cómo esa interacción ambiental puede i
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Entorno](/quercus-flumen/terroir/)
 - [Suelos y transformación forestal](suelos-y-transformacion-forestal.md)

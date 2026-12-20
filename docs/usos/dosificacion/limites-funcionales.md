@@ -12,7 +12,7 @@ Estabilidad, acumulación orgánica y comportamiento del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse algo importante:
 - el comportamiento del sistema no evolucionaba de forma indefinida únicamente aumentando intensidad o cantidad de extracto.
@@ -45,7 +45,7 @@ Con el tiempo:
 
 ---
 
-# Intensidad y estabilidad no son equivalentes
+## Intensidad y estabilidad no son equivalentes
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - mayor intensidad visual implica automáticamente:
@@ -71,7 +71,7 @@ En numerosos casos:
 
 ---
 
-# La respuesta depende del sistema
+## La respuesta depende del sistema
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - los límites funcionales no aparecen en el mismo punto en todos los acuarios.
@@ -105,6 +105,6 @@ Mientras que:
 
 ---
 
-# Acumulación progresiva y comportamiento del agua
+## Acumulación progresiva y comportamiento del agua
 
 Durante numerosas pruebas realizadas en Qu

@@ -12,7 +12,7 @@ Superficies biológicas, microvida y evolución microbiológica del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas naturalistas:
 - hojas,
@@ -49,7 +49,7 @@ Forma parte de:
 
 ---
 
-# Biofilm y superficies biológicas
+## Biofilm y superficies biológicas
 
 Uno de los aspectos más frecuentemente observados dentro de sistemas naturalistas relativamente maduros es la fuerte relación entre numerosas gambas y:
 - superficies biológicamente activas,
@@ -80,7 +80,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Biofilm y comportamiento de pastoreo
+## Biofilm y comportamiento de pastoreo
 
 Durante numerosas observaciones relacionadas con gambas en sistemas ricos en materia vegetal comenzó a resultar evidente que:
 - muchas especies:
@@ -105,7 +105,7 @@ Estas observaciones:
 
 ---
 
-# Musgos y microestructuras vivas
+## Musgos y microestructuras vivas
 
 Dentro de numerosos acuarios naturalistas:
 - musgos y estructuras vegetales complejas
@@ -130,7 +130,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Hojas, madera y evolución microbiológica
+## Hojas, madera y evolución microbiológica
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas ricos en materia vegetal fue comprobar que:
 - hojas y madera:
@@ -155,7 +155,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Biofilm y maduración del sistema
+## Biofilm y maduración del sistema
 
 Durante numerosas observaciones relacionadas con acuarios relativamente maduros comenzó a observarse que:
 - estabilidad microbiológica y evolución progresiva del sistema
@@ -180,7 +180,7 @@ Mientras que:
 
 ---
 
-# Biofilm y no únicamente apariencia visual
+## Biofilm y no únicamente apariencia visual
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del naturalismo es reducir:
 - biofilm,
@@ -203,7 +203,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y sistemas ricos en biofilm
+## Wild y sistemas ricos en biofilm
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -227,7 +227,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -257,7 +257,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Gambas](index.md)
 - [Microbiología y maduración](../../usos/interpretacion-del-sistema/microbiologia-y-maduracion.md)

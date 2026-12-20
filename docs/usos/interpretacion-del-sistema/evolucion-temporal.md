@@ -12,7 +12,7 @@ Tiempo, estabilidad y transformación progresiva del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante el desarrollo práctico de Wild comenzó a observarse un patrón constante:
 - el comportamiento del sistema cambiaba progresivamente con el tiempo.
@@ -42,7 +42,7 @@ Con el tiempo:
 
 ---
 
-# El sistema no responde de forma inmediata
+## El sistema no responde de forma inmediata
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - gran parte de los cambios relevantes del sistema no aparecían inmediatamente después de la incorporación del extracto.
@@ -66,7 +66,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea central:
 
 ---
 
-# El agua evoluciona con el biotopo
+## El agua evoluciona con el biotopo
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - el agua modifica progresivamente su comportamiento junto con la evolución del sistema.
@@ -92,7 +92,7 @@ En numerosos casos:
 
 ---
 
-# Cambios visuales y estabilización
+## Cambios visuales y estabilización
 
 Uno de los patrones más repetidos observados durante el desarrollo práctico de Wild fue comprobar que:
 - determinados extractos:
@@ -115,7 +115,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Tiempo y microbiología
+## Tiempo y microbiología
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a resultar evidente que:
 - gran parte de la evolución temporal del sistema parecía profundamente relacionada con:
@@ -142,7 +142,7 @@ Estas diferencias comenzaron progresivamente a reforzar una idea central:
 
 ---
 
-# La evolución no es completamente lineal
+## La evolución no es completamente lineal
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - la evolución del sistema no siempre sigue patrones completamente previsibles o lineales.
@@ -165,7 +165,7 @@ Por ello:
 
 ---
 
-# Wild como sistema evolutivo
+## Wild como sistema evolutivo
 
 Wild no debe interpretarse únicamente como:
 - extracto vegetal,
@@ -188,7 +188,7 @@ La intención es:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como explicaciones absolutas,
@@ -220,7 +220,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Lectura del biotopo](lectura-del-biotopo.md)
 - [Agua y mineralización](agua-y-mineralizacion.md)

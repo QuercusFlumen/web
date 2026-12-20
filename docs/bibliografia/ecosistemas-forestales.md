@@ -25,7 +25,7 @@ Quercus Flumen nace precisamente desde observación prolongada sobre parte de es
 
 ---
 
-# EL BOSQUE COMO SISTEMA ACTIVO
+## EL BOSQUE COMO SISTEMA ACTIVO
 
 El bosque no funciona como un escenario estático.
 
@@ -49,7 +49,7 @@ Todos estos procesos se desarrollan simultáneamente y condicionan progresivamen
 
 ---
 
-# COMPLEJIDAD ECOLÓGICA
+## COMPLEJIDAD ECOLÓGICA
 
 Uno de los principios más importantes dentro de ecología forestal es que los sistemas naturales funcionan mediante interacción entre múltiples factores simultáneos.
 
@@ -77,7 +77,7 @@ Quercus Flumen comparte parcialmente esta aproximación no reduccionista del com
 
 ---
 
-# ESTABILIDAD Y EVOLUCIÓN
+## ESTABILIDAD Y EVOLUCIÓN
 
 Los ecosistemas maduros tienden a desarrollar dinámicas progresivamente más estables y complejas.
 
@@ -97,7 +97,7 @@ Esta visión conecta profundamente con determinadas observaciones realizadas dur
 
 ---
 
-# BOSQUE Y AGUA
+## BOSQUE Y AGUA
 
 La relación entre bosque y agua representa uno de los pilares conceptuales más importantes de Quercus Flumen.
 
@@ -123,7 +123,7 @@ Muchas aguas forestales naturales evolucionan mediante interacción continua con
 
 ---
 
-# TIEMPO Y PROCESOS LENTOS
+## TIEMPO Y PROCESOS LENTOS
 
 Los ecosistemas forestales funcionan mediante acumulación progresiva de procesos lentos.
 
@@ -151,7 +151,7 @@ Quercus Flumen intenta mantener coherencia conceptual con esta visión progresiv
 
 ---
 
-# RESILIENCIA Y ESTABILIDAD
+## RESILIENCIA Y ESTABILIDAD
 
 La ecología moderna también estudia cómo los ecosistemas desarrollan:
 
@@ -172,7 +172,7 @@ Parte importante del enfoque observacional de Quercus Flumen se inspira precisam
 
 ---
 
-# BOSQUE COMO ORIGEN DEL SISTEMA
+## BOSQUE COMO ORIGEN DEL SISTEMA
 
 Dentro de Quercus Flumen el bosque no representa únicamente el origen físico de la materia vegetal.
 
@@ -192,10 +192,10 @@ Wild nace desde esa interacción entre bosque, tiempo y transformación vegetal.
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Odum, E. P. (1969)
-### *The Strategy of Ecosystem Development*
+### Odum, E. P. (1969)
+#### *The Strategy of Ecosystem Development*
 
 Referencia clásica sobre:
 - evolución de ecosistemas
@@ -204,8 +204,8 @@ Referencia clásica sobre:
 
 ---
 
-## Chapin, F. S. et al. (2011)
-### *Principles of Terrestrial Ecosystem Ecology*
+### Chapin, F. S. et al. (2011)
+#### *Principles of Terrestrial Ecosystem Ecology*
 
 Obra importante sobre:
 - ecología terrestre
@@ -214,8 +214,8 @@ Obra importante sobre:
 
 ---
 
-## Margalef, R.
-### *Perspectives in Ecological Theory*
+### Margalef, R.
+#### *Perspectives in Ecological Theory*
 
 Base conceptual muy relevante sobre:
 - complejidad ecológica
@@ -224,8 +224,8 @@ Base conceptual muy relevante sobre:
 
 ---
 
-## Holling, C. S.
-### *Resilience and Stability of Ecological Systems*
+### Holling, C. S.
+#### *Resilience and Stability of Ecological Systems*
 
 Referencia fundamental sobre:
 - resiliencia ecológica
@@ -234,7 +234,7 @@ Referencia fundamental sobre:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 La ecología forestal aporta parte del marco conceptual utilizado para interpretar:
 
@@ -254,7 +254,7 @@ La intención es comprender mejor cómo determinadas dinámicas forestales puede
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 El bosque funciona mediante interacción continua entre:
 
@@ -272,7 +272,7 @@ Quercus Flumen intenta comprender mejor cómo parte de esa complejidad ecológic
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Entorno](/quercus-flumen/terroir/)
 - [Transformación vegetal](transformacion-vegetal.md)

@@ -30,7 +30,7 @@ Wild surge intentando comprender algo mucho más profundo:
 
 ---
 
-# UNA MISMA HOJA, DISTINTOS PERFILES
+## UNA MISMA HOJA, DISTINTOS PERFILES
 
 Wild trabaja exclusivamente sobre hoja de *Quercus pyrenaica*.
 
@@ -65,7 +65,7 @@ Wild intenta precisamente preservar y recombinar parte de esos perfiles evolutiv
 
 ---
 
-# MUCHO MÁS QUE COLOR
+## MUCHO MÁS QUE COLOR
 
 Wild no trabaja únicamente desde coloración o taninos rápidos.
 
@@ -92,7 +92,7 @@ Parte importante de su profundidad aparece de forma lenta y progresiva dentro de
 
 ---
 
-# UN PRODUCTO QUE EVOLUCIONA
+## UN PRODUCTO QUE EVOLUCIONA
 
 Wild no debe interpretarse como una fórmula completamente rígida o estática.
 
@@ -124,7 +124,7 @@ Intenta aproximarse a determinados comportamientos observados en aguas naturales
 
 ---
 
-# OBSERVACIÓN Y DESARROLLO
+## OBSERVACIÓN Y DESARROLLO
 
 Gran parte del desarrollo de Wild nació trabajando directamente con:
 - hojas
@@ -150,7 +150,7 @@ Y precisamente ahí Wild comenzó a aparecer lentamente como producto.
 
 ---
 
-# UNA HERRAMIENTA NATURAL
+## UNA HERRAMIENTA NATURAL
 
 Wild continúa funcionando mejor como:
 una herramienta flexible y progresiva.
@@ -174,13 +174,13 @@ Parte importante de la experiencia consiste precisamente en:
 
 ---
 
-# RECORRER WILD
+## RECORRER WILD
 
 Dentro de esta sección encontrarás:
 
 ---
 
-## QUÉ ES WILD
+### QUÉ ES WILD
 
 Origen, construcción y fundamentos del producto.
 
@@ -188,7 +188,7 @@ Origen, construcción y fundamentos del producto.
 
 ---
 
-## TRANSFORMACIÓN Y FASES
+### TRANSFORMACIÓN Y FASES
 
 Cómo evoluciona la hoja y por qué distintas fases desarrollan perfiles completamente diferentes dentro del agua.
 
@@ -196,7 +196,7 @@ Cómo evoluciona la hoja y por qué distintas fases desarrollan perfiles complet
 
 ---
 
-## PERFIL Y COMPORTAMIENTO
+### PERFIL Y COMPORTAMIENTO
 
 DOM, evolución orgánica, comportamiento progresivo y complejidad del agua después de utilizar Wild.
 
@@ -204,7 +204,7 @@ DOM, evolución orgánica, comportamiento progresivo y complejidad del agua desp
 
 ---
 
-## BENEFICIOS FLORA Y FAUNA
+### BENEFICIOS FLORA Y FAUNA
 
 Posibles aportes de Wild dentro de sistemas acuáticos naturalistas orientados a estabilidad, complejidad y evolución progresiva.
 
@@ -212,7 +212,7 @@ Posibles aportes de Wild dentro de sistemas acuáticos naturalistas orientados a
 
 ---
 
-## DESARROLLO DE WILD
+### DESARROLLO DE WILD
 
 Observación, botánicos, estabilidad y evolución progresiva del producto dentro de Quercus Flumen.
 
@@ -220,7 +220,7 @@ Observación, botánicos, estabilidad y evolución progresiva del producto dentr
 
 ---
 
-# CONTINUIDAD
+## CONTINUIDAD
 
 Wild continúa evolucionando constantemente.
 

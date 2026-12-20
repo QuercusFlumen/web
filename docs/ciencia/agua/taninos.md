@@ -12,7 +12,7 @@ Compuestos fenólicos y transformación vegetal.
 
 ---
 
-# Introducción
+## Introducción
 
 Los taninos forman parte de un amplio grupo de compuestos fenólicos presentes en múltiples especies vegetales.
 
@@ -33,7 +33,7 @@ Forman parte de sistemas mucho más amplios relacionados con:
 
 ---
 
-# Taninos y vegetales
+## Taninos y vegetales
 
 Los taninos aparecen en:
 - hojas,
@@ -56,7 +56,7 @@ Por ello, diferentes materias vegetales pueden producir comportamientos del agua
 
 ---
 
-# Taninos y transformación vegetal
+## Taninos y transformación vegetal
 
 La transformación progresiva de materia vegetal modifica continuamente:
 - composición química,
@@ -79,7 +79,7 @@ En Quercus Flumen, esta observación desempeña un papel fundamental en la inter
 
 ---
 
-# Taninos y coloración
+## Taninos y coloración
 
 Gran parte de la coloración asociada a sistemas blackwater está relacionada con compuestos fenólicos y materia orgánica disuelta.
 
@@ -93,7 +93,7 @@ En Quercus Flumen, color y comportamiento químico no se interpretan como equiva
 
 ---
 
-# Taninos y extracción
+## Taninos y extracción
 
 Durante procesos de extracción vegetal:
 - temperatura,
@@ -114,7 +114,7 @@ Por ello, dos extracciones visualmente similares pueden presentar:
 
 ---
 
-# Taninos y Wild
+## Taninos y Wild
 
 Wild no se desarrolla como un simple concentrado de taninos.
 
@@ -132,7 +132,7 @@ Los taninos representan únicamente una parte visible de sistemas mucho más com
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La composición y comportamiento de compuestos fenólicos en sistemas naturales continúa siendo extraordinariamente compleja.
 
@@ -148,7 +148,7 @@ La intención es documentar relaciones observadas durante años de trabajo exper
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Blackwater](blackwater.md)
 - [DOM, DOC y CDOM](dom.md)

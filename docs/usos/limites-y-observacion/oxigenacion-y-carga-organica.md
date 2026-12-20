@@ -12,7 +12,7 @@ Equilibrio biológico, degradación vegetal y estabilidad del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse un patrón importante:
 - la relación entre:
@@ -37,7 +37,7 @@ Con el tiempo:
 
 ---
 
-# La materia orgánica no actúa de forma aislada
+## La materia orgánica no actúa de forma aislada
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - la materia vegetal no debe interpretarse únicamente como:
@@ -63,7 +63,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Oxigenación y estabilidad del agua
+## Oxigenación y estabilidad del agua
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - sistemas relativamente equilibrados y correctamente oxigenados:
@@ -89,7 +89,7 @@ Estas diferencias comenzaron progresivamente a reforzar una idea central:
 
 ---
 
-# Acumulación orgánica y evolución del biotopo
+## Acumulación orgánica y evolución del biotopo
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - acumulación orgánica progresiva modifica profundamente comportamiento y estabilidad del sistema.
@@ -114,7 +114,7 @@ En numerosos casos:
 
 ---
 
-# Zonas anaeróbicas y desequilibrio
+## Zonas anaeróbicas y desequilibrio
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - determinadas acumulaciones vegetales y orgánicas:
@@ -145,7 +145,7 @@ Sin embargo:
 
 ---
 
-# Sistemas maduros y estabilidad orgánica
+## Sistemas maduros y estabilidad orgánica
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse otro patrón importante:
 - sistemas relativamente maduros:
@@ -166,7 +166,7 @@ Estas diferencias comenzaron progresivamente a reforzar una idea central:
 
 ---
 
-# El equilibrio es más importante que la intensidad
+## El equilibrio es más importante que la intensidad
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - aumentar intensidad orgánica no implica necesariamente:
@@ -187,7 +187,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como explicaciones absolutas,
@@ -218,7 +218,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Exceso vs estabilidad](exceso-vs-estabilidad.md)
 - [Microbiología y maduración](../interpretacion-del-sistema/microbiologia-y-maduracion.md)

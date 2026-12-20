@@ -12,7 +12,7 @@ Humedad, temperatura, estabilización y coherencia metodológica.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - pequeñas variaciones en procesos aparentemente simples
@@ -38,7 +38,7 @@ Estas observaciones comenzaron progresivamente a estructurarse como parte centra
 
 ---
 
-# El control no busca artificialidad
+## El control no busca artificialidad
 
 En Quercus Flumen, el control de procesos no se interpreta como:
 - industrialización extrema,
@@ -60,7 +60,7 @@ Gran parte de la filosofía de Wild nace precisamente de respetar el comportamie
 
 ---
 
-# Humedad y evolución vegetal
+## Humedad y evolución vegetal
 
 Durante años de observación práctica comenzó a resultar evidente que:
 - humedad,
@@ -87,7 +87,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 
 ---
 
-# Temperatura y estabilización
+## Temperatura y estabilización
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - temperatura y control térmico modificaban profundamente:
@@ -114,7 +114,7 @@ La intención era:
 
 ---
 
-# Oxígeno y transformación aeróbica
+## Oxígeno y transformación aeróbica
 
 Gran parte de la metodología desarrollada en Wild se construyó siempre alrededor de:
 - procesos aeróbicos,
@@ -138,7 +138,7 @@ Estas observaciones desempeñaron un papel central en:
 
 ---
 
-# Bioseguridad y estabilización
+## Bioseguridad y estabilización
 
 Uno de los aspectos más importantes dentro del desarrollo metodológico de Wild fue comprender que:
 - transformación vegetal,
@@ -175,7 +175,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 
 ---
 
-# Control de procesos y extracción
+## Control de procesos y extracción
 
 Durante años de pruebas prácticas comenzó a resultar evidente que:
 - pequeñas variaciones en:
@@ -201,7 +201,7 @@ La metodología no puede separarse del comportamiento posterior del agua.
 
 ---
 
-# Control de procesos y Wild
+## Control de procesos y Wild
 
 Wild nace directamente de años de:
 - observación forestal,
@@ -228,7 +228,7 @@ Gran parte de la metodología desarrollada en Wild se construyó precisamente al
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los procesos relacionados con:
 - transformación vegetal,
@@ -251,7 +251,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Transformación aeróbica](../transformacion-vegetal/transformacion-aerobica.md)
 - [Granulometría](../extraccion/granulometria.md)

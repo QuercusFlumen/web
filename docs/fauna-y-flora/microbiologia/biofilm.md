@@ -12,7 +12,7 @@ Superficies vivas, colonización microbiológica y evolución ecológica del sis
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas forestales y naturalistas:
 - hojas,
@@ -49,7 +49,7 @@ Forma parte de:
 
 ---
 
-# Biofilm y colonización microbiológica
+## Biofilm y colonización microbiológica
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas fue comprobar que:
 - numerosas superficies orgánicas:
@@ -82,7 +82,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Biofilm visible e invisible
+## Biofilm visible e invisible
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del biofilm es asumir que:
 - únicamente existe cuando:
@@ -112,7 +112,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Biofilm y materia vegetal
+## Biofilm y materia vegetal
 
 Durante numerosas observaciones relacionadas con sistemas ricos en hojas y estructuras vegetales comenzó a resultar evidente que:
 - la materia vegetal:
@@ -134,7 +134,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Gambas, biofilm y comportamiento de pastoreo
+## Gambas, biofilm y comportamiento de pastoreo
 
 Dentro de numerosos acuarios naturalistas:
 - muchas especies de gambas:
@@ -166,7 +166,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Biofilm y estabilidad del sistema
+## Biofilm y estabilidad del sistema
 
 Durante numerosas observaciones relacionadas con acuarios relativamente maduros comenzó a observarse que:
 - estabilidad ecológica:
@@ -196,7 +196,7 @@ En numerosos casos:
 
 ---
 
-# Biofilm y no únicamente “problema visual”
+## Biofilm y no únicamente “problema visual”
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas de la acuariofilia es reducir:
 - biofilm,
@@ -223,7 +223,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y evolución microbiológica de superficies
+## Wild y evolución microbiológica de superficies
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -247,7 +247,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todos los sistemas.
@@ -278,7 +278,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Gambas y biofilm](../gambas/gambas-y-biofilm.md)
 - [Microbiología](index.md)

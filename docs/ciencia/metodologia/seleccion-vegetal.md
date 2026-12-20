@@ -12,7 +12,7 @@ Fases, perfiles vegetales y construcción de Wild.
 
 ---
 
-# Introducción
+## Introducción
 
 La selección vegetal representa uno de los aspectos más importantes dentro de la metodología desarrollada en Quercus Flumen.
 
@@ -42,7 +42,7 @@ Ese descubrimiento transformó completamente el desarrollo posterior de Wild.
 
 ---
 
-# La hoja no es uniforme
+## La hoja no es uniforme
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - la hoja cambia continuamente durante su evolución forestal.
@@ -72,7 +72,7 @@ Distintas fases producían:
 
 ---
 
-# El origen de las fases de Wild
+## El origen de las fases de Wild
 
 Las primeras pruebas realizadas en Quercus Flumen comenzaron trabajando con:
 - distintas fases de hoja,
@@ -98,7 +98,7 @@ Wild comenzó precisamente a desarrollarse alrededor de esa interacción entre f
 
 ---
 
-# Selección y preservación
+## Selección y preservación
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que determinados perfiles vegetales:
 - desaparecían progresivamente si la evolución forestal continuaba avanzando.
@@ -117,7 +117,7 @@ La intención era conservar determinados perfiles observados en momentos concret
 
 ---
 
-# Selección vegetal y equilibrio
+## Selección vegetal y equilibrio
 
 Con el tiempo, Wild dejó progresivamente de construirse alrededor de:
 - una única hoja,
@@ -145,7 +145,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esa complemen
 
 ---
 
-# Selección vegetal y Wild
+## Selección vegetal y Wild
 
 Wild nace directamente de años de:
 - observación forestal,
@@ -169,7 +169,7 @@ Gran parte de la metodología desarrollada en Wild se construyó precisamente al
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La evolución vegetal y la selección de perfiles orgánicos continúan siendo extraordinariamente complejas.
 
@@ -185,7 +185,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fases de hoja](../transformacion-vegetal/fases-de-hoja.md)
 - [Selección de fases](../transformacion-vegetal/seleccion-de-fases.md)

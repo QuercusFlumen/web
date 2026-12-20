@@ -28,7 +28,7 @@ Estos compuestos forman parte de dinámicas orgánicas complejas relacionadas co
 
 ---
 
-# HUMIFICACIÓN
+## HUMIFICACIÓN
 
 La humificación representa uno de los procesos más importantes dentro de la evolución de materia orgánica natural.
 
@@ -50,7 +50,7 @@ Se transforma progresivamente en nuevas estructuras orgánicas complejas.
 
 ---
 
-# SUSTANCIAS HÚMICAS
+## SUSTANCIAS HÚMICAS
 
 Las sustancias húmicas representan una fracción compleja y heterogénea de materia orgánica transformada.
 
@@ -70,7 +70,7 @@ Muchos sistemas forestales y blackwater contienen cantidades importantes de comp
 
 ---
 
-# SUSTANCIAS FÚLVICAS
+## SUSTANCIAS FÚLVICAS
 
 Las sustancias fúlvicas representan fracciones orgánicas más pequeñas y solubles dentro de la materia orgánica natural.
 
@@ -90,7 +90,7 @@ La relación entre fracciones húmicas y fúlvicas forma parte de una dinámica 
 
 ---
 
-# HUMIFICACIÓN Y TRANSFORMACIÓN VEGETAL
+## HUMIFICACIÓN Y TRANSFORMACIÓN VEGETAL
 
 Parte importante de la evolución observada en distintas fases vegetales dentro de Quercus Flumen parece relacionarse conceptualmente con procesos progresivos de transformación orgánica y humificación.
 
@@ -118,7 +118,7 @@ La documentación utiliza estos conceptos principalmente como referencia para co
 
 ---
 
-# COMPORTAMIENTO DEL AGUA
+## COMPORTAMIENTO DEL AGUA
 
 Las sustancias húmicas y fúlvicas pueden modificar progresivamente:
 
@@ -134,7 +134,7 @@ Muchos de estos procesos continúan evolucionando incluso después de finalizar 
 
 ---
 
-# SISTEMAS BLACKWATER
+## SISTEMAS BLACKWATER
 
 Gran parte de la identidad química y visual de muchos sistemas blackwater naturales se encuentra relacionada con presencia de:
 
@@ -149,7 +149,7 @@ Quercus Flumen utiliza parte de esta comprensión como marco conceptual para int
 
 ---
 
-# HUMIFICACIÓN Y TIEMPO
+## HUMIFICACIÓN Y TIEMPO
 
 La humificación representa un proceso lento y progresivo.
 
@@ -173,10 +173,10 @@ Esta visión conecta profundamente con la filosofía general de Quercus Flumen y
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Stevenson, F. J. (1994)
-### *Humus Chemistry*
+### Stevenson, F. J. (1994)
+#### *Humus Chemistry*
 
 Referencia fundamental sobre:
 - humificación
@@ -186,8 +186,8 @@ Referencia fundamental sobre:
 
 ---
 
-## Senesi, N. et al. (1996)
-### *Humic Substances in Soils and Waters*
+### Senesi, N. et al. (1996)
+#### *Humic Substances in Soils and Waters*
 
 Trabajo importante relacionado con:
 - estructura húmica
@@ -196,8 +196,8 @@ Trabajo importante relacionado con:
 
 ---
 
-## Piccolo, A.
-### *The Supramolecular Structure of Humic Substances*
+### Piccolo, A.
+#### *The Supramolecular Structure of Humic Substances*
 
 Referencia moderna sobre:
 - interpretación estructural
@@ -206,8 +206,8 @@ Referencia moderna sobre:
 
 ---
 
-## Hayes, M. H. B.
-### *Humic Substances*
+### Hayes, M. H. B.
+#### *Humic Substances*
 
 Referencia clásica sobre:
 - química húmica
@@ -216,7 +216,7 @@ Referencia clásica sobre:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 La documentación relacionada con sustancias húmicas y fúlvicas aporta parte del marco conceptual utilizado para interpretar:
 
@@ -236,7 +236,7 @@ La intención es comprender mejor cómo determinados procesos naturales pueden r
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 La transformación vegetal no finaliza cuando la hoja cae al bosque.
 
@@ -257,7 +257,7 @@ Quercus Flumen intenta comprender mejor cómo parte de esa evolución orgánica 
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Transformación vegetal](transformacion-vegetal.md)
 - [Microbiología](microbiologia.md)

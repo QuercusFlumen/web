@@ -12,7 +12,7 @@ Lectura dinámica del biotopo y comportamiento del agua.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes dentro de la filosofía desarrollada en Quercus Flumen es comprender que:
 - los sistemas blackwater y naturalistas no deben interpretarse únicamente a través de:
@@ -48,7 +48,7 @@ Por ello:
 
 ---
 
-# El sistema no es estático
+## El sistema no es estático
 
 Uno de los descubrimientos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - el comportamiento del sistema evoluciona continuamente con el tiempo.
@@ -75,7 +75,7 @@ Debe interpretarse como:
 
 ---
 
-# Coloración y comportamiento real del sistema
+## Coloración y comportamiento real del sistema
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - aguas visualmente similares representan necesariamente sistemas equivalentes.
@@ -112,7 +112,7 @@ Por ello:
 
 ---
 
-# Agua, mineralización y respuesta del sistema
+## Agua, mineralización y respuesta del sistema
 
 Durante el desarrollo práctico de Wild comenzó progresivamente a resultar evidente que:
 - la respuesta del extracto depende profundamente del agua utilizada y del comportamiento mineral del sistema.
@@ -145,7 +145,7 @@ Sin embargo:
 
 ---
 
-# Microbiología y evolución temporal
+## Microbiología y evolución temporal
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - gran parte del comportamiento del sistema depende profundamente de procesos microbiológicos progresivos.
@@ -177,7 +177,7 @@ La intención es:
 
 ---
 
-# La interpretación es más importante que la intensidad
+## La interpretación es más importante que la intensidad
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó progresivamente a resultar evidente que:
 - aumentar intensidad visual o carga orgánica no implica necesariamente:
@@ -198,7 +198,7 @@ Por ello:
 
 ---
 
-# Wild como herramienta de lectura del biotopo
+## Wild como herramienta de lectura del biotopo
 
 Dentro de la metodología desarrollada en Quercus Flumen:
 - Wild no debe interpretarse únicamente como:
@@ -223,7 +223,7 @@ La intención es:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como reglas absolutas,
@@ -254,9 +254,9 @@ La intención es desarrollar:
 
 ---
 
-# Navegación principal
+## Navegación principal
 
-## Interpretación y dinámica del sistema
+### Interpretación y dinámica del sistema
 
 - [Lectura del biotopo](lectura-del-biotopo.md)
 - [Agua y mineralización](agua-y-mineralizacion.md)
@@ -266,7 +266,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Wild](../wild/)
 - [Dosificación](../dosificacion/)

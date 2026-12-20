@@ -12,7 +12,7 @@ Materia orgánica disuelta y comportamiento del agua.
 
 ---
 
-# Introducción
+## Introducción
 
 Gran parte del comportamiento observado en sistemas blackwater está relacionado con la presencia e interacción de materia orgánica disuelta.
 
@@ -32,7 +32,7 @@ En Quercus Flumen, estos conceptos representan una parte importante del marco in
 
 ---
 
-# Qué es DOM
+## Qué es DOM
 
 DOM hace referencia al conjunto de materia orgánica disuelta presente en el agua.
 
@@ -56,7 +56,7 @@ La composición exacta del DOM puede variar enormemente dependiendo de:
 
 ---
 
-# DOC y carbono orgánico disuelto
+## DOC y carbono orgánico disuelto
 
 DOC representa específicamente la fracción de carbono orgánico disuelto presente dentro del DOM.
 
@@ -74,7 +74,7 @@ Su comportamiento no depende únicamente de cantidad, sino también de:
 
 ---
 
-# CDOM y coloración del agua
+## CDOM y coloración del agua
 
 CDOM hace referencia a la fracción coloreada de la materia orgánica disuelta.
 
@@ -91,7 +91,7 @@ Color y transparencia representan únicamente una parte visible de procesos rela
 
 ---
 
-# DOM y transformación vegetal
+## DOM y transformación vegetal
 
 La transformación progresiva de materia vegetal desempeña un papel fundamental en la generación de múltiples compuestos asociados al DOM.
 
@@ -108,7 +108,7 @@ modifican continuamente la composición de la materia orgánica liberada al agua
 
 ---
 
-# DOM y microbiología
+## DOM y microbiología
 
 El DOM no debe interpretarse únicamente como un conjunto pasivo de compuestos químicos.
 
@@ -125,7 +125,7 @@ Estas relaciones forman parte importante de la interpretación desarrollada en Q
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Gran parte del desarrollo conceptual de Wild está relacionado con la búsqueda de extractos vegetales complejos asociados a procesos de:
 - transformación vegetal,
@@ -142,7 +142,7 @@ La intención es trabajar sobre sistemas relacionados con:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 DOM, DOC y CDOM representan sistemas extraordinariamente complejos y dinámicos.
 
@@ -157,7 +157,7 @@ La intención es documentar parte de la complejidad observada durante el desarro
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Blackwater](blackwater.md)
 - [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

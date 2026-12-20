@@ -34,7 +34,7 @@ Gran parte de las relaciones observadas durante el desarrollo de Wild dependen d
 
 ---
 
-# Navegación principal
+## Navegación principal
 
 - [Blackwater](blackwater.md)
 - [DOM, DOC y CDOM](dom.md)
@@ -47,7 +47,7 @@ Gran parte de las relaciones observadas durante el desarrollo de Wild dependen d
 
 ---
 
-# Filosofía de esta sección
+## Filosofía de esta sección
 
 La interpretación del agua en Quercus Flumen intenta evitar enfoques excesivamente simplificados.
 
@@ -70,7 +70,7 @@ Por ello, gran parte del trabajo desarrollado alrededor de Wild se basa en:
 
 ---
 
-# Blackwater
+## Blackwater
 
 Los sistemas blackwater representan una de las principales referencias conceptuales del proyecto.
 
@@ -89,7 +89,7 @@ interactúan de forma continua y compleja.
 
 ---
 
-# DOM y materia orgánica disuelta
+## DOM y materia orgánica disuelta
 
 Gran parte del comportamiento observado en sistemas blackwater está relacionado con la presencia e interacción de materia orgánica disuelta.
 
@@ -106,7 +106,7 @@ forman parte importante de la interpretación desarrollada en Quercus Flumen.
 
 ---
 
-# Agua y extracción
+## Agua y extracción
 
 El comportamiento del extracto vegetal depende directamente del agua utilizada durante:
 - extracción,
@@ -127,7 +127,7 @@ pueden modificar significativamente el resultado final.
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los sistemas acuáticos naturales son complejos y dinámicos.
 
@@ -143,7 +143,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de la interacción entre:
 - agua,

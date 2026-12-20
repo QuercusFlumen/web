@@ -13,7 +13,7 @@ Comparativas, pruebas y comportamiento real del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 La sección de datos observacionales reúne:
 - comparativas reales,
@@ -35,7 +35,7 @@ Con el tiempo, estas observaciones comenzaron progresivamente a estructurarse co
 
 ---
 
-# La importancia de observar diferencias reales
+## La importancia de observar diferencias reales
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - distintas fases vegetales no producían simplemente mayor o menor intensidad visual.
@@ -64,7 +64,7 @@ Estas diferencias comenzaron progresivamente a interpretarse como:
 
 ---
 
-# La observación como herramienta metodológica
+## La observación como herramienta metodológica
 
 Los datos presentes en esta sección:
 - no deben interpretarse como validación científica absoluta,
@@ -86,7 +86,7 @@ La intención es documentar:
 
 ---
 
-# Qué muestran estas comparativas
+## Qué muestran estas comparativas
 
 Las pruebas y comparativas presentes en esta sección permiten observar:
 - diferencias entre fases vegetales,
@@ -107,7 +107,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 
 ---
 
-# Datos observacionales y Wild
+## Datos observacionales y Wild
 
 Wild nace directamente de:
 - observación forestal,
@@ -133,7 +133,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no sustituyen validación científica formal,
@@ -153,7 +153,7 @@ La intención es documentar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Metodología](../metodologia/)
 - [Selección de fases](../transformacion-vegetal/seleccion-de-fases.md)

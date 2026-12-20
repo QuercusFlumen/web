@@ -33,7 +33,7 @@ Todos estos factores modifican progresivamente el comportamiento posterior de la
 
 ---
 
-# LA HOJARASCA COMO SISTEMA DINÁMICO
+## LA HOJARASCA COMO SISTEMA DINÁMICO
 
 La degradación de hojarasca representa uno de los procesos fundamentales dentro de muchos ecosistemas forestales.
 
@@ -55,7 +55,7 @@ La materia vegetal evoluciona continuamente mediante interacción con el entorno
 
 ---
 
-# DESCOMPOSICIÓN Y TIEMPO
+## DESCOMPOSICIÓN Y TIEMPO
 
 La transformación vegetal no ocurre de forma instantánea.
 
@@ -91,7 +91,7 @@ Pero terminan modificando profundamente:
 
 ---
 
-# HUMIFICACIÓN Y EVOLUCIÓN ORGÁNICA
+## HUMIFICACIÓN Y EVOLUCIÓN ORGÁNICA
 
 Parte importante de la evolución de la materia vegetal se relaciona con procesos de:
 
@@ -116,7 +116,7 @@ Quercus Flumen utiliza parte de esta comprensión como referencia conceptual par
 
 ---
 
-# ENTORNO Y TRANSFORMACIÓN
+## ENTORNO Y TRANSFORMACIÓN
 
 La transformación vegetal depende profundamente del entorno donde ocurre.
 
@@ -140,7 +140,7 @@ Forma parte activa del ecosistema forestal.
 
 ---
 
-# TRANSFORMACIÓN Y EXTRACCIÓN
+## TRANSFORMACIÓN Y EXTRACCIÓN
 
 Parte importante de las diferencias observadas durante extracción dentro de Wild parecen relacionarse con distintos estados de transformación vegetal.
 
@@ -161,7 +161,7 @@ Estas observaciones continúan formando parte activa de la investigación desarr
 
 ---
 
-# MICROBIOLOGÍA Y DEGRADACIÓN
+## MICROBIOLOGÍA Y DEGRADACIÓN
 
 La microbiología participa activamente en la evolución de la hojarasca forestal.
 
@@ -185,10 +185,10 @@ La interacción entre microbiología y transformación vegetal representa uno de
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Berg, B., & McClaugherty, C. (2020)
-### *Plant Litter*
+### Berg, B., & McClaugherty, C. (2020)
+#### *Plant Litter*
 
 Una de las referencias más importantes sobre:
 - degradación de hojarasca
@@ -198,8 +198,8 @@ Una de las referencias más importantes sobre:
 
 ---
 
-## Prescott, C. E. (2010)
-### *Litter Decomposition: What Controls It?*
+### Prescott, C. E. (2010)
+#### *Litter Decomposition: What Controls It?*
 
 Trabajo fundamental para comprender:
 - factores ambientales
@@ -208,8 +208,8 @@ Trabajo fundamental para comprender:
 
 ---
 
-## Gessner, M. O. et al. (2010)
-### *Diversity Meets Decomposition*
+### Gessner, M. O. et al. (2010)
+#### *Diversity Meets Decomposition*
 
 Referencia importante sobre:
 - biodiversidad
@@ -218,8 +218,8 @@ Referencia importante sobre:
 
 ---
 
-## Bradford, M. A. et al. (2016)
-### *Decomposition Patterns Across Temperate Forest Ecosystems*
+### Bradford, M. A. et al. (2016)
+#### *Decomposition Patterns Across Temperate Forest Ecosystems*
 
 Muy relevante para:
 - degradación en bosques templados
@@ -228,8 +228,8 @@ Muy relevante para:
 
 ---
 
-## Swift, M. J., Heal, O. W., & Anderson, J. M. (1979)
-### *Decomposition in Terrestrial Ecosystems*
+### Swift, M. J., Heal, O. W., & Anderson, J. M. (1979)
+#### *Decomposition in Terrestrial Ecosystems*
 
 Obra clásica sobre:
 - degradación terrestre
@@ -238,8 +238,8 @@ Obra clásica sobre:
 
 ---
 
-## Cotrufo, M. F. et al.
-### *Formation of Soil Organic Matter via Biochemical Transformation of Plant Litter*
+### Cotrufo, M. F. et al.
+#### *Formation of Soil Organic Matter via Biochemical Transformation of Plant Litter*
 
 Referencia importante sobre:
 - transformación bioquímica
@@ -248,8 +248,8 @@ Referencia importante sobre:
 
 ---
 
-## Melillo, J. M. et al.
-### *Nitrogen and Lignin Control of Hardwood Leaf Litter Decomposition Dynamics*
+### Melillo, J. M. et al.
+#### *Nitrogen and Lignin Control of Hardwood Leaf Litter Decomposition Dynamics*
 
 Muy relevante para:
 - lignina
@@ -258,7 +258,7 @@ Muy relevante para:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 La documentación relacionada con degradación vegetal y evolución de hojarasca aporta parte del marco conceptual utilizado para interpretar:
 
@@ -280,7 +280,7 @@ La intención del proyecto es comprender mejor cómo parte de esos procesos pued
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 La hoja no permanece estática tras caer al bosque.
 
@@ -301,7 +301,7 @@ Quercus Flumen intenta comprender mejor cómo esa transformación modifica poste
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Entorno](/quercus-flumen/terroir/)
 - [Microbiología](../microbiologia/)

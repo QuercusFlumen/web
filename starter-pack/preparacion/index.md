@@ -23,7 +23,7 @@ Quercus Flumen recomienda comenzar desde la extracción standard.
 
 ---
 
-# EXTRACCIÓN STANDARD RECOMENDADA
+## EXTRACCIÓN STANDARD RECOMENDADA
 
 La preparación base trabaja aproximadamente con:
 
@@ -44,7 +44,7 @@ se mantienen de forma proporcional.
 
 ---
 
-# PASO 1 — AGUA Y WILD
+## PASO 1 — AGUA Y WILD
 
 Añade directamente Wild al agua desde el inicio de la preparación.
 
@@ -72,7 +72,7 @@ Wild irá integrándose progresivamente dentro del líquido.
 
 ---
 
-# PASO 2 — COCCIÓN SUAVE
+## PASO 2 — COCCIÓN SUAVE
 
 Lleva el sistema a cocción suave.
 
@@ -107,7 +107,7 @@ es recomendable remover varias veces el sistema para facilitar:
 
 ---
 
-# PASO 3 — REDUCCIÓN
+## PASO 3 — REDUCCIÓN
 
 Durante la cocción:
 parte del agua se reducirá progresivamente.
@@ -138,7 +138,7 @@ desarrollar un concentrado líquido complejo y progresivo.
 
 ---
 
-# PASO 4 — DECANTACIÓN
+## PASO 4 — DECANTACIÓN
 
 Después de la cocción:
 deja reposar el concentrado.
@@ -169,7 +169,7 @@ parte del material:
 
 ---
 
-# PASO 5 — SEPARAR EL CONCENTRADO
+## PASO 5 — SEPARAR EL CONCENTRADO
 
 Una vez finalizada la decantación:
 trasvasa cuidadosamente el líquido a otro recipiente.
@@ -194,7 +194,7 @@ después de este proceso de decantación y separación.
 
 ---
 
-# PASO 6 — FILTRADO (OPCIONAL)
+## PASO 6 — FILTRADO (OPCIONAL)
 
 Con una buena:
 - decantación
@@ -233,7 +233,7 @@ una filtración excesivamente agresiva también puede reducir:
 
 ---
 
-# INTEGRACIÓN EN EL ACUARIO
+## INTEGRACIÓN EN EL ACUARIO
 
 Wild es un concentrado.
 
@@ -250,7 +250,7 @@ esa turbidez se integra de forma muy natural dentro del sistema con el paso del 
 
 ---
 
-# RECOMENDACIÓN DE USO
+## RECOMENDACIÓN DE USO
 
 Quercus Flumen recomienda especialmente utilizar Wild:
 - durante cambios de agua
@@ -261,7 +261,7 @@ cuando el usuario todavía está aprendiendo:
 - intensidad
 - y evolución general del sistema.
 
-# EL RESULTADO FINAL
+## EL RESULTADO FINAL
 
 El líquido obtenido suele presentar un perfil:
 - oscuro
@@ -281,7 +281,7 @@ obtener un concentrado líquido natural con comportamiento orgánico complejo y 
 
 ---
 
-# PREPARACIONES MÁS PEQUEÑAS
+## PREPARACIONES MÁS PEQUEÑAS
 
 Wild también puede trabajarse desde cantidades menores.
 
@@ -315,7 +315,7 @@ Quercus Flumen recomienda comenzar desde la extracción standard o proporcional 
 
 ---
 
-# MUY IMPORTANTE
+## MUY IMPORTANTE
 
 La extracción standard no es:
 una regla cerrada.
@@ -345,7 +345,7 @@ según:
 
 ---
 
-# SIGUIENTE PASO
+## SIGUIENTE PASO
 
 Después de preparar Wild:
 

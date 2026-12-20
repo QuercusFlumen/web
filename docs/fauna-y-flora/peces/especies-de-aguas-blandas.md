@@ -12,7 +12,7 @@ Baja mineralización, estabilidad orgánica y sistemas naturalistas.
 
 ---
 
-# Introducción
+## Introducción
 
 Gran parte de las especies mantenidas en acuariofilia naturalista proceden originalmente de:
 - aguas blandas,
@@ -42,7 +42,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# Tetras y pequeños peces forestales
+## Tetras y pequeños peces forestales
 
 Uno de los grupos más representativos asociados a aguas blandas y sistemas naturalistas es el formado por:
 - pequeños carácidos amazónicos y peces forestales de comportamiento relativamente tranquilo.
@@ -75,7 +75,7 @@ En numerosos acuarios naturalistas:
 
 ---
 
-# Cíclidos enanos y microhábitats complejos
+## Cíclidos enanos y microhábitats complejos
 
 Determinadas especies de cíclidos enanos aparecen frecuentemente asociadas a:
 - sistemas bentónicos ricos en:
@@ -107,7 +107,7 @@ parecen especialmente relevantes para:
 
 ---
 
-# Corydoras y sistemas bentónicos blandos
+## Corydoras y sistemas bentónicos blandos
 
 Numerosas especies de:
 - *Corydoras*
@@ -134,7 +134,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Otocinclus y estabilidad biológica
+## Otocinclus y estabilidad biológica
 
 Dentro de los peces frecuentemente asociados a:
 - sistemas maduros,
@@ -157,7 +157,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Aguas blandas y no únicamente acidez
+## Aguas blandas y no únicamente acidez
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas de la acuariofilia naturalista es asumir que:
 - aguas blandas equivalen automáticamente a:
@@ -177,7 +177,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y sistemas de aguas blandas
+## Wild y sistemas de aguas blandas
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -201,7 +201,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -231,7 +231,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Peces blackwater](peces-blackwater.md)
 - [Agua y mineralización](../../usos/interpretacion-del-sistema/agua-y-mineralizacion.md)

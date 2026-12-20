@@ -12,7 +12,7 @@ Un concentrado botánico forestal desarrollado como herramienta de construcción
 
 ---
 
-# Introducción
+## Introducción
 
 Wild es un concentrado botánico forestal seco y molido desarrollado a partir de:
 - distintas fases vegetales de *Quercus pyrenaica*,
@@ -42,7 +42,7 @@ La intención es ofrecer:
 
 ---
 
-# El origen conceptual de Wild
+## El origen conceptual de Wild
 
 Las primeras pruebas desarrolladas en Quercus Flumen comenzaron inicialmente intentando trabajar sobre:
 - extractos líquidos,
@@ -77,7 +77,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esa observaci
 
 ---
 
-# Wild no trabaja sobre una única fase vegetal
+## Wild no trabaja sobre una única fase vegetal
 
 Uno de los aspectos más importantes dentro de la filosofía de Wild es comprender que:
 - Wild no se desarrolla alrededor de:
@@ -111,7 +111,7 @@ Forma parte central del comportamiento conceptual de Wild.
 
 ---
 
-# Transformación vegetal y comportamiento del extracto
+## Transformación vegetal y comportamiento del extracto
 
 Uno de los descubrimientos más importantes observados durante el desarrollo de Wild fue comprender que:
 - la transformación vegetal modifica profundamente el comportamiento posterior del extracto.
@@ -141,7 +141,7 @@ Gran parte de la metodología desarrollada posteriormente en Quercus Flumen nace
 
 ---
 
-# Por qué Wild es seco y molido
+## Por qué Wild es seco y molido
 
 Uno de los descubrimientos más importantes dentro del desarrollo práctico de Wild fue comprender que:
 - el formato seco y molido ofrecía ventajas metodológicas y funcionales muy importantes frente al concentrado líquido tradicional.
@@ -166,7 +166,7 @@ La extracción forma parte central del comportamiento posterior del extracto.
 
 ---
 
-# Transformación, estabilización y bioseguridad
+## Transformación, estabilización y bioseguridad
 
 Las fases vegetales utilizadas en Wild:
 - son seleccionadas,
@@ -193,7 +193,7 @@ Gran parte de la metodología desarrollada en Wild se construye precisamente alr
 
 ---
 
-# Wild como herramienta de construcción
+## Wild como herramienta de construcción
 
 Wild no pretende imponer:
 - una única dosificación,
@@ -229,7 +229,7 @@ La intención es trabajar sobre:
 
 ---
 
-# Lo que Wild no pretende ser
+## Lo que Wild no pretende ser
 
 Wild no pretende ser:
 - un simple colorante natural,
@@ -250,7 +250,7 @@ Wild se desarrolla precisamente alrededor de:
 
 ---
 
-# Ciencia, observación y límites
+## Ciencia, observación y límites
 
 Wild se desarrolla a partir de:
 - observación forestal,
@@ -277,7 +277,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Preparación del extracto](preparacion-del-extracto.md)
 - [Extracción estándar](extraccion-estandar.md)

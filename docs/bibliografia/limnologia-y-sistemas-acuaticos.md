@@ -27,7 +27,7 @@ Aunque Quercus Flumen no pretende reproducir ecosistemas naturales complejos de 
 
 ---
 
-# AGUA COMO SISTEMA DINÁMICO
+## AGUA COMO SISTEMA DINÁMICO
 
 Uno de los principios más importantes de la limnología moderna es que el agua no funciona como un medio estático.
 
@@ -50,7 +50,7 @@ Esta visión resulta especialmente relevante dentro de Quercus Flumen, donde el 
 
 ---
 
-# MATERIA ORGÁNICA Y SISTEMAS ACUÁTICOS
+## MATERIA ORGÁNICA Y SISTEMAS ACUÁTICOS
 
 Muchos ecosistemas acuáticos naturales funcionan mediante interacción continua con:
 
@@ -79,7 +79,7 @@ Gran parte del enfoque conceptual de Wild nace precisamente de observar esa inte
 
 ---
 
-# ESTABILIDAD Y EVOLUCIÓN
+## ESTABILIDAD Y EVOLUCIÓN
 
 La limnología también aporta una visión importante sobre estabilidad ecológica y evolución progresiva de sistemas acuáticos.
 
@@ -101,7 +101,7 @@ Este enfoque conecta directamente con la filosofía general de Quercus Flumen.
 
 ---
 
-# SISTEMAS BLACKWATER
+## SISTEMAS BLACKWATER
 
 Los sistemas blackwater representan uno de los entornos acuáticos más relacionados conceptualmente con determinadas líneas desarrolladas dentro del proyecto.
 
@@ -126,7 +126,7 @@ La documentación los utiliza como referencia conceptual para comprender determi
 
 ---
 
-# OBSERVACIÓN Y ECOLOGÍA ACUÁTICA
+## OBSERVACIÓN Y ECOLOGÍA ACUÁTICA
 
 Parte importante de la limnología moderna se basa precisamente en observación de sistemas complejos reales.
 
@@ -148,10 +148,10 @@ Es comprender mejor parte de su comportamiento.
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Wetzel, R. G. (2001)
-### *Limnology: Lake and River Ecosystems*
+### Wetzel, R. G. (2001)
+#### *Limnology: Lake and River Ecosystems*
 
 Una de las referencias más importantes de limnología moderna.
 
@@ -162,8 +162,8 @@ Muy relevante para:
 
 ---
 
-## Kalff, J. (2002)
-### *Limnology: Inland Water Ecosystems*
+### Kalff, J. (2002)
+#### *Limnology: Inland Water Ecosystems*
 
 Referencia fundamental sobre:
 - funcionamiento ecológico de aguas continentales
@@ -172,8 +172,8 @@ Referencia fundamental sobre:
 
 ---
 
-## Dodds, W. K., & Whiles, M. R. (2010)
-### *Freshwater Ecology*
+### Dodds, W. K., & Whiles, M. R. (2010)
+#### *Freshwater Ecology*
 
 Obra importante para comprender:
 - ecología de aguas dulces
@@ -182,7 +182,7 @@ Obra importante para comprender:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 La limnología aporta parte del marco conceptual utilizado para interpretar:
 
@@ -202,7 +202,7 @@ Las utiliza como base conceptual para comprender mejor determinados procesos rel
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 Los sistemas acuáticos naturales funcionan mediante interacción continua entre:
 
@@ -220,7 +220,7 @@ Quercus Flumen intenta comprender mejor parte de esa interacción desde una apro
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Agua](/docs/ciencia/agua/)
 - [Química](/articulos/agua-y-quimica/)

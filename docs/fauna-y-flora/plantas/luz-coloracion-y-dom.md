@@ -12,7 +12,7 @@ Penetración lumínica, sombras forestales y comportamiento ecológico del siste
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas forestales y blackwater:
 - la luz:
@@ -49,7 +49,7 @@ Forman parte inseparable de:
 
 ---
 
-# DOM y comportamiento lumínico del agua
+## DOM y comportamiento lumínico del agua
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas blackwater es que:
 - elevada presencia de DOM y coloración del agua
@@ -70,7 +70,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Sistemas forestales y luz filtrada
+## Sistemas forestales y luz filtrada
 
 En numerosos entornos forestales:
 - la luz:
@@ -99,7 +99,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Plantas frecuentemente asociadas a iluminación moderada
+## Plantas frecuentemente asociadas a iluminación moderada
 
 Determinadas plantas aparecen frecuentemente relacionadas con:
 - iluminación relativamente suave,
@@ -128,7 +128,7 @@ Estas observaciones:
 
 ---
 
-# Flotantes y distribución de sombras
+## Flotantes y distribución de sombras
 
 Determinadas especies flotantes aparecen especialmente relacionadas con:
 - cobertura superficial,
@@ -157,7 +157,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Coloración del agua y percepción visual
+## Coloración del agua y percepción visual
 
 Uno de los aspectos más interesantes observados durante la experimentación práctica de sistemas ricos en DOM es que:
 - la coloración del agua:
@@ -181,7 +181,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Blackwater extremo y límites ecológicos
+## Blackwater extremo y límites ecológicos
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - aumentar indefinidamente:
@@ -206,7 +206,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Luz, refugio y comportamiento ecológico
+## Luz, refugio y comportamiento ecológico
 
 Durante numerosas observaciones relacionadas con acuarios naturalistas comenzó a resultar evidente que:
 - distribución lumínica y complejidad visual
@@ -232,7 +232,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Wild y comportamiento lumínico del sistema
+## Wild y comportamiento lumínico del sistema
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse únicamente como:
@@ -256,7 +256,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -287,7 +287,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Plantas en sistemas blackwater](plantas-en-sistemas-blackwater.md)
 - [Comportamiento y refugio](../peces/comportamiento-y-refugio.md)

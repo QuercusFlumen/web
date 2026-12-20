@@ -12,7 +12,7 @@ La mezcla como construcción funcional del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - las distintas fases vegetales parecían comportarse de forma complementaria,
@@ -39,7 +39,7 @@ Estas observaciones transformaron completamente el desarrollo conceptual de Wild
 
 ---
 
-# El problema de buscar una única fase “perfecta”
+## El problema de buscar una única fase “perfecta”
 
 Durante las primeras fases experimentales:
 - gran parte del trabajo se centró en intentar identificar:
@@ -68,7 +68,7 @@ no como:
 
 ---
 
-# El nacimiento conceptual de Wild
+## El nacimiento conceptual de Wild
 
 Uno de los descubrimientos más importantes dentro del desarrollo de Quercus Flumen fue comprender que:
 - la verdadera riqueza del sistema parecía surgir precisamente de la interacción entre distintas fases vegetales.
@@ -88,7 +88,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esta transici
 
 ---
 
-# Diferencias observadas
+## Diferencias observadas
 
 Durante numerosas comparativas prácticas comenzaron a repetirse diferencias claras entre:
 - fases individuales,
@@ -115,7 +115,7 @@ Debía construirse alrededor del equilibrio entre perfiles complementarios.
 
 ---
 
-# Wild como herramienta de construcción
+## Wild como herramienta de construcción
 
 A medida que avanzaba el desarrollo práctico de Wild comenzó también a resultar evidente que:
 - el formato seco y molido ofrecía una flexibilidad considerablemente superior al concentrado líquido tradicional.
@@ -138,7 +138,7 @@ Comenzó a entenderse como:
 
 ---
 
-# Observación y límites
+## Observación y límites
 
 Las observaciones presentes en esta comparativa:
 - no deben interpretarse como validación científica absoluta,
@@ -159,7 +159,7 @@ La intención es documentar diferencias observadas durante:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fase 1 vs Fase 3](fase-1-vs-fase-3.md)
 - [Selección de fases](../transformacion-vegetal/seleccion-de-fases.md)

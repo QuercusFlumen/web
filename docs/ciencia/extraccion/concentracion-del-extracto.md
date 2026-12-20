@@ -12,7 +12,7 @@ Carga orgánica, reducción y comportamiento del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 La concentración del extracto representa uno de los aspectos más importantes dentro del comportamiento final de Wild.
 
@@ -38,7 +38,7 @@ Comenzó a entenderse como parte activa del comportamiento orgánico y evolutivo
 
 ---
 
-# Concentración y complejidad
+## Concentración y complejidad
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que:
 - extractos más concentrados no necesariamente producían sistemas más interesantes o más equilibrados.
@@ -57,7 +57,7 @@ La complejidad del extracto no puede interpretarse únicamente mediante intensid
 
 ---
 
-# Concentración y perfiles vegetales
+## Concentración y perfiles vegetales
 
 Durante años de trabajo práctico comenzó a resultar evidente que:
 - distintas fases vegetales reaccionaban de forma considerablemente diferente frente a concentración y reducción.
@@ -77,7 +77,7 @@ Estas diferencias desempeñaron un papel importante en la construcción conceptu
 
 ---
 
-# Concentración y comportamiento visual
+## Concentración y comportamiento visual
 
 Uno de los aspectos más importantes observados durante años de observación práctica fue que:
 - intensidad visual y comportamiento orgánico no siempre evolucionaban en paralelo.
@@ -101,7 +101,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central en
 
 ---
 
-# Concentración y estabilidad
+## Concentración y estabilidad
 
 Durante años de pruebas prácticas comenzó a resultar evidente que:
 - estabilidad del extracto dependía de muchos más factores que cantidad total de materia vegetal utilizada.
@@ -121,7 +121,7 @@ En numerosos casos:
 
 ---
 
-# Concentración y uso práctico
+## Concentración y uso práctico
 
 En Quercus Flumen, Wild no se interpreta como un simple colorante vegetal concentrado.
 
@@ -145,7 +145,7 @@ deben entenderse siempre dentro del contexto completo del sistema.
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - concentración,
@@ -167,7 +167,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La relación entre concentración, extracción y comportamiento orgánico continúa siendo extraordinariamente compleja.
 
@@ -183,7 +183,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Temperatura y reducción](temperatura-y-reduccion.md)
 - [Decantación](decantacion.md)

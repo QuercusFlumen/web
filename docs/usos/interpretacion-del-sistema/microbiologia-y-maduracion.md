@@ -12,7 +12,7 @@ Estabilidad biológica y evolución progresiva del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante el desarrollo práctico de Wild comenzó a observarse un patrón repetido:
 - numerosos cambios importantes del sistema parecían estar profundamente relacionados con evolución biológica progresiva del biotopo.
@@ -45,7 +45,7 @@ Con el tiempo:
 
 ---
 
-# Sistemas jóvenes y sistemas maduros
+## Sistemas jóvenes y sistemas maduros
 
 Uno de los patrones más consistentes observados durante la experimentación práctica de Wild fue comprobar que:
 - sistemas jóvenes e inestables:
@@ -66,7 +66,7 @@ Estas diferencias comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Interacción entre agua y materia vegetal
+## Interacción entre agua y materia vegetal
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - la materia vegetal no actuaba únicamente como fuente pasiva de coloración o carga soluble.
@@ -93,7 +93,7 @@ En numerosos casos:
 
 ---
 
-# Estabilidad y reorganización biológica
+## Estabilidad y reorganización biológica
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - numerosos sistemas parecían reorganizar progresivamente comportamiento y estabilidad con el paso del tiempo.
@@ -120,7 +120,7 @@ Sin embargo:
 
 ---
 
-# Oxigenación y equilibrio del sistema
+## Oxigenación y equilibrio del sistema
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - la relación entre:
@@ -150,7 +150,7 @@ Mientras que:
 
 ---
 
-# Clarificación progresiva del agua
+## Clarificación progresiva del agua
 
 Uno de los patrones más repetidos observados durante la experimentación práctica de Wild fue comprobar que:
 - determinados sistemas:
@@ -173,7 +173,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Maduración e interpretación del biotopo
+## Maduración e interpretación del biotopo
 
 Durante el desarrollo práctico de Wild comenzó a reforzarse progresivamente una idea central:
 - interpretar correctamente el estado biológico del sistema resulta considerablemente más importante que perseguir únicamente intensidad visual o determinados parámetros aislados.
@@ -196,7 +196,7 @@ Por ello:
 
 ---
 
-# Bioseguridad y estabilización vegetal
+## Bioseguridad y estabilización vegetal
 
 Uno de los aspectos más importantes dentro del desarrollo práctico de Wild fue comprender que:
 - complejidad orgánica y bioseguridad no deben interpretarse como conceptos opuestos.
@@ -232,7 +232,7 @@ Las dinámicas observadas posteriormente en el biotopo:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como explicaciones microbiológicas absolutas,

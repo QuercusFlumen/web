@@ -27,7 +27,7 @@ modifica profundamente el comportamiento óptico del sistema acuático.
 
 ---
 
-# EL AGUA COMO MEDIO ÓPTICO
+## EL AGUA COMO MEDIO ÓPTICO
 
 El agua no transmite la luz de forma completamente neutra.
 
@@ -49,7 +49,7 @@ Muchos ecosistemas forestales y blackwater presentan modificaciones ópticas muy
 
 ---
 
-# CDOM Y COMPORTAMIENTO VISUAL
+## CDOM Y COMPORTAMIENTO VISUAL
 
 La fracción cromófora de materia orgánica disuelta (*CDOM*) participa activamente en:
 
@@ -65,7 +65,7 @@ La interacción entre CDOM y luz modifica profundamente cómo percibimos visualm
 
 ---
 
-# COLOR Y COMPLEJIDAD
+## COLOR Y COMPLEJIDAD
 
 Uno de los aspectos más importantes dentro del enfoque de Quercus Flumen es que:
 
@@ -91,7 +91,7 @@ Estas observaciones reforzaron nuevamente uno de los principios fundamentales de
 
 ---
 
-# SUSPENSIÓN Y TURBIDEZ
+## SUSPENSIÓN Y TURBIDEZ
 
 La óptica del agua también puede verse modificada por:
 
@@ -111,7 +111,7 @@ Forma parte de interacciones físicas complejas relacionadas con comportamiento 
 
 ---
 
-# LUZ Y ECOSISTEMAS BLACKWATER
+## LUZ Y ECOSISTEMAS BLACKWATER
 
 Muchos sistemas blackwater naturales presentan modificaciones importantes relacionadas con:
 
@@ -127,7 +127,7 @@ Estas características forman parte de dinámicas ecológicas reales relacionada
 
 ---
 
-# ÓPTICA Y PERCEPCIÓN
+## ÓPTICA Y PERCEPCIÓN
 
 La percepción visual del agua puede resultar engañosa.
 
@@ -147,10 +147,10 @@ Quercus Flumen intenta precisamente evitar interpretaciones excesivamente simpli
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Kirk, J. T. O.
-### *Light and Photosynthesis in Aquatic Ecosystems*
+### Kirk, J. T. O.
+#### *Light and Photosynthesis in Aquatic Ecosystems*
 
 Referencia clásica sobre:
 - óptica acuática
@@ -160,8 +160,8 @@ Referencia clásica sobre:
 
 ---
 
-## Mobley, C. D.
-### *Light and Water*
+### Mobley, C. D.
+#### *Light and Water*
 
 Base técnica importante relacionada con:
 - transmisión lumínica
@@ -170,8 +170,8 @@ Base técnica importante relacionada con:
 
 ---
 
-## Coble, P. G. (2007)
-### *Marine Optical Biogeochemistry*
+### Coble, P. G. (2007)
+#### *Marine Optical Biogeochemistry*
 
 Muy relevante para:
 - CDOM
@@ -181,7 +181,7 @@ Muy relevante para:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 La óptica del agua aporta parte del marco conceptual utilizado para interpretar:
 
@@ -201,7 +201,7 @@ Forma parte de una interacción física, química y orgánica mucho más complej
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 El agua no cambia únicamente “de color”.
 
@@ -221,7 +221,7 @@ Quercus Flumen intenta comprender mejor cómo evolucionan progresivamente todas 
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [DOM, DOC y CDOM](dom-doc-cdom.md)
 - [Granulometría](/docs/ciencia/extraccion/granulometria/)

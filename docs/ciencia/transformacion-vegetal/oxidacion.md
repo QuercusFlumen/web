@@ -12,7 +12,7 @@ Tiempo, oxígeno y evolución de la materia vegetal.
 
 ---
 
-# Introducción
+## Introducción
 
 La oxidación representa uno de los procesos más visibles y constantes dentro de la transformación progresiva de materia vegetal en entorno forestal.
 
@@ -37,7 +37,7 @@ Durante años de observación práctica, estos cambios comenzaron a revelar dife
 
 ---
 
-# Oxidación y transformación vegetal
+## Oxidación y transformación vegetal
 
 La oxidación no debe interpretarse como un proceso aislado.
 
@@ -57,7 +57,7 @@ En Quercus Flumen, la oxidación comenzó a interpretarse progresivamente como p
 
 ---
 
-# Cambios observados en hoja
+## Cambios observados en hoja
 
 Durante años de observación en bosque, determinadas fases oxidativas parecían modificar:
 - velocidad de extracción,
@@ -77,7 +77,7 @@ Muchas de estas diferencias no eran inmediatamente visibles en estado seco, pero
 
 ---
 
-# Oxidación y agua
+## Oxidación y agua
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que distintas fases oxidativas parecían modificar:
 - transparencia,
@@ -95,7 +95,7 @@ La transformación vegetal no puede interpretarse únicamente mediante color o e
 
 ---
 
-# Oxidación y extracción
+## Oxidación y extracción
 
 La oxidación modifica progresivamente:
 - disponibilidad de compuestos,
@@ -111,7 +111,7 @@ Estas diferencias desempeñaron un papel importante en el desarrollo metodológi
 
 ---
 
-# Oxidación y preservación de fases
+## Oxidación y preservación de fases
 
 La evolución oxidativa de la hoja continúa progresivamente en bosque hasta integrarse completamente en sistemas de transformación orgánica y suelo forestal.
 
@@ -126,7 +126,7 @@ La intención era conservar parte del perfil observado en momentos específicos 
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - oxidación,
@@ -146,7 +146,7 @@ Se interpreta como parte activa de la evolución orgánica de la hoja.
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los procesos oxidativos relacionados con transformación vegetal continúan siendo extraordinariamente complejos y dinámicos.
 
@@ -162,7 +162,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fases de hoja](fases-de-hoja.md)
 - [Degradación vegetal](degradacion-vegetal.md)

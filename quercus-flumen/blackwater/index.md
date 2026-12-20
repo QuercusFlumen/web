@@ -33,7 +33,7 @@ la evolución progresiva de sistemas profundamente influenciados por:
 
 ---
 
-# EL COLOR ES SOLO UNA CONSECUENCIA
+## EL COLOR ES SOLO UNA CONSECUENCIA
 
 La coloración del agua puede ser una de las partes más visibles del sistema.
 
@@ -57,7 +57,7 @@ Precisamente por ese motivo, Quercus Flumen no interpreta el blackwater únicame
 
 ---
 
-# AGUA Y TRANSFORMACIÓN VEGETAL
+## AGUA Y TRANSFORMACIÓN VEGETAL
 
 Dentro de los entornos blackwater naturales, el agua interactúa continuamente con materia vegetal en transformación.
 
@@ -80,7 +80,7 @@ Con el tiempo, Quercus Flumen comenzó a observar que gran parte del comportamie
 
 ---
 
-# COMPLEJIDAD ORGÁNICA
+## COMPLEJIDAD ORGÁNICA
 
 El blackwater no depende únicamente de:
 - taninos rápidos
@@ -103,7 +103,7 @@ Parte importante de la profundidad de estos sistemas parece desarrollarse lentam
 
 ---
 
-# UN SISTEMA EN EVOLUCIÓN
+## UN SISTEMA EN EVOLUCIÓN
 
 Quercus Flumen entiende el blackwater como un entorno dinámico y progresivo.
 
@@ -129,7 +129,7 @@ Sino de manera lenta y acumulativa.
 
 ---
 
-# ESTABILIDAD Y TIEMPO
+## ESTABILIDAD Y TIEMPO
 
 Gran parte de los sistemas blackwater más estables desarrollan comportamientos progresivos dentro del tiempo.
 
@@ -153,7 +153,7 @@ Se entiende como la evolución progresiva de un entorno vivo.
 
 ---
 
-# UNA INTERPRETACIÓN OBSERVACIONAL
+## UNA INTERPRETACIÓN OBSERVACIONAL
 
 Quercus Flumen no intenta imponer una única manera de interpretar el blackwater.
 
@@ -177,7 +177,7 @@ un comportamiento ecológico progresivo profundamente influenciado por agua, tra
 
 ---
 
-# WILD Y BLACKWATER
+## WILD Y BLACKWATER
 
 Wild nace precisamente desde esa interpretación observacional.
 
@@ -199,7 +199,7 @@ Parte importante del comportamiento de Wild aparece precisamente cuando el conce
 
 ---
 
-## ARTÍCULOS RELACIONADOS
+### ARTÍCULOS RELACIONADOS
 
 La interpretación del blackwater dentro de Quercus Flumen también se desarrolla de forma más profunda dentro de distintos artículos relacionados con:
 - materia orgánica disuelta
@@ -221,7 +221,7 @@ La interpretación del blackwater dentro de Quercus Flumen también se desarroll
 
 ---
 
-# RECORRER QUERCUS FLUMEN
+## RECORRER QUERCUS FLUMEN
 
 → [Origen](../origen/)
 

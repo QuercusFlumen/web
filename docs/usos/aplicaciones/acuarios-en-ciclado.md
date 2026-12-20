@@ -12,7 +12,7 @@ Interacción orgánica, maduración progresiva y evolución inicial del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - los acuarios en fases iniciales de ciclado respondían de forma especialmente dinámica frente a interacción orgánica y extractos vegetales.
@@ -30,7 +30,7 @@ Con el tiempo:
 
 ---
 
-# Sistemas jóvenes y sensibilidad dinámica
+## Sistemas jóvenes y sensibilidad dinámica
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - los sistemas jóvenes:
@@ -56,7 +56,7 @@ Estas diferencias comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Mayor margen experimental
+## Mayor margen experimental
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - los sistemas en ciclado:
@@ -77,7 +77,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Intensidad y observación del sistema
+## Intensidad y observación del sistema
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - aumentar interacción orgánica en fases iniciales:
@@ -106,7 +106,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# Evolución biológica y maduración
+## Evolución biológica y maduración
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - gran parte de la evolución del sistema en ciclado parecía profundamente relacionada con:
@@ -128,7 +128,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y construcción inicial del biotopo
+## Wild y construcción inicial del biotopo
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse únicamente como:
@@ -153,7 +153,7 @@ La intención es:
 
 ---
 
-# Prudencia y estabilidad
+## Prudencia y estabilidad
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprender que:
 - incluso en ausencia de fauna:
@@ -175,7 +175,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -207,7 +207,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Microbiología y maduración](../interpretacion-del-sistema/microbiologia-y-maduracion.md)
 - [Construcción progresiva](../dosificacion/construccion-progresiva.md)

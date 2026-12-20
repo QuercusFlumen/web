@@ -12,7 +12,7 @@ Estabilidad, renovación y evolución dinámica del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - los cambios de agua modificaban profundamente el comportamiento posterior del sistema.
@@ -40,7 +40,7 @@ Con el tiempo:
 
 ---
 
-# El agua madura y el agua nueva no se comportan igual
+## El agua madura y el agua nueva no se comportan igual
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - agua madura y agua recién incorporada:
@@ -66,7 +66,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Cambios progresivos y estabilidad
+## Cambios progresivos y estabilidad
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - renovaciones relativamente moderadas:
@@ -89,7 +89,7 @@ Estas diferencias parecían especialmente visibles en:
 
 ---
 
-# Mineralización y comportamiento posterior
+## Mineralización y comportamiento posterior
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - el comportamiento del sistema después de un cambio de agua depende profundamente de:
@@ -115,7 +115,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Reequilibrio del sistema
+## Reequilibrio del sistema
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - numerosos sistemas:
@@ -143,7 +143,7 @@ En numerosos casos:
 
 ---
 
-# Wild y cambios de agua
+## Wild y cambios de agua
 
 Wild no debe interpretarse únicamente como:
 - herramienta de coloración posterior al cambio de agua,
@@ -167,7 +167,7 @@ La intención es:
 
 ---
 
-# Estabilidad antes que intensidad
+## Estabilidad antes que intensidad
 
 Uno de los patrones más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - mantener estabilidad relativamente coherente del sistema:
@@ -185,7 +185,7 @@ Estas observaciones reforzaron progresivamente una idea central:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -217,7 +217,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Transición a blackwater](transicion-a-blackwater.md)
 - [Agua y mineralización](../interpretacion-del-sistema/agua-y-mineralizacion.md)

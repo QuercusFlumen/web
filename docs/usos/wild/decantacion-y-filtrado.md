@@ -12,7 +12,7 @@ Suspensión, integración y comportamiento del extracto Wild.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - el comportamiento visual inicial del extracto no representa necesariamente su comportamiento posterior en el sistema.
@@ -42,7 +42,7 @@ Estas observaciones comenzaron progresivamente a modificar la interpretación de
 
 ---
 
-# La decantación forma parte de la metodología
+## La decantación forma parte de la metodología
 
 Dentro de la metodología desarrollada en Wild:
 - la decantación no debe entenderse únicamente como:
@@ -68,7 +68,7 @@ no únicamente como diferencias visuales.
 
 ---
 
-# Tiempo de decantación recomendado
+## Tiempo de decantación recomendado
 
 La metodología desarrollada en Quercus Flumen comenzó progresivamente a trabajar alrededor de:
 - decantaciones relativamente prolongadas antes de utilización posterior.
@@ -95,7 +95,7 @@ Durante este tiempo:
 
 ---
 
-# Filtrado y pérdida de fracción orgánica
+## Filtrado y pérdida de fracción orgánica
 
 Uno de los descubrimientos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - un filtrado excesivamente agresivo no siempre producía mejores resultados posteriormente en el sistema.
@@ -122,7 +122,7 @@ Sin embargo:
 
 ---
 
-# Suspensión e integración en el sistema
+## Suspensión e integración en el sistema
 
 Uno de los aspectos más interesantes observados durante el desarrollo de Wild fue comprobar que:
 - cierta turbidez inicial del extracto no implicaba necesariamente:
@@ -149,7 +149,7 @@ Estas observaciones comenzaron progresivamente a reforzar la idea de que:
 
 ---
 
-# Decantación, suspensión y fases vegetales
+## Decantación, suspensión y fases vegetales
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzaron a aparecer diferencias relevantes entre:
 - distintas fases vegetales,
@@ -175,7 +175,7 @@ no únicamente como diferencias estéticas del extracto.
 
 ---
 
-# La decantación forma parte de la interpretación del sistema
+## La decantación forma parte de la interpretación del sistema
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - la decantación no debe entenderse únicamente como:
@@ -201,7 +201,7 @@ La intención es trabajar sobre:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como reglas absolutas válidas para todos los sistemas.
@@ -230,7 +230,7 @@ La intención es ofrecer:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Preparación del extracto](preparacion-del-extracto.md)
 - [Extracción estándar](extraccion-estandar.md)

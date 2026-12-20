@@ -25,7 +25,7 @@ una de las observaciones más importantes del proyecto comenzó a aparecer preci
 
 ---
 
-# AGUA ULTRA BLANDA Y SISTEMAS REACTIVOS
+## AGUA ULTRA BLANDA Y SISTEMAS REACTIVOS
 
 Quercus Flumen trabaja sobre un agua:
 - extremadamente blanda
@@ -49,7 +49,7 @@ La madurez del entorno acuático muchas veces requería largos periodos de evolu
 
 ---
 
-# CUANDO APARECIÓ WILD
+## CUANDO APARECIÓ WILD
 
 Con el desarrollo progresivo de Wild empezamos a observar algo distinto.
 
@@ -69,7 +69,7 @@ El comportamiento del sistema comenzó a sentirse:
 
 ---
 
-# MÁS ALLÁ DEL KH
+## MÁS ALLÁ DEL KH
 
 Tradicionalmente,
 la estabilidad química del agua suele asociarse principalmente a:
@@ -98,7 +98,7 @@ Parte importante de su comportamiento parece relacionarse también con:
 
 ---
 
-# UNA OBSERVACIÓN REPETIDA
+## UNA OBSERVACIÓN REPETIDA
 
 En nuestra experiencia,
 Wild no parecía “forzar” el agua hacia un perfil artificial concreto.
@@ -118,7 +118,7 @@ Incluso trabajando con concentraciones muy elevadas —muy por encima de lo reco
 
 ---
 
-# OBSERVACIÓN Y PRUDENCIA
+## OBSERVACIÓN Y PRUDENCIA
 
 Quercus Flumen no presenta estas observaciones como una afirmación científica cerrada.
 
@@ -140,9 +140,9 @@ la complejidad orgánica desarrollada por Wild podría participar de forma impor
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
-## LA PARADOJA DEL AGUA BLANDA
+### LA PARADOJA DEL AGUA BLANDA
 
 Un análisis más técnico y bibliográfico sobre:
 - complejidad orgánica
@@ -154,7 +154,7 @@ Un análisis más técnico y bibliográfico sobre:
 
 ---
 
-## CUANDO EL AGUA DEJÓ DE SER INESTABLE
+### CUANDO EL AGUA DEJÓ DE SER INESTABLE
 
 La experiencia observacional que llevó al desarrollo de Wild y a la interpretación de la mezcla de fases como parte importante de la estabilidad del sistema.
 
@@ -162,7 +162,7 @@ La experiencia observacional que llevó al desarrollo de Wild y a la interpretac
 
 ---
 
-# CONTINUIDAD DEL SISTEMA
+## CONTINUIDAD DEL SISTEMA
 
 Quizá parte de la estabilidad de muchos ecosistemas naturales no dependa únicamente de:
 - minerales

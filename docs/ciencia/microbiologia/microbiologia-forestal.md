@@ -12,7 +12,7 @@ Suelo, humedad y transformación orgánica en bosque.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos entornos forestales, gran parte de la transformación progresiva de materia vegetal parece estar profundamente relacionada con interacción microbiológica.
 
@@ -33,7 +33,7 @@ Con el tiempo, resultó difícil interpretar la evolución de la hoja separándo
 
 ---
 
-# El bosque como sistema biológico activo
+## El bosque como sistema biológico activo
 
 En Quercus Flumen, el bosque no se interpreta únicamente como un lugar donde caen hojas.
 
@@ -57,7 +57,7 @@ Muchas de estas diferencias no son inmediatamente visibles, pero con el tiempo t
 
 ---
 
-# Humedad y actividad microbiológica
+## Humedad y actividad microbiológica
 
 La humedad desempeña un papel fundamental en numerosos procesos observados en entorno forestal.
 
@@ -79,7 +79,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central en
 
 ---
 
-# Microbiología y transformación vegetal
+## Microbiología y transformación vegetal
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que determinadas fases vegetales parecían modificar profundamente:
 - estabilidad,
@@ -104,7 +104,7 @@ Estas diferencias comenzaron a interpretarse progresivamente como parte fundamen
 
 ---
 
-# Microbiología forestal y agua
+## Microbiología forestal y agua
 
 En numerosos sistemas blackwater naturales:
 - agua,
@@ -126,7 +126,7 @@ La complejidad del agua no puede interpretarse únicamente mediante parámetros 
 
 ---
 
-# Microbiología forestal y Wild
+## Microbiología forestal y Wild
 
 Gran parte del desarrollo conceptual de Wild nace precisamente de observar cómo:
 - suelo forestal,
@@ -143,7 +143,7 @@ La intención de Wild es trabajar sobre perfiles vegetales cuya evolución estuv
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La microbiología forestal continúa siendo un sistema extraordinariamente complejo y dinámico.
 
@@ -159,7 +159,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Transformación en suelo](../transformacion-vegetal/transformacion-en-suelo.md)
 - [Transformación aeróbica](../transformacion-vegetal/transformacion-aerobica.md)

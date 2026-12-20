@@ -12,7 +12,7 @@ Materia vegetal, humedad y evolución orgánica en bosque.
 
 ---
 
-# Introducción
+## Introducción
 
 La transformación de materia vegetal en suelo forestal desempeñó un papel fundamental en el desarrollo conceptual de Quercus Flumen y Wild.
 
@@ -27,7 +27,7 @@ La hoja dejaba progresivamente de comportarse como un material vegetal aislado y
 
 ---
 
-# El suelo como sistema activo
+## El suelo como sistema activo
 
 En numerosos entornos forestales, el suelo no funciona únicamente como una superficie donde se acumulan hojas.
 
@@ -45,7 +45,7 @@ Durante años de observación práctica, comenzó a resultar evidente que gran p
 
 ---
 
-# Humedad y transformación
+## Humedad y transformación
 
 La humedad desempeña un papel fundamental en numerosos procesos relacionados con transformación vegetal.
 
@@ -66,7 +66,7 @@ Con el tiempo, estas observaciones comenzaron a desempeñar un papel importante 
 
 ---
 
-# Microbiología y suelo forestal
+## Microbiología y suelo forestal
 
 Gran parte de la transformación observada en suelo forestal parece estar profundamente relacionada con:
 - actividad microbiana,
@@ -85,7 +85,7 @@ Muchas de estas transformaciones no son inmediatamente visibles, pero con el tie
 
 ---
 
-# Transformación en suelo y extracción
+## Transformación en suelo y extracción
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que hojas transformadas parcialmente en entorno forestal producían:
 - extracciones distintas,
@@ -104,7 +104,7 @@ Estas observaciones desempeñaron un papel central en la evolución conceptual d
 
 ---
 
-# Transformación progresiva
+## Transformación progresiva
 
 La transformación vegetal en bosque no ocurre de forma lineal.
 
@@ -125,7 +125,7 @@ En Quercus Flumen, gran parte del trabajo práctico consistió precisamente en:
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de la observación prolongada de estos procesos.
 
@@ -147,7 +147,7 @@ representa uno de los pilares conceptuales más importantes del proyecto.
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La transformación vegetal en suelo forestal continúa siendo un sistema extraordinariamente complejo y dinámico.
 
@@ -163,7 +163,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fases de hoja](fases-de-hoja.md)
 - [Selección de fases](seleccion-de-fases.md)

@@ -12,7 +12,7 @@ Relación entre dinámica forestal y sistemas acuáticos naturales.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes observados durante el desarrollo de Quercus Flumen fue la profunda relación existente entre:
 - bosque,
@@ -43,7 +43,7 @@ Con el tiempo, esta relación comenzó progresivamente a convertirse en uno de l
 
 ---
 
-# El bosque como origen del agua orgánica
+## El bosque como origen del agua orgánica
 
 En numerosos sistemas naturales:
 - hojas,
@@ -68,7 +68,7 @@ Estas observaciones desempeñaron un papel fundamental en la evolución conceptu
 
 ---
 
-# Materia vegetal y dinámica del agua
+## Materia vegetal y dinámica del agua
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue que:
 - la relación entre bosque y agua no podía interpretarse únicamente mediante:
@@ -96,7 +96,7 @@ La complejidad del agua nace en gran parte de la complejidad del bosque.
 
 ---
 
-# El bosque como sistema de observación
+## El bosque como sistema de observación
 
 En Quercus Flumen, el bosque no se interpreta únicamente como:
 - paisaje,
@@ -118,7 +118,7 @@ nacieron inicialmente de observaciones repetidas en entorno forestal real.
 
 ---
 
-# Blackwater y evolución orgánica
+## Blackwater y evolución orgánica
 
 Durante años de observación práctica comenzó a resultar evidente que:
 - sistemas blackwater complejos y relativamente estables parecían depender profundamente de:
@@ -140,7 +140,7 @@ Con el tiempo, Wild comenzó precisamente a desarrollarse alrededor de:
 
 ---
 
-# Bosque, observación y Wild
+## Bosque, observación y Wild
 
 Wild nace directamente de la relación entre:
 - bosque,
@@ -165,7 +165,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esa conexión
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La relación entre sistemas forestales y aguas blackwater continúa siendo extraordinariamente compleja y dinámica.
 
@@ -181,7 +181,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Blackwater](../agua/blackwater.md)
 - [DOM, DOC y CDOM](../agua/dom.md)

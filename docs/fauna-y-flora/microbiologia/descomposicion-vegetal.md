@@ -12,7 +12,7 @@ Transformación microbiológica, evolución ecológica y dinámica forestal dent
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas forestales y naturalistas:
 - hojas,
@@ -52,7 +52,7 @@ Forma parte de:
 
 ---
 
-# Transformación vegetal y evolución del sistema
+## Transformación vegetal y evolución del sistema
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas fue comprobar que:
 - la materia vegetal:
@@ -82,7 +82,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Hojas y dinámica forestal
+## Hojas y dinámica forestal
 
 Durante numerosas observaciones relacionadas con sistemas ricos en hojarasca comenzó a resultar evidente que:
 - las hojas:
@@ -111,7 +111,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Descomposición y no únicamente “putrefacción”
+## Descomposición y no únicamente “putrefacción”
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del naturalismo es reducir:
 - transformación vegetal,
@@ -138,7 +138,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Microorganismos y superficies en evolución
+## Microorganismos y superficies en evolución
 
 Durante numerosas observaciones relacionadas con sistemas relativamente maduros comenzó a resultar evidente que:
 - hojas y estructuras vegetales:
@@ -160,7 +160,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Descomposición vegetal y DOM
+## Descomposición vegetal y DOM
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas ricos en materia vegetal fue comprobar que:
 - la transformación progresiva de hojas y estructuras orgánicas
@@ -181,7 +181,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Sedimentos, bentos y equilibrio dinámico
+## Sedimentos, bentos y equilibrio dinámico
 
 Durante numerosas observaciones relacionadas con acuarios naturalistas comenzó a observarse que:
 - sedimentos orgánicos y bentos:
@@ -209,7 +209,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Tiempo y evolución ecológica
+## Tiempo y evolución ecológica
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas fue comprobar que:
 - numerosos procesos ecológicos:
@@ -234,7 +234,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y evolución vegetal del sistema
+## Wild y evolución vegetal del sistema
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -258,7 +258,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todos los sistemas.
@@ -290,7 +290,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Biofilm](biofilm.md)
 - [Materia orgánica y sustrato](../plantas/materia-organica-y-sustrato.md)

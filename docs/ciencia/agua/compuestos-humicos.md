@@ -12,7 +12,7 @@ Transformación orgánica y complejidad del agua.
 
 ---
 
-# Introducción
+## Introducción
 
 Los compuestos húmicos representan un conjunto extremadamente complejo y heterogéneo de sustancias orgánicas asociadas a procesos de transformación y degradación de materia vegetal.
 
@@ -34,7 +34,7 @@ En Quercus Flumen, estos conceptos forman parte importante del marco interpretat
 
 ---
 
-# Transformación vegetal y humificación
+## Transformación vegetal y humificación
 
 Gran parte de los compuestos asociados a procesos húmicos aparecen relacionados con:
 - degradación vegetal,
@@ -57,7 +57,7 @@ La composición resultante evoluciona constantemente dependiendo de:
 
 ---
 
-# Complejidad y heterogeneidad
+## Complejidad y heterogeneidad
 
 Los compuestos húmicos no representan moléculas únicas o simples.
 
@@ -72,7 +72,7 @@ Por ello, gran parte de la interpretación relacionada con sustancias húmicas c
 
 ---
 
-# Compuestos húmicos y agua
+## Compuestos húmicos y agua
 
 En numerosos sistemas naturales, los compuestos asociados a procesos húmicos participan en:
 - comportamiento óptico del agua,
@@ -91,7 +91,7 @@ En Quercus Flumen, los compuestos húmicos se interpretan como parte de una red 
 
 ---
 
-# Compuestos húmicos y DOM
+## Compuestos húmicos y DOM
 
 Gran parte de las relaciones entre:
 - coloración,
@@ -107,7 +107,7 @@ Los compuestos asociados a procesos húmicos forman parte importante de esa comp
 
 ---
 
-# Humificación y Wild
+## Humificación y Wild
 
 La observación de procesos relacionados con:
 - transformación vegetal,
@@ -126,7 +126,7 @@ La intención es trabajar sobre perfiles vegetales complejos relacionados con:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La interpretación de sustancias húmicas y procesos de humificación continúa siendo extraordinariamente compleja.
 
@@ -141,7 +141,7 @@ La intención es documentar parte de la complejidad observada durante el desarro
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [DOM, DOC y CDOM](dom.md)
 - [Taninos](taninos.md)

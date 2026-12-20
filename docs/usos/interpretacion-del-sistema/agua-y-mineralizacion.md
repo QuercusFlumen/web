@@ -12,7 +12,7 @@ Comportamiento del extracto y respuesta dinámica del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las primeras pruebas desarrolladas en Quercus Flumen comenzó a observarse algo importante:
 - el mismo extracto podía producir resultados completamente distintos dependiendo del agua utilizada.
@@ -38,7 +38,7 @@ Con el tiempo:
 
 ---
 
-# Aguas blandas y comportamiento del extracto
+## Aguas blandas y comportamiento del extracto
 
 Gran parte de la experimentación desarrollada en Quercus Flumen se realizó sobre:
 - aguas relativamente blandas,
@@ -65,7 +65,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Sistemas mineralizados y respuesta diferente
+## Sistemas mineralizados y respuesta diferente
 
 Durante distintas pruebas también comenzó a observarse que:
 - aguas considerablemente más

@@ -27,7 +27,7 @@ Precisamente ahí nace una de las ideas centrales de Wild:
 
 ---
 
-# UNA TRANSFORMACIÓN CONTINUA
+## UNA TRANSFORMACIÓN CONTINUA
 
 Dentro del bosque la transformación vegetal nunca se detiene.
 
@@ -59,7 +59,7 @@ Quercus Flumen observó durante años cómo esas diferencias modificaban:
 
 ---
 
-# OBSERVAR, PRESERVAR Y RECOMPONER
+## OBSERVAR, PRESERVAR Y RECOMPONER
 
 Wild no intenta copiar literalmente un ecosistema blackwater salvaje.
 
@@ -89,7 +89,7 @@ Y sinceramente, ahí es donde realmente aparece Wild.
 
 ---
 
-# FASES Y COMPORTAMIENTO
+## FASES Y COMPORTAMIENTO
 
 Dentro de Wild, Quercus Flumen trabaja principalmente desde:
 - Fase 1
@@ -112,8 +112,8 @@ Cada fase desarrolla:
 
 ---
 
-# FASE 1  
-## Hoja menos transformada, más reactiva
+## FASE 1  
+### Hoja menos transformada, más reactiva
 
 La Fase 1 corresponde a hojas todavía relativamente cercanas a su estado vegetal inicial.
 
@@ -147,8 +147,8 @@ Dentro de Wild, la Fase 1 suele aportar reacción inicial, intensidad visual y u
 
 ---
 
-# FASE 2  
-## Equilibrio y transición progresiva
+## FASE 2  
+### Equilibrio y transición progresiva
 
 La Fase 2 representa un estado intermedio de transformación vegetal.
 
@@ -185,8 +185,8 @@ Aporta equilibrio, continuidad y estabilidad progresiva al comportamiento genera
 
 ---
 
-# FASE 3  
-## Transformación avanzada y profundidad orgánica
+## FASE 3  
+### Transformación avanzada y profundidad orgánica
 
 La Fase 3 representa estados más avanzados de transformación vegetal.
 
@@ -223,7 +223,7 @@ Dentro de Wild, la Fase 3 suele aportar profundidad, estabilidad y complejidad o
 
 ---
 
-# WILD NO ES UNA ÚNICA FASE
+## WILD NO ES UNA ÚNICA FASE
 
 Wild no trabaja desde una única transformación uniforme.
 
@@ -246,7 +246,7 @@ Wild reorganiza posteriormente esas fases buscando construir un perfil:
 
 ---
 
-# PRESERVACIÓN Y ESTABILIZACIÓN
+## PRESERVACIÓN Y ESTABILIZACIÓN
 
 Una vez identificados determinados perfiles, Quercus Flumen trabaja mediante:
 - secado
@@ -272,7 +272,7 @@ Wild continúa siendo un Concentrado Botánico Forestal natural, pero el proceso
 
 ---
 
-# EL ACUARIO COMO SISTEMA VIVO
+## EL ACUARIO COMO SISTEMA VIVO
 
 Wild no debe interpretarse como un producto completamente estático.
 
@@ -296,7 +296,7 @@ La evolución aparece cuando el producto comienza a interactuar con un entorno a
 
 ---
 
-# UNA INTERPRETACIÓN OBSERVACIONAL
+## UNA INTERPRETACIÓN OBSERVACIONAL
 
 Wild no nace desde clasificaciones artificiales o categorías cerradas.
 
@@ -326,7 +326,7 @@ La interpreta como un material vivo en transformación continua.
 
 ---
 
-## OBSERVACIÓN Y PROCESO NATURAL
+### OBSERVACIÓN Y PROCESO NATURAL
 
 Quercus Flumen comenzó a observar que materias vegetales aparentemente similares no siempre desarrollaban el mismo comportamiento dentro del agua.
 
@@ -352,7 +352,7 @@ trabajar respetando procesos naturales de transformación progresiva en lugar de
 
 ---
 
-## ARTÍCULOS RELACIONADOS
+### ARTÍCULOS RELACIONADOS
 
 La transformación vegetal observada dentro de Wild también se desarrolla de forma más profunda dentro de distintos artículos relacionados con:
 - humedad
@@ -382,7 +382,7 @@ La transformación vegetal observada dentro de Wild también se desarrolla de fo
 
 ---
 
-# RECORRER WILD
+## RECORRER WILD
 
 → [Qué es Wild](../que-es-wild/)
 

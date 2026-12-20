@@ -32,7 +32,7 @@ Wild aparece intentando comprender algo mucho más concreto:
 
 ---
 
-# DE QUÉ ESTÁ HECHO WILD
+## DE QUÉ ESTÁ HECHO WILD
 
 Wild trabaja exclusivamente sobre hoja de *Quercus pyrenaica*.
 
@@ -71,7 +71,7 @@ Wild intenta precisamente preservar y recombinar parte de esos perfiles evolutiv
 
 ---
 
-# LO QUE WILD NO ES
+## LO QUE WILD NO ES
 
 Wild no trabaja sobre:
 - tierra forestal
@@ -95,7 +95,7 @@ Pero materia vegetal observada, seleccionada, estabilizada y reinterpretada prog
 
 ---
 
-# TRANSFORMACIÓN VEGETAL
+## TRANSFORMACIÓN VEGETAL
 
 Uno de los principios más importantes de Wild es la transformación progresiva de la hoja.
 
@@ -121,7 +121,7 @@ Y precisamente ahí comenzó a aparecer la verdadera identidad del producto.
 
 ---
 
-# PRESERVAR EL PERFIL
+## PRESERVAR EL PERFIL
 
 Dentro del bosque, la transformación vegetal continuaría evolucionando constantemente.
 
@@ -147,7 +147,7 @@ El objetivo es conservar determinados comportamientos observados durante la evol
 
 ---
 
-# MOLIENDA Y EXTRACCIÓN
+## MOLIENDA Y EXTRACCIÓN
 
 La molienda forma parte esencial del comportamiento de Wild.
 
@@ -179,7 +179,7 @@ El objetivo es obtener un concentrado:
 
 ---
 
-# COMPLEJIDAD ORGÁNICA
+## COMPLEJIDAD ORGÁNICA
 
 Wild no trabaja únicamente desde coloración o taninos rápidos.
 
@@ -198,7 +198,7 @@ Gran parte del comportamiento del producto parece surgir precisamente de la inte
 
 ---
 
-# UNA HERRAMIENTA NATURAL Y FLEXIBLE
+## UNA HERRAMIENTA NATURAL Y FLEXIBLE
 
 Wild no debe interpretarse como una fórmula rígida o completamente cerrada.
 
@@ -223,7 +223,7 @@ capaz de adaptarse a distintos tipos de sistemas naturalistas.
 
 ---
 
-# MUCHO MÁS QUE COLOR
+## MUCHO MÁS QUE COLOR
 
 Wild no intenta construir únicamente agua oscura.
 
@@ -248,7 +248,7 @@ Sino desde evolución orgánica progresiva dentro del entorno acuático.
 
 ---
 
-# WILD CONTINÚA EVOLUCIONANDO
+## WILD CONTINÚA EVOLUCIONANDO
 
 Quercus Flumen no interpreta Wild como un producto completamente terminado.
 
@@ -275,7 +275,7 @@ continúan aportando información nueva sobre:
 
 ---
 
-## ARTÍCULOS RELACIONADOS
+### ARTÍCULOS RELACIONADOS
 
 Parte importante de la comprensión de Wild también se desarrolla dentro de distintos artículos relacionados con:
 - transformación vegetal
@@ -297,7 +297,7 @@ Parte importante de la comprensión de Wild también se desarrolla dentro de dis
 
 ---
 
-# RECORRER WILD
+## RECORRER WILD
 
 → [Transformación y fases](../transformacion-y-fases/)
 

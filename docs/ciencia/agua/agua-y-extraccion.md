@@ -12,7 +12,7 @@ Interacción entre agua, materia vegetal y comportamiento del extracto.
 
 ---
 
-# Introducción
+## Introducción
 
 La extracción vegetal depende directamente de la interacción entre:
 - agua,
@@ -37,7 +37,7 @@ pueden modificar significativamente el comportamiento del extracto obtenido.
 
 ---
 
-# El agua como sistema activo
+## El agua como sistema activo
 
 Durante procesos de extracción vegetal, el agua interactúa continuamente con:
 - compuestos orgánicos,
@@ -53,7 +53,7 @@ En numerosos casos:
 
 ---
 
-# Agua y mineralización
+## Agua y mineralización
 
 La mineralización del agua puede modificar:
 - capacidad de extracción,
@@ -76,7 +76,7 @@ Gran parte del desarrollo práctico de Wild se realizó precisamente en aguas de
 
 ---
 
-# Temperatura y extracción
+## Temperatura y extracción
 
 La temperatura influye directamente sobre:
 - velocidad de extracción,
@@ -97,7 +97,7 @@ En Quercus Flumen, la extracción no se interpreta únicamente como “obtener c
 
 ---
 
-# Granulometría y superficie de interacción
+## Granulometría y superficie de interacción
 
 La superficie de contacto entre agua y materia vegetal influye directamente sobre:
 - velocidad de extracción,
@@ -115,7 +115,7 @@ La reducción de tamaño de partícula puede aumentar significativamente la efic
 
 ---
 
-# Extracción y transformación vegetal
+## Extracción y transformación vegetal
 
 El comportamiento del extracto depende profundamente del estado de transformación de la materia vegetal utilizada.
 
@@ -138,7 +138,7 @@ Por ello, en Quercus Flumen la interpretación de fases vegetales desempeña un 
 
 ---
 
-# Extracción y blackwater
+## Extracción y blackwater
 
 Muchos sistemas blackwater naturales se desarrollan precisamente mediante interacción continua entre:
 - agua,
@@ -159,7 +159,7 @@ La intención es trabajar sobre sistemas relacionados con complejidad orgánica 
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - extracción vegetal,
@@ -179,7 +179,7 @@ modificaban el perfil final del extracto.
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La interacción entre agua y extracción vegetal continúa siendo extraordinariamente compleja.
 
@@ -195,7 +195,7 @@ La intención es documentar relaciones observadas durante años de trabajo exper
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Blackwater](blackwater.md)
 - [DOM, DOC y CDOM](dom.md)

@@ -12,7 +12,7 @@ Estabilidad del sistema, sensibilidad biológica y evolución progresiva del agu
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - determinados sistemas:
@@ -38,7 +38,7 @@ Con el tiempo:
 
 ---
 
-# Sistemas sensibles y estabilidad progresiva
+## Sistemas sensibles y estabilidad progresiva
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - sistemas biológicamente sensibles:
@@ -66,7 +66,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Aguas blandas y comportamiento del sistema
+## Aguas blandas y comportamiento del sistema
 
 Gran parte de la experimentación desarrollada en Quercus Flumen se realizó sobre:
 - aguas relativamente blandas,
@@ -85,7 +85,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Materia vegetal y evolución del agua
+## Materia vegetal y evolución del agua
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - interacción entre:
@@ -112,7 +112,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Prudencia con la carga orgánica
+## Prudencia con la carga orgánica
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - sistemas delicados y biológicamente sensibles:
@@ -136,7 +136,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Evolución progresiva y adaptación
+## Evolución progresiva y adaptación
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - numerosos sistemas sensibles:
@@ -157,7 +157,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Wild y sistemas sensibles
+## Wild y sistemas sensibles
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -181,7 +181,7 @@ La intención es:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como relaciones absolutas,
@@ -214,7 +214,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Acuarios en ciclado](acuarios-en-ciclado.md)
 - [Microbiología y maduración](../interpretacion-del-sistema/microbiologia-y-maduracion.md)

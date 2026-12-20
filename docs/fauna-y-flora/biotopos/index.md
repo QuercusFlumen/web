@@ -12,7 +12,7 @@ Interpretación ecológica, sistemas forestales y dinámica natural aplicada al 
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas naturales:
 - agua,
@@ -54,7 +54,7 @@ La intención es:
 
 ---
 
-# Biotopos forestales y complejidad ambiental
+## Biotopos forestales y complejidad ambiental
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas fue comprobar que:
 - numerosos biotopos forestales:
@@ -83,7 +83,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Blackwater y sistemas amazónicos
+## Blackwater y sistemas amazónicos
 
 Determinados biotopos amazónicos aparecen frecuentemente asociados a:
 - aguas blandas,
@@ -114,7 +114,7 @@ Estas observaciones:
 
 ---
 
-# Arroyos forestales y aguas blandas
+## Arroyos forestales y aguas blandas
 
 Numerosos arroyos forestales:
 - presentan:
@@ -142,7 +142,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Hojarasca y dinámica bentónica
+## Hojarasca y dinámica bentónica
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas ricos en materia vegetal fue comprobar que:
 - la hojarasca:
@@ -172,7 +172,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Refugio, sombras y ocupación del espacio
+## Refugio, sombras y ocupación del espacio
 
 Durante numerosas observaciones relacionadas con sistemas forestales comenzó a resultar evidente que:
 - raíces,
@@ -204,7 +204,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Sistemas vivos y evolución temporal
+## Sistemas vivos y evolución temporal
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas naturalistas fue comprobar que:
 - numerosos biotopos:
@@ -228,7 +228,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Biotopos y no únicamente estética
+## Biotopos y no únicamente estética
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del naturalismo es reducir:
 - biotopos,
@@ -254,7 +254,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild e interpretación ecológica del biotopo
+## Wild e interpretación ecológica del biotopo
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -278,7 +278,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todos los sistemas.
@@ -311,7 +311,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Microbiología](../microbiologia/index.md)
 - [Peces blackwater](../peces/peces-blackwater.md)

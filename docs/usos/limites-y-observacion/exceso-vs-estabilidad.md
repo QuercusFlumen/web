@@ -12,7 +12,7 @@ Carga orgánica, equilibrio y comportamiento dinámico del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse un patrón repetido:
 - aumentar intensidad o cantidad de extracto no producía necesariamente sistemas más estables o ecológicamente más complejos.
@@ -40,7 +40,7 @@ Con el tiempo:
 
 ---
 
-# Intensidad visual y comportamiento real
+## Intensidad visual y comportamiento real
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - sistemas visualmente más oscuros representan automáticamente:
@@ -68,7 +68,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Acumulación orgánica y evolución del sistema
+## Acumulación orgánica y evolución del sistema
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - acumulación orgánica progresiva modifica profundamente comportamiento y evolución del biotopo.
@@ -94,7 +94,7 @@ En numerosos casos:
 
 ---
 
-# La respuesta depende del sistema
+## La respuesta depende del sistema
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - los límites del sistema no aparecen en el mismo punto en todos los acuarios.
@@ -128,7 +128,7 @@ Mientras que:
 
 ---
 
-# Exceso y pérdida de equilibrio
+## Exceso y pérdida de equilibrio
 
 Uno de los patrones más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - determinados excesos:
@@ -153,7 +153,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea central:
 
 ---
 
-# Sistemas complejos y estabilidad razonable
+## Sistemas complejos y estabilidad razonable
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - los sistemas más interesantes no eran necesariamente los más extremos visualmente.
@@ -175,7 +175,7 @@ Por ello:
 
 ---
 
-# Wild no sustituye estabilidad del biotopo
+## Wild no sustituye estabilidad del biotopo
 
 Wild no debe interpretarse como:
 - corrector universal,
@@ -198,7 +198,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como reglas absolutas,
@@ -229,7 +229,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Oxigenación y carga orgánica](oxigenacion-y-carga-organica.md)
 - [Límites funcionales](../dosificacion/limites-funcionales.md)

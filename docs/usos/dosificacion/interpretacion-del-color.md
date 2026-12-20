@@ -12,7 +12,7 @@ Coloración, comportamiento visual y complejidad real del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las primeras pruebas desarrolladas en Quercus Flumen comenzó a observarse algo importante:
 - sistemas visualmente similares podían desarrollar comportamientos completamente distintos.
@@ -36,7 +36,7 @@ Con el tiempo:
 
 ---
 
-# El color no explica completamente el biotopo
+## El color no explica completamente el biotopo
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - aguas más oscuras representan automáticamente:
@@ -65,7 +65,7 @@ Por ello:
 
 ---
 
-# Diferencias visuales y comportamiento real
+## Diferencias visuales y comportamiento real
 
 Durante la experimentación práctica desarrollada en Quercus Flumen comenzaron a observarse diferencias importantes entre:
 - distintas fases vegetales,
@@ -85,7 +85,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Fases aisladas y perfiles distintos
+## Fases aisladas y perfiles distintos
 
 Las pruebas realizadas con fases vegetales aisladas mostraron:
 - comportamientos claramente diferenciados entre perfiles tempranos y perfiles más maduros.
@@ -115,7 +115,7 @@ La experimentación desarrollada en Quercus Flumen terminó reforzando precisame
 
 ---
 
-# Wild no representa una única fase
+## Wild no representa una única fase
 
 Uno de los aspectos más importantes dentro de la filosofía desarrollada en Wild es comprender que:
 - Wild no se construye alrededor de:
@@ -142,7 +142,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de:
 
 ---
 
-# Transparencia y estabilidad
+## Transparencia y estabilidad
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse otro patrón interesante:
 - transparencia y estabilidad visual no dependían únicamente de intensidad del extracto.
@@ -175,7 +175,7 @@ Mientras que:
 
 ---
 
-# Intensidad visual y complejidad ecológica
+## Intensidad visual y complejidad ecológica
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprender que:
 - intensidad visual y complejidad ecológica no son equivalentes.
@@ -194,7 +194,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como explicaciones absolutas,
@@ -225,7 +225,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Niveles de aporte orgánico](niveles-de-aporte-organico.md)
 - [Relación con parámetros](relacion-con-parametros.md)

@@ -12,7 +12,7 @@ Calor, concentración y evolución del extracto.
 
 ---
 
-# Introducción
+## Introducción
 
 La temperatura y la reducción representan dos de los factores más importantes dentro del comportamiento de extracción de Wild.
 
@@ -36,7 +36,7 @@ Comenzó a entenderse como parte activa del comportamiento posterior del extract
 
 ---
 
-# Temperatura y extracción vegetal
+## Temperatura y extracción vegetal
 
 La temperatura modifica profundamente la interacción entre:
 - agua,
@@ -61,7 +61,7 @@ Estas diferencias comenzaron progresivamente a desempeñar un papel central dent
 
 ---
 
-# La reducción no es solo concentración
+## La reducción no es solo concentración
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que:
 - extractos reducidos de forma distinta podían evolucionar de manera completamente diferente,
@@ -84,7 +84,7 @@ La reducción modifica mucho más que la intensidad visual del extracto.
 
 ---
 
-# Temperatura y fases vegetales
+## Temperatura y fases vegetales
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que:
 - distintas fases vegetales reaccionaban de forma considerablemente diferente frente a:
@@ -108,7 +108,7 @@ Estas diferencias desempeñaron un papel importante en la construcción conceptu
 
 ---
 
-# Temperatura y comportamiento del extracto
+## Temperatura y comportamiento del extracto
 
 Durante años de observación práctica comenzó a resultar evidente que:
 - el extracto continuaba evolucionando incluso después de finalizar la reducción.
@@ -131,7 +131,7 @@ En numerosos casos:
 
 ---
 
-# Reducción y estabilidad
+## Reducción y estabilidad
 
 Uno de los aspectos más difíciles de interpretar durante el desarrollo práctico de Wild fue comprender por qué:
 - determinados extractos permanecían relativamente estables,
@@ -152,7 +152,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild nace directamente de años de observación relacionados con:
 - extracción vegetal,
@@ -179,7 +179,7 @@ Gran parte de la metodología desarrollada en Wild se construyó precisamente al
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La relación entre temperatura, reducción y comportamiento del extracto continúa siendo extraordinariamente compleja.
 
@@ -195,7 +195,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Fundamentos de extracción](fundamentos-de-extraccion.md)
 - [Granulometría](granulometria.md)

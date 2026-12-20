@@ -12,7 +12,7 @@ Estabilidad dinámica en sistemas orgánicos complejos.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas naturales, el equilibrio biológico no representa un estado fijo o perfectamente estable.
 
@@ -47,7 +47,7 @@ Con el tiempo, muchas de estas observaciones comenzaron a interpretarse parcialm
 
 ---
 
-# El equilibrio no es inmovilidad
+## El equilibrio no es inmovilidad
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue comprender que:
 - estabilidad,
@@ -67,7 +67,7 @@ Los sistemas blackwater naturales funcionan mediante equilibrio dinámico y evol
 
 ---
 
-# Materia orgánica y equilibrio
+## Materia orgánica y equilibrio
 
 En numerosos sistemas naturales:
 - agua,
@@ -93,7 +93,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Equilibrio y transformación vegetal
+## Equilibrio y transformación vegetal
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que determinadas fases vegetales parecían producir:
 - sistemas relativamente estables,
@@ -114,7 +114,7 @@ Con el tiempo, estas diferencias comenzaron a interpretarse parcialmente desde:
 
 ---
 
-# Oxígeno y estabilidad
+## Oxígeno y estabilidad
 
 Durante años de observación práctica comenzó a resultar evidente que:
 - oxigenación,
@@ -145,7 +145,7 @@ no podían interpretarse de forma aislada.
 
 ---
 
-# Equilibrio biológico y Wild
+## Equilibrio biológico y Wild
 
 Wild no nace únicamente de intentar generar:
 - coloración intensa,
@@ -173,7 +173,7 @@ afectando también:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 El equilibrio biológico asociado a sistemas ricos en materia orgánica continúa siendo extraordinariamente complejo y dinámico.
 
@@ -189,7 +189,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Microbiología y agua](microbiologia-y-agua.md)
 - [Materia orgánica y microbiología](materia-organica-y-microbiologia.md)

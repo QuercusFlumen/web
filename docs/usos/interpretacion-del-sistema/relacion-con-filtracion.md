@@ -12,7 +12,7 @@ Movimiento del agua, estabilidad y comportamiento del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - la filtración modificaba profundamente el comportamiento posterior del sistema.
@@ -41,7 +41,7 @@ Con el tiempo:
 
 ---
 
-# Filtración y estabilidad visual
+## Filtración y estabilidad visual
 
 Uno de los patrones más repetidos observados durante la experimentación práctica de Wild fue comprobar que:
 - la estabilidad visual del agua dependía profundamente del comportamiento general del sistema y no únicamente del extracto utilizado.
@@ -69,7 +69,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Movimiento del agua e integración del extracto
+## Movimiento del agua e integración del extracto
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - circulación y movimiento del agua modificaban profundamente:
@@ -97,7 +97,7 @@ podían favorecer:
 
 ---
 
-# Filtración y evolución biológica
+## Filtración y evolución biológica
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprobar que:
 - gran parte de la evolución del sistema parecía profundamente relacionada con estabilidad biológica progresiva.
@@ -123,7 +123,7 @@ En numerosos casos:
 
 ---
 
-# Filtración y suspensión
+## Filtración y suspensión
 
 Durante las pruebas realizadas con Wild comenzó a observarse otro patrón importante:
 - determinadas suspensiones iniciales:
@@ -149,7 +149,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Filtración y acumulación orgánica
+## Filtración y acumulación orgánica
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - acumulación orgánica excesiva y filtración poco equilibrada:
@@ -175,7 +175,7 @@ Por ello:
 
 ---
 
-# La filtración forma parte de la lectura del sistema
+## La filtración forma parte de la lectura del sistema
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - la filtración no debe interpretarse únicamente como:
@@ -199,7 +199,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como explicaciones absolutas,
@@ -231,7 +231,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Lectura del biotopo](lectura-del-biotopo.md)
 - [Evolución temporal](evolucion-temporal.md)

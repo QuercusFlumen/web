@@ -12,7 +12,7 @@ Interacción biológica y evolución del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas naturales, la materia orgánica y la microbiología mantienen una interacción continua y profundamente dinámica.
 
@@ -40,7 +40,7 @@ Con el tiempo, muchas de estas diferencias comenzaron a interpretarse parcialmen
 
 ---
 
-# La materia orgánica no es un elemento pasivo
+## La materia orgánica no es un elemento pasivo
 
 En Quercus Flumen, la materia orgánica no se interpreta únicamente como:
 - coloración,
@@ -62,7 +62,7 @@ A medida que la materia vegetal evoluciona:
 
 ---
 
-# Diferencias observadas en agua
+## Diferencias observadas en agua
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue que:
 - extractos visualmente similares podían evolucionar de forma completamente distinta,
@@ -81,7 +81,7 @@ La complejidad del agua no puede interpretarse únicamente mediante coloración 
 
 ---
 
-# Transformación vegetal y microbiología
+## Transformación vegetal y microbiología
 
 A medida que la hoja evoluciona:
 - cambia su estructura,
@@ -107,7 +107,7 @@ Gran parte del desarrollo conceptual de Wild comenzó precisamente a construirse
 
 ---
 
-# Materia orgánica disuelta
+## Materia orgánica disuelta
 
 En numerosos sistemas blackwater naturales:
 - agua,
@@ -136,7 +136,7 @@ podían resultar tan importantes como su concentración aparente.
 
 ---
 
-# Microbiología y estabilidad
+## Microbiología y estabilidad
 
 Uno de los aspectos más difíciles de interpretar durante el desarrollo práctico de Wild fue comprender por qué:
 - determinados extractos permanecían relativamente estables,
@@ -156,7 +156,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Relación con Wild
+## Relación con Wild
 
 Wild no nace únicamente de intentar generar:
 - coloración,
@@ -176,7 +176,7 @@ Muchas de las diferencias observadas durante años de trabajo práctico parecía
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La relación entre materia orgánica y microbiología continúa siendo extraordinariamente compleja y dinámica.
 
@@ -192,7 +192,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Microbiología forestal](microbiologia-forestal.md)
 - [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

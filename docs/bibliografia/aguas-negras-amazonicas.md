@@ -28,7 +28,7 @@ Gran parte de la identidad química y visual de estos sistemas nace precisamente
 
 ---
 
-# SISTEMAS BLACKWATER
+## SISTEMAS BLACKWATER
 
 Las aguas negras tropicales suelen presentar características relacionadas con:
 
@@ -54,7 +54,7 @@ Representan ecosistemas complejos donde interactúan simultáneamente:
 
 ---
 
-# BOSQUE Y AGUA
+## BOSQUE Y AGUA
 
 Uno de los aspectos más importantes de los sistemas amazónicos blackwater es la relación continua entre bosque y entorno acuático.
 
@@ -74,7 +74,7 @@ La materia orgánica disuelta forma parte activa del funcionamiento ecológico d
 
 ---
 
-# MATERIA ORGÁNICA DISUELTA
+## MATERIA ORGÁNICA DISUELTA
 
 Las aguas negras amazónicas presentan concentraciones importantes de:
 
@@ -96,7 +96,7 @@ Todos estos elementos participan activamente en:
 
 ---
 
-# COLOR Y ECOLOGÍA
+## COLOR Y ECOLOGÍA
 
 La coloración típica de muchos sistemas blackwater forma parte de procesos ecológicos reales relacionados con interacción bosque-agua.
 
@@ -110,7 +110,7 @@ Quercus Flumen comparte parcialmente esta visión crítica sobre la simplificaci
 
 ---
 
-# ESTABILIDAD Y PROCESOS LENTOS
+## ESTABILIDAD Y PROCESOS LENTOS
 
 Los sistemas amazónicos evolucionan mediante procesos progresivos y acumulativos.
 
@@ -138,7 +138,7 @@ Esta visión conecta profundamente con la aproximación observacional y progresi
 
 ---
 
-# MICROBIOLOGÍA Y SISTEMA ACUÁTICO
+## MICROBIOLOGÍA Y SISTEMA ACUÁTICO
 
 Las aguas negras tropicales también representan sistemas microbiológicamente complejos.
 
@@ -158,10 +158,10 @@ participa activamente en estabilidad ecológica y evolución del ecosistema.
 
 ---
 
-# REFERENCIAS PRINCIPALES
+## REFERENCIAS PRINCIPALES
 
-## Sioli, H.
-### *The Amazon and Its Main Affluents*
+### Sioli, H.
+#### *The Amazon and Its Main Affluents*
 
 Referencia clásica sobre:
 - clasificación de aguas amazónicas
@@ -170,8 +170,8 @@ Referencia clásica sobre:
 
 ---
 
-## Junk, W. J.
-### *Amazonian Floodplain Forests*
+### Junk, W. J.
+#### *Amazonian Floodplain Forests*
 
 Trabajo importante sobre:
 - bosques inundables amazónicos
@@ -180,8 +180,8 @@ Trabajo importante sobre:
 
 ---
 
-## Goulding, M.
-### *The Fishes and the Forest*
+### Goulding, M.
+#### *The Fishes and the Forest*
 
 Referencia fundamental sobre:
 - relación entre bosque y ecosistemas acuáticos
@@ -190,7 +190,7 @@ Referencia fundamental sobre:
 
 ---
 
-# RELACIÓN CON QUERCUS FLUMEN
+## RELACIÓN CON QUERCUS FLUMEN
 
 Las aguas negras amazónicas funcionan como una referencia conceptual importante para interpretar:
 
@@ -210,7 +210,7 @@ La intención es comprender mejor determinadas dinámicas observadas en ellos y 
 
 ---
 
-# PRINCIPIO FUNDAMENTAL
+## PRINCIPIO FUNDAMENTAL
 
 Los sistemas blackwater naturales no funcionan únicamente mediante coloración visual.
 
@@ -231,7 +231,7 @@ Quercus Flumen intenta comprender mejor cómo parte de esa complejidad puede tra
 
 ---
 
-# CONTENIDO RELACIONADO
+## CONTENIDO RELACIONADO
 
 - [Blackwater](/quercus-flumen/blackwater/)
 - [DOM, DOC y CDOM](dom-doc-cdom.md)

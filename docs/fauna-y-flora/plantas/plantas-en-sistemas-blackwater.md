@@ -12,7 +12,7 @@ Luz, DOM y adaptación vegetal en entornos forestales complejos.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del blackwater es asumir que:
 - cualquier sistema con agua oscura:
@@ -46,7 +46,7 @@ Dentro de la filosofía desarrollada en Quercus Flumen:
 
 ---
 
-# DOM y penetración lumínica
+## DOM y penetración lumínica
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas blackwater es que:
 - elevada presencia de DOM y coloración del agua
@@ -70,7 +70,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Plantas frecuentemente asociadas a sistemas blackwater
+## Plantas frecuentemente asociadas a sistemas blackwater
 
 Entre las especies más frecuentemente relacionadas con:
 - sistemas forestales,
@@ -97,7 +97,7 @@ Estas especies:
 
 ---
 
-# Epífitas y estructuras forestales
+## Epífitas y estructuras forestales
 
 Dentro de numerosos acuarios naturalistas:
 - plantas epífitas
@@ -125,7 +125,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Musgos, microvida y superficies húmedas
+## Musgos, microvida y superficies húmedas
 
 Dentro de numerosos sistemas naturalistas:
 - musgos y estructuras vegetales complejas
@@ -151,7 +151,7 @@ Estas observaciones reforzaron progresivamente una idea importante:
 
 ---
 
-# Flotantes y sistemas sombríos
+## Flotantes y sistemas sombríos
 
 Determinadas especies flotantes aparecen frecuentemente relacionadas con:
 - sistemas relativamente tranquilos,
@@ -180,7 +180,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Blackwater extremo y límites vegetales
+## Blackwater extremo y límites vegetales
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de sistemas intensivos fue comprobar que:
 - determinados sistemas blackwater extremadamente cargados:
@@ -206,7 +206,7 @@ La estabilidad ecológica continúa siendo considerablemente más importante que
 
 ---
 
-# Plantas y no únicamente estética vegetal
+## Plantas y no únicamente estética vegetal
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas del naturalismo es reducir:
 - plantas,
@@ -231,7 +231,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y sistemas blackwater plantados
+## Wild y sistemas blackwater plantados
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -255,7 +255,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -286,7 +286,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Plantas](index.md)
 - [Gambas y biofilm](../gambas/gambas-y-biofilm.md)

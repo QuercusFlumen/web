@@ -12,7 +12,7 @@ Evolución progresiva del sistema y reconstrucción del equilibrio del biotopo.
 
 ---
 
-# Introducción
+## Introducción
 
 Durante las pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - determinados sistemas:
@@ -38,7 +38,7 @@ Con el tiempo:
 
 ---
 
-# Sistemas alterados y comportamiento irregular
+## Sistemas alterados y comportamiento irregular
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprobar que:
 - determinados sistemas:
@@ -65,7 +65,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Adaptación progresiva del entorno acuático
+## Adaptación progresiva del entorno acuático
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - sistemas relativamente alterados:
@@ -90,7 +90,7 @@ Mientras que:
 
 ---
 
-# El agua madura y reorganiza el sistema
+## El agua madura y reorganiza el sistema
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - el comportamiento del agua evoluciona progresivamente con la maduración y reorganización del sistema.
@@ -120,7 +120,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Materia vegetal y estabilidad visual
+## Materia vegetal y estabilidad visual
 
 Durante distintas pruebas desarrolladas en Quercus Flumen comenzó a observarse que:
 - interacción moderada entre:
@@ -152,7 +152,7 @@ Sin embargo:
 
 ---
 
-# Prudencia y observación continua
+## Prudencia y observación continua
 
 Uno de los aspectos más importantes observados durante la experimentación práctica de Wild fue comprender que:
 - sistemas inestables o alterados:
@@ -177,7 +177,7 @@ Por ello:
 
 ---
 
-# Wild y estabilización del sistema
+## Wild y estabilización del sistema
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -203,7 +203,7 @@ La intención es:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta documentación:
 - no deben interpretarse como relaciones absolutas,
@@ -235,7 +235,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Cambios de agua](cambios-de-agua.md)
 - [Exceso vs estabilidad](../limites-y-observacion/exceso-vs-estabilidad.md)

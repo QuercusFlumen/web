@@ -13,7 +13,7 @@ Observación, experimentación y refinamiento progresivo.
 
 ---
 
-# Introducción
+## Introducción
 
 La metodología representa uno de los núcleos más importantes de Quercus Flumen.
 
@@ -49,7 +49,7 @@ Ahí comenzó realmente el desarrollo conceptual de Wild.
 
 ---
 
-# Los primeros experimentos
+## Los primeros experimentos
 
 Las primeras pruebas realizadas en Quercus Flumen no buscaban inicialmente desarrollar un producto seco molido.
 
@@ -82,7 +82,7 @@ comenzaron a incorporarse progresivamente dentro del proceso experimental.
 
 ---
 
-# El gran descubrimiento conceptual
+## El gran descubrimiento conceptual
 
 Uno de los aspectos más importantes observados durante el desarrollo práctico de Wild fue comprender que:
 - no parecía existir una única “fase óptima” universal de hoja.
@@ -113,7 +113,7 @@ Comenzó a desarrollarse alrededor de:
 
 ---
 
-# Del concentrado líquido a Wild
+## Del concentrado líquido a Wild
 
 A medida que avanzaban las pruebas prácticas comenzó a resultar evidente que:
 - el formato líquido no representaba necesariamente la mejor solución posible.
@@ -137,7 +137,7 @@ Comenzó a entenderse como:
 
 ---
 
-# Observación, repetición y refinamiento
+## Observación, repetición y refinamiento
 
 Gran parte del desarrollo metodológico de Wild continuó construyéndose alrededor de:
 - observación repetitiva,
@@ -164,7 +164,7 @@ Con el tiempo, estas observaciones comenzaron progresivamente a estructurarse co
 
 ---
 
-# El papel de la bibliografía científica
+## El papel de la bibliografía científica
 
 A medida que avanzaba el desarrollo práctico de Wild:
 - microbiología,
@@ -188,7 +188,7 @@ Sin embargo, gran parte del desarrollo metodológico de Wild continuó construy�
 
 ---
 
-# Metodología y Wild
+## Metodología y Wild
 
 Wild nace directamente de:
 - bosque,
@@ -217,7 +217,7 @@ Gran parte de la identidad conceptual de Wild nace precisamente de esa relación
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Toda metodología relacionada con:
 - transformación vegetal,
@@ -239,7 +239,7 @@ La intención es documentar un proceso real de observación, experimentación y 
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Observación forestal](../bosque/observacion-forestal.md)
 - [Transformación vegetal](../transformacion-vegetal/)

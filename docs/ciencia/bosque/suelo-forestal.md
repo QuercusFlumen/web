@@ -12,7 +12,7 @@ Materia orgánica, humedad y transformación natural.
 
 ---
 
-# Introducción
+## Introducción
 
 El suelo forestal representa uno de los elementos más importantes dentro del desarrollo conceptual de Quercus Flumen y Wild.
 
@@ -34,7 +34,7 @@ Comenzó a entenderse como un sistema dinámico de transformación orgánica con
 
 ---
 
-# El suelo como sistema activo
+## El suelo como sistema activo
 
 En numerosos entornos forestales:
 - hojas,
@@ -64,7 +64,7 @@ Estas observaciones desempeñaron un papel fundamental en la evolución conceptu
 
 ---
 
-# Acumulación vegetal y humedad
+## Acumulación vegetal y humedad
 
 Uno de los aspectos más importantes observados durante años de trabajo práctico fue que:
 - acumulación de hoja,
@@ -90,7 +90,7 @@ Estas observaciones comenzaron progresivamente a desempeñar un papel central en
 
 ---
 
-# Suelo forestal y transformación vegetal
+## Suelo forestal y transformación vegetal
 
 Gran parte de las diferencias observadas entre:
 - fase 1,
@@ -114,7 +114,7 @@ Estas diferencias comenzaron progresivamente a interpretarse como:
 
 ---
 
-# Suelo forestal y microbiología
+## Suelo forestal y microbiología
 
 En numerosos sistemas forestales:
 - suelo,
@@ -144,7 +144,7 @@ Estas observaciones desempeñaron un papel importante en:
 
 ---
 
-# Suelo forestal y Wild
+## Suelo forestal y Wild
 
 Wild nace directamente de años de observación relacionados con:
 - suelo forestal,
@@ -164,7 +164,7 @@ Gran parte de la metodología desarrollada en Wild nace precisamente de la obser
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Los procesos asociados al suelo forestal continúan siendo extraordinariamente complejos y dinámicos.
 
@@ -180,7 +180,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Quercus pyrenaica](quercus-pyrenaica.md)
 - [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

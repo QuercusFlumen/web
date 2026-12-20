@@ -12,7 +12,7 @@ Construcción progresiva, interpretación y comportamiento del sistema.
 
 ---
 
-# Introducción
+## Introducción
 
 Uno de los aspectos más importantes dentro de la filosofía desarrollada en Wild es comprender que:
 - la dosificación no debe interpretarse únicamente como:
@@ -43,7 +43,7 @@ La intención es trabajar sobre:
 
 ---
 
-# La dosificación no se interpreta únicamente por color
+## La dosificación no se interpreta únicamente por color
 
 Uno de los errores más frecuentes dentro de numerosas interpretaciones simplificadas del blackwater es reducir la dosificación únicamente a:
 - intensidad visual,
@@ -76,7 +76,7 @@ Por ello:
 
 ---
 
-# Construcción progresiva del biotopo
+## Construcción progresiva del biotopo
 
 Durante el desarrollo práctico de Wild comenzó progresivamente a resultar evidente que:
 - los sistemas blackwater relativamente estables suelen construirse de forma gradual.
@@ -97,7 +97,7 @@ La intención es trabajar sobre:
 
 ---
 
-# Dosificación y comportamiento del agua
+## Dosificación y comportamiento del agua
 
 Uno de los aspectos más importantes observados durante el desarrollo de Wild fue comprender que:
 - la respuesta del agua depende profundamente de:
@@ -130,7 +130,7 @@ Por ello:
 
 ---
 
-# La interpretación del sistema es más importante que la intensidad
+## La interpretación del sistema es más importante que la intensidad
 
 Durante numerosas pruebas desarrolladas en Quercus Flumen comenzó progresivamente a resultar evidente que:
 - aumentar intensidad no implica necesariamente:
@@ -152,7 +152,7 @@ Por ello:
 
 ---
 
-# Wild como herramienta flexible
+## Wild como herramienta flexible
 
 Wild no pretende imponer:
 - una única dosificación correcta,
@@ -177,7 +177,7 @@ Por ello:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las metodologías y observaciones presentes en esta documentación:
 - no deben interpretarse como protocolos absolutos,
@@ -206,9 +206,9 @@ La intención es desarrollar:
 
 ---
 
-# Navegación principal
+## Navegación principal
 
-## Dosificación y construcción
+### Dosificación y construcción
 
 - [Construcción progresiva](construccion-progresiva.md)
 - [Niveles de aporte orgánico](niveles-de-aporte-organico.md)
@@ -218,7 +218,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Wild](../wild/)
 - [Extracción estándar](../wild/extraccion-estandar.md)

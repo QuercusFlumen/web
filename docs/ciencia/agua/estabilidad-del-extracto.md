@@ -12,7 +12,7 @@ Transformación, conservación y evolución del concentrado.
 
 ---
 
-# Introducción
+## Introducción
 
 Los extractos vegetales no representan sistemas estáticos.
 
@@ -30,7 +30,7 @@ Se interpreta como la capacidad de preservar, dentro de ciertos límites, parte 
 
 ---
 
-# El extracto como sistema dinámico
+## El extracto como sistema dinámico
 
 Tras la extracción, múltiples procesos continúan desarrollándose en el concentrado:
 - modificación de compuestos orgánicos,
@@ -52,7 +52,7 @@ Por ello, dos extractos inicialmente similares pueden evolucionar de forma muy d
 
 ---
 
-# Estabilidad y transformación vegetal
+## Estabilidad y transformación vegetal
 
 El comportamiento del extracto depende profundamente del estado de transformación de la materia vegetal utilizada.
 
@@ -73,7 +73,7 @@ pueden modificar:
 
 ---
 
-# Conservación y temperatura
+## Conservación y temperatura
 
 La temperatura desempeña un papel fundamental en la estabilidad del extracto.
 
@@ -92,7 +92,7 @@ Durante el desarrollo práctico de Wild, gran parte del trabajo experimental rel
 
 ---
 
-# Congelación y preservación
+## Congelación y preservación
 
 La congelación puede reducir significativamente la velocidad de numerosos procesos relacionados con:
 - oxidación,
@@ -108,7 +108,7 @@ Esta observación desempeñó un papel importante durante el desarrollo práctic
 
 ---
 
-# Estabilidad y comportamiento visual
+## Estabilidad y comportamiento visual
 
 La evolución del extracto puede modificar:
 - transparencia,
@@ -125,7 +125,7 @@ En numerosos casos:
 
 ---
 
-# Estabilidad y Wild
+## Estabilidad y Wild
 
 Gran parte del desarrollo conceptual de Wild estuvo relacionado con una pregunta fundamental:
 
@@ -144,7 +144,7 @@ Wild nace parcialmente de esa búsqueda.
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 La estabilidad de extractos vegetales continúa siendo un sistema extraordinariamente complejo y dinámico.
 
@@ -160,7 +160,7 @@ La intención es documentar relaciones observadas durante años de trabajo exper
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Agua y extracción](agua-y-extraccion.md)
 - [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

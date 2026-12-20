@@ -12,7 +12,7 @@ Hojarasca, microvida y comportamiento bentónico en sistemas naturalistas.
 
 ---
 
-# Introducción
+## Introducción
 
 En numerosos sistemas naturales:
 - hojas,
@@ -49,7 +49,7 @@ Forma parte de:
 
 ---
 
-# Hojarasca y superficies en transformación
+## Hojarasca y superficies en transformación
 
 Uno de los aspectos más importantes observados dentro de sistemas ricos en materia vegetal es que:
 - hojas y estructuras orgánicas:
@@ -75,7 +75,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Gambas y comportamiento de pastoreo
+## Gambas y comportamiento de pastoreo
 
 Durante numerosas observaciones relacionadas con gambas en sistemas naturalistas comenzó a resultar evidente que:
 - muchas especies:
@@ -108,7 +108,7 @@ Estas observaciones:
 
 ---
 
-# Materia orgánica y microvida
+## Materia orgánica y microvida
 
 Uno de los aspectos más frecuentemente observados durante la evolución de sistemas relativamente maduros es que:
 - materia vegetal en transformación:
@@ -129,7 +129,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Gambas filtradoras y partículas orgánicas
+## Gambas filtradoras y partículas orgánicas
 
 Determinadas especies filtradoras también aparecen estrechamente relacionadas con:
 - micropartículas suspendidas,
@@ -154,7 +154,7 @@ parece especialmente relevante para:
 
 ---
 
-# Sistemas maduros y complejidad bentónica
+## Sistemas maduros y complejidad bentónica
 
 Durante numerosas observaciones relacionadas con acuarios relativamente maduros comenzó a observarse que:
 - estabilidad microbiológica y evolución progresiva del sistema
@@ -179,7 +179,7 @@ Mientras que:
 
 ---
 
-# Materia orgánica y no únicamente acumulación
+## Materia orgánica y no únicamente acumulación
 
 Uno de los errores más frecuentes dentro de determinadas interpretaciones simplificadas de sistemas naturalistas es reducir:
 - hojas,
@@ -205,7 +205,7 @@ Estas observaciones comenzaron progresivamente a reforzar una idea importante:
 
 ---
 
-# Wild y sistemas bentónicos complejos
+## Wild y sistemas bentónicos complejos
 
 Dentro de la filosofía desarrollada en Quercus Flumen:
 - Wild no debe interpretarse como:
@@ -229,7 +229,7 @@ Las respuestas observadas posteriormente:
 
 ---
 
-# Ciencia y límites
+## Ciencia y límites
 
 Las observaciones presentes en esta sección:
 - no deben interpretarse como relaciones universales válidas para todas las especies o sistemas.
@@ -259,7 +259,7 @@ La intención es desarrollar:
 
 ---
 
-# Relacionado
+## Relacionado
 
 - [Gambas y biofilm](gambas-y-biofilm.md)
 - [Microbiología y maduración](../../usos/interpretacion-del-sistema/microbiologia-y-maduracion.md)

@@ -27,7 +27,7 @@ Y es normal preguntarse:
 
 ---
 
-# LA EXTRACCIÓN YA HA FUNCIONADO
+## LA EXTRACCIÓN YA HA FUNCIONADO
 
 Muy importante:
 
@@ -50,7 +50,7 @@ el núcleo principal de Wild.
 
 ---
 
-# LA FRACCIÓN SÓLIDA TODAVÍA CONTIENE COMPORTAMIENTO
+## LA FRACCIÓN SÓLIDA TODAVÍA CONTIENE COMPORTAMIENTO
 
 Aunque la extracción ya haya cumplido correctamente su función principal,
 la fracción sólida residual:
@@ -70,7 +70,7 @@ esta fracción continuó mostrando:
 
 ---
 
-# POSIBLE USO EN EL ACUARIO
+## POSIBLE USO EN EL ACUARIO
 
 La fracción sólida puede utilizarse posteriormente de forma moderada junto a:
 - hojas
@@ -96,7 +96,7 @@ la fracción sólida puede seguir aportando:
 
 ---
 
-# NO ES NECESARIO UTILIZARLA
+## NO ES NECESARIO UTILIZARLA
 
 Muy importante:
 
@@ -117,7 +117,7 @@ una posibilidad adicional para usuarios que quieran seguir explorando el comport
 
 ---
 
-# MÁS COMPLEJIDAD, MÁS OBSERVACIÓN
+## MÁS COMPLEJIDAD, MÁS OBSERVACIÓN
 
 La utilización de fracción sólida:
 puede aumentar considerablemente:
@@ -145,7 +145,7 @@ la prudencia continúa siendo importante.
 
 ---
 
-# EL SISTEMA SIGUE EVOLUCIONANDO
+## EL SISTEMA SIGUE EVOLUCIONANDO
 
 Uno de los aspectos más interesantes observados en Quercus Flumen fue comprender que:
 la extracción no elimina completamente el potencial dinámico de la materia vegetal.
@@ -162,7 +162,7 @@ la fracción sólida comienza a mostrar una de las partes más profundas y compl
 
 ---
 
-# UNA HERRAMIENTA FLEXIBLE
+## UNA HERRAMIENTA FLEXIBLE
 
 Wild no nace desde:
 protocolos completamente cerrados.
@@ -189,7 +189,7 @@ según:
 
 ---
 
-# RELACIONADO
+## RELACIONADO
 
 → [Preparación](../preparacion/)
 
