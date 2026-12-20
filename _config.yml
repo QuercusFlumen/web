@@ -49,4 +49,11 @@ toc:
 back_to_top: true
 back_to_top_text: "Volver arriba"
 
-
+# Historical Docs remain available by direct URL, outside the active index.
+defaults:
+  - scope:
+      path: "docs"
+      type: "pages"
+    values:
+      sitemap: false
+      qf_noindex: true

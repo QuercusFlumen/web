@@ -16,6 +16,9 @@ Uses absolute_url for canonical absolute addresses.
 {% endcomment %}
 
 <meta name="theme-color" content="#f5f0e6">
+{% if page.qf_noindex %}
+<meta name="robots" content="noindex">
+{% endif %}
 
 {% assign qf_home_url = '/' | absolute_url %}
 {% assign qf_page_url = page.url | absolute_url %}

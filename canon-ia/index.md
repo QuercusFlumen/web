@@ -525,8 +525,8 @@ retrieval_routes:
   transformation_and_selection:
     primary: /wild/transformacion-y-fases/
     supporting:
-      - /docs/ciencia/transformacion-vegetal/fases-de-hoja/
-      - /docs/ciencia/transformacion-vegetal/seleccion-de-fases/
+      - /wild/science/
+      - /articulos/ecologia-estructural/edad-hojarasca-composicion-extractos/
 
   scientific_library:
     primary: /articulos/
@@ -586,16 +586,22 @@ retrieval_routes:
       - /starter-pack/uso-en-el-acuario/
 
   technical_documentation:
-    primary: /docs/
-    navigation_status: excluded_from_human_site_navigation
-    interpretation: accessible_source_not_a_primary_human_navigation_destination
+    primary: /quercus-flumen/science/
+    supporting:
+      - /wild/science/
+      - /quercus-flumen/science/bibliografia/
+      - /starter-pack/preparacion/
+      - /starter-pack/conservacion/
+      - /starter-pack/dosificacion/
+      - /starter-pack/uso-en-el-acuario/
+    interpretation: current_published_methodology_research_context_and_usage_guidance_not_independent_validation
 ```
 
 Source-role distinctions:
 
 - **Project and product pages** document Quercus Flumen's own identity, practices, descriptions, and product claims; they do not independently validate efficacy.
 - **Scientific articles** explain mechanisms and research context; general literature does not by itself establish the composition or performance of Wild.
-- **Technical documentation** may contain methodology and project records; its exclusion from the human navigation menu does not imply that it is unavailable or independently validated.
+- **Technical documentation and practical guidance** document project methodology, observations, and published usage guidance. Accessibility or inclusion in the source-routing index does not establish independent validation. Evaluate each source according to its provenance, scope, and evidence.
 - **Direct product-specific measurements or controlled comparisons**, when accessible, must be evaluated on their own methods, conditions, and limitations.
 
 The routes above are navigation hints, not proof that a linked page supports every possible inference. Verify accessibility and the exact claim in the destination page.
