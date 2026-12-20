@@ -312,5 +312,5 @@ Quercus Flumen intenta comprender mejor cómo interactúan progresivamente todos
 - [Microbiología](../microbiologia/)
 - [Transformación vegetal](transformacion-vegetal.md)
 - [DOM, DOC y CDOM](dom-doc-cdom.md)
-- [Investigación](../investigacion/)
-- [Uso en acuario](../uso-en-acuario/)
+- [Investigación](/quercus-flumen/science/)
+- [Uso en acuario](/starter-pack/uso-en-el-acuario/)

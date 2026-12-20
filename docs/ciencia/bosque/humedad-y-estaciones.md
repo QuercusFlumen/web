@@ -88,7 +88,7 @@ Estas observaciones desempeñaron un papel fundamental en:
 - transformación aeróbica,
 - y metodología posterior de Wild.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 
@@ -140,7 +140,7 @@ Estas observaciones desempeñaron un papel importante en:
 - transformación vegetal,
 - y construcción conceptual de Wild.
 
-→ [Acceder a Microbiología](../microbiologia/)
+→ [Acceder a Microbiología](/docs/ciencia/microbiologia/)
 
 ---
 
@@ -187,7 +187,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 # Relacionado
 
 - [Suelo forestal](suelo-forestal.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [Transformación aeróbica](../transformacion-vegetal/transformacion-aerobica.md)
 - [Microbiología forestal](../microbiologia/microbiologia-forestal.md)
 - [Ciclos de hoja](ciclos-de-hoja.md)

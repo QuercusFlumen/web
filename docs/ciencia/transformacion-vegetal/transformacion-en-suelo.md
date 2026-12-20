@@ -81,7 +81,7 @@ A medida que la hoja evoluciona en bosque:
 
 Muchas de estas transformaciones no son inmediatamente visibles, pero con el tiempo terminan modificando significativamente el comportamiento posterior del material vegetal.
 
-→ [Acceder a Microbiología](../microbiologia/)
+→ [Acceder a Microbiología](/docs/ciencia/microbiologia/)
 
 ---
 
@@ -167,6 +167,6 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 - [Fases de hoja](fases-de-hoja.md)
 - [Selección de fases](seleccion-de-fases.md)
-- [Microbiología](../microbiologia/)
+- [Microbiología](/docs/ciencia/microbiologia/)
 - [DOM, DOC y CDOM](../agua/dom.md)
-- [Bosque](../bosque/)
+- [Bosque](/docs/ciencia/bosque/)

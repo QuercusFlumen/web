@@ -83,7 +83,7 @@ Muchas de estas diferencias:
 - comenzaron inicialmente como observaciones aisladas,
 - pero terminaron repitiéndose con suficiente consistencia como para incorporarse progresivamente dentro de la metodología desarrollada en Wild.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 
@@ -166,7 +166,7 @@ Sin embargo:
   - observación práctica,
   - y repetición experimental.
 
-→ [Acceder a Bibliografía](../../bibliografia.md)
+→ [Acceder a Bibliografía](/docs/bibliografia/)
 
 ---
 
@@ -222,6 +222,6 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 - [Observación y repetición](observacion-y-repeticion.md)
 - [Selección vegetal](seleccion-vegetal.md)
-- [Extracción](../extraccion/)
-- [Transformación vegetal](../transformacion-vegetal/)
-- [Bibliografía](../../bibliografia.md)
+- [Extracción](/docs/ciencia/extraccion/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
+- [Bibliografía](/docs/bibliografia/)

@@ -97,7 +97,7 @@ La hoja dejó progresivamente de interpretarse como un material uniforme.
 
 Comenzó a entenderse como un perfil evolutivo dinámico.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 
@@ -184,7 +184,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 # Relacionado
 
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [Fases de hoja](../transformacion-vegetal/fases-de-hoja.md)
 - [Selección de fases](../transformacion-vegetal/seleccion-de-fases.md)
 - [Bosque y blackwater](bosque-y-blackwater.md)

@@ -269,8 +269,8 @@ Quercus Flumen intenta comprender mejor parte de esa interacción química progr
 
 # CONTENIDO RELACIONADO
 
-- [Agua](../agua/)
-- [Química](../quimica/)
+- [Agua](/docs/ciencia/agua/)
+- [Química](/articulos/agua-y-quimica/)
 - [DOM, DOC y CDOM](dom-doc-cdom.md)
-- [Investigación](../investigacion/)
-- [Blackwater](../../quercus-flumen/blackwater.md)
+- [Investigación](/quercus-flumen/science/)
+- [Blackwater](/quercus-flumen/blackwater/)

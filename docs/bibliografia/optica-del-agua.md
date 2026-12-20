@@ -224,7 +224,7 @@ Quercus Flumen intenta comprender mejor cómo evolucionan progresivamente todas 
 # CONTENIDO RELACIONADO
 
 - [DOM, DOC y CDOM](dom-doc-cdom.md)
-- [Granulometría](../granulometria/)
-- [Química](../quimica/)
-- [Investigación](../investigacion/)
-- [Blackwater](../../quercus-flumen/blackwater.md)
+- [Granulometría](/docs/ciencia/extraccion/granulometria/)
+- [Química](/articulos/agua-y-quimica/)
+- [Investigación](/quercus-flumen/science/)
+- [Blackwater](/quercus-flumen/blackwater/)

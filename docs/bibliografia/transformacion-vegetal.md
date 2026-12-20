@@ -303,8 +303,8 @@ Quercus Flumen intenta comprender mejor cómo esa transformación modifica poste
 
 # CONTENIDO RELACIONADO
 
-- [Entorno](../entorno/)
+- [Entorno](/quercus-flumen/terroir/)
 - [Microbiología](../microbiologia/)
-- [Wild](../wild/)
-- [Investigación](../investigacion/)
-- [Transformación vegetal](../../quercus-flumen/transformacion-vegetal.md)
+- [Wild](/wild/)
+- [Investigación](/quercus-flumen/science/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

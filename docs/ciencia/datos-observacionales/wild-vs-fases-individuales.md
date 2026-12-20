@@ -163,6 +163,6 @@ La intención es documentar diferencias observadas durante:
 
 - [Fase 1 vs Fase 3](fase-1-vs-fase-3.md)
 - [Selección de fases](../transformacion-vegetal/seleccion-de-fases.md)
-- [Metodología](../metodologia/)
+- [Metodología](/docs/ciencia/metodologia/)
 - [Concentración del extracto](../extraccion/concentracion-del-extracto.md)
 - [Límites y complejidad](../metodologia/limites-y-complejidad.md)

@@ -104,7 +104,7 @@ Procesos relacionados con:
 
 modifican continuamente la composición de la materia orgánica liberada al agua.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 
@@ -121,7 +121,7 @@ En numerosos sistemas naturales existe una interacción continua entre:
 
 Estas relaciones forman parte importante de la interpretación desarrollada en Quercus Flumen.
 
-→ [Acceder a Microbiología](../microbiologia/)
+→ [Acceder a Microbiología](/docs/ciencia/microbiologia/)
 
 ---
 
@@ -160,7 +160,7 @@ La intención es documentar parte de la complejidad observada durante el desarro
 # Relacionado
 
 - [Blackwater](blackwater.md)
-- [Transformación vegetal](../transformacion-vegetal/)
-- [Microbiología](../microbiologia/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
+- [Microbiología](/docs/ciencia/microbiologia/)
 - [Agua y extracción](agua-y-extraccion.md)
 - [Compuestos húmicos](compuestos-humicos.md)

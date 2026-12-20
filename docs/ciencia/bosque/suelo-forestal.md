@@ -110,7 +110,7 @@ Estas diferencias comenzaron progresivamente a interpretarse como:
 - perfiles funcionales complementarios,
 - y dinámicas orgánicas distintas dentro del sistema.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 
@@ -140,7 +140,7 @@ Estas observaciones desempeñaron un papel importante en:
 - estabilidad,
 - y comportamiento progresivo del sistema.
 
-→ [Acceder a Microbiología](../microbiologia/)
+→ [Acceder a Microbiología](/docs/ciencia/microbiologia/)
 
 ---
 
@@ -183,7 +183,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 # Relacionado
 
 - [Quercus pyrenaica](quercus-pyrenaica.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [Transformación aeróbica](../transformacion-vegetal/transformacion-aerobica.md)
 - [Microbiología forestal](../microbiologia/microbiologia-forestal.md)
 - [Bosque y blackwater](bosque-y-blackwater.md)

@@ -200,5 +200,5 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 - [Fundamentos de extracción](fundamentos-de-extraccion.md)
 - [Granulometría](granulometria.md)
 - [Decantación](decantacion.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [Estabilidad del extracto](../agua/estabilidad-del-extracto.md)

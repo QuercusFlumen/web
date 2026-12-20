@@ -131,7 +131,7 @@ Sin embargo:
   - multifactoriales,
   - y extraordinariamente difíciles de reducir a explicaciones simples.
 
-→ [Acceder a Bibliografía](../../bibliografia.md)
+→ [Acceder a Bibliografía](/docs/bibliografia/)
 
 ---
 
@@ -213,6 +213,6 @@ Gran parte de esta documentación debe entenderse como:
 
 - [Interpretación de resultados](interpretacion-de-resultados.md)
 - [Observación y repetición](observacion-y-repeticion.md)
-- [Microbiología](../microbiologia/)
-- [Extracción](../extraccion/)
-- [Bibliografía](../../bibliografia.md)
+- [Microbiología](/docs/ciencia/microbiologia/)
+- [Extracción](/docs/ciencia/extraccion/)
+- [Bibliografía](/docs/bibliografia/)

@@ -193,6 +193,6 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 - [Microbiología y agua](microbiologia-y-agua.md)
 - [Materia orgánica y microbiología](materia-organica-y-microbiologia.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [Blackwater](../agua/blackwater.md)
 - [Estabilidad del extracto](../agua/estabilidad-del-extracto.md)

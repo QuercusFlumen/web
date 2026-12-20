@@ -103,7 +103,7 @@ parecían modificar profundamente:
 
 Gran parte del desarrollo conceptual de Wild comenzó precisamente a construirse alrededor de esta observación.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 
@@ -195,7 +195,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 # Relacionado
 
 - [Microbiología forestal](microbiologia-forestal.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [DOM, DOC y CDOM](../agua/dom.md)
 - [Blackwater](../agua/blackwater.md)
 - [Agua y extracción](../agua/agua-y-extraccion.md)

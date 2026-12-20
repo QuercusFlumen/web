@@ -219,12 +219,12 @@ Porque muchas veces, parte de la complejidad más importante del agua es precisa
 
 # ARTÍCULOS RELACIONADOS
 
-→ [DOM y estabilidad biológica](dom-y-estabilidad-biologica/)
+→ [DOM y estabilidad biológica](/articulos/dom/dom-y-estabilidad-biologica/)
 
-→ [El agua también evoluciona químicamente](el-agua-tambien-evoluciona-quimicamente/)
+→ [El agua también evoluciona químicamente](/articulos/dom/el-agua-tambien-evoluciona-quimicamente/)
 
-→ [El color del agua no explica toda su complejidad](el-color-del-agua-no-explica-toda-su-complejidad/)
+→ [El color del agua no explica toda su complejidad](/articulos/dom/el-color-del-agua-no-explica-toda-su-complejidad/)
 
-→ [Blackwater no significa solo agua oscura](../blackwater/blackwater-no-significa-solo-agua-oscura/)
+→ [Blackwater no significa solo agua oscura](/articulos/blackwater/blackwater-no-significa-solo-agua-oscura/)
 
-→ [El tiempo también transforma el agua](../observacion/el-tiempo-tambien-transforma-el-agua/)
+→ [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)

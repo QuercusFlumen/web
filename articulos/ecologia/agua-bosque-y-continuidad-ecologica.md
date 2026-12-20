@@ -229,12 +229,12 @@ Y muchas veces, comprender el agua implica también comprender el ecosistema que
 
 # ARTÍCULOS RELACIONADOS
 
-→ [El valor de la transformación lenta](el-valor-de-la-transformacion-lenta/)
+→ [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 
-→ [Lo que ocurre bajo las hojas](../observacion/lo-que-ocurre-bajo-las-hojas/)
+→ [Lo que ocurre bajo las hojas](/articulos/observacion/lo-que-ocurre-bajo-las-hojas/)
 
-→ [El tiempo también transforma el agua](../observacion/el-tiempo-tambien-transforma-el-agua/)
+→ [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 
-→ [Qué ocurre realmente en un blackwater maduro](../blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
+→ [Qué ocurre realmente en un blackwater maduro](/articulos/blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
 
-→ [Artesanal no significa simple](artesanal-no-significa-simple/)
+→ [Artesanal no significa simple](/articulos/ecologia/artesanal-no-significa-simple/)

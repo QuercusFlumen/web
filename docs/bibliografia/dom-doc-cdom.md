@@ -290,8 +290,8 @@ Quercus Flumen intenta comprender mejor cómo interactúan progresivamente todos
 
 # CONTENIDO RELACIONADO
 
-- [Química](../quimica/)
-- [Agua](../agua/)
-- [Investigación](../investigacion/)
-- [Blackwater](../../quercus-flumen/blackwater.md)
+- [Química](/articulos/agua-y-quimica/)
+- [Agua](/docs/ciencia/agua/)
+- [Investigación](/quercus-flumen/science/)
+- [Blackwater](/quercus-flumen/blackwater/)
 - [Química del agua](quimica-del-agua.md)

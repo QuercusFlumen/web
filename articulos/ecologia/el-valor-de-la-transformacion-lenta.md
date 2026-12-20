@@ -242,12 +242,12 @@ Aparecen lentamente.
 
 # ARTÍCULOS RELACIONADOS
 
-→ [El tiempo también transforma el agua](../observacion/el-tiempo-tambien-transforma-el-agua/)
+→ [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 
-→ [Qué ocurre realmente cuando una hoja envejece](../hojas-y-botanicos/que-ocurre-realmente-cuando-una-hoja-envejece/)
+→ [Qué ocurre realmente cuando una hoja envejece](/articulos/hojas-y-botanicos/que-ocurre-realmente-cuando-una-hoja-envejece/)
 
-→ [La estabilidad ecológica rara vez es inmediata](la-estabilidad-ecologica-rara-vez-es-inmediata/)
+→ [La estabilidad ecológica rara vez es inmediata](/articulos/ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)
 
-→ [Lo que ocurre bajo las hojas](../observacion/lo-que-ocurre-bajo-las-hojas/)
+→ [Lo que ocurre bajo las hojas](/articulos/observacion/lo-que-ocurre-bajo-las-hojas/)
 
-→ [Artesanal no significa simple](artesanal-no-significa-simple/)
+→ [Artesanal no significa simple](/articulos/ecologia/artesanal-no-significa-simple/)

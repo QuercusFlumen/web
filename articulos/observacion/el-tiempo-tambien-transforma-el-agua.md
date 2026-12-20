@@ -211,12 +211,12 @@ Y muchas veces, parte de los cambios más importantes aparecen precisamente de f
 
 # ARTÍCULOS RELACIONADOS
 
-→ [El valor de la transformación lenta](../ecologia/el-valor-de-la-transformacion-lenta/)
+→ [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 
-→ [Qué ocurre realmente en un blackwater maduro](../blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
+→ [Qué ocurre realmente en un blackwater maduro](/articulos/blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
 
-→ [DOM y estabilidad biológica](../dom/dom-y-estabilidad-biologica/)
+→ [DOM y estabilidad biológica](/articulos/dom/dom-y-estabilidad-biologica/)
 
-→ [El color del agua no explica toda su complejidad](../dom/el-color-del-agua-no-explica-toda-su-complejidad/)
+→ [El color del agua no explica toda su complejidad](/articulos/dom/el-color-del-agua-no-explica-toda-su-complejidad/)
 
-→ [Los ecosistemas no maduran en días](los-ecosistemas-no-maduran-en-dias/)
+→ [Los ecosistemas no maduran en días](/articulos/observacion/los-ecosistemas-no-maduran-en-dias/)

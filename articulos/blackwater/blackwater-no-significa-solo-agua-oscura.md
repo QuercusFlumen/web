@@ -231,12 +231,12 @@ Porque muchas veces, la parte más compleja del blackwater no es la que más se 
 
 # ARTÍCULOS RELACIONADOS
 
-→ [Qué ocurre realmente en un blackwater maduro](que-ocurre-realmente-en-un-blackwater-maduro/)
+→ [Qué ocurre realmente en un blackwater maduro](/articulos/blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
 
-→ [La diferencia entre impacto y estabilidad](la-diferencia-entre-impacto-y-estabilidad/)
+→ [La diferencia entre impacto y estabilidad](/articulos/blackwater/la-diferencia-entre-impacto-y-estabilidad/)
 
-→ [El color del agua no explica toda su complejidad](../dom/el-color-del-agua-no-explica-toda-su-complejidad/)
+→ [El color del agua no explica toda su complejidad](/articulos/dom/el-color-del-agua-no-explica-toda-su-complejidad/)
 
-→ [DOM y estabilidad biológica](../dom/dom-y-estabilidad-biologica/)
+→ [DOM y estabilidad biológica](/articulos/dom/dom-y-estabilidad-biologica/)
 
-→ [El agua también evoluciona químicamente](../dom/el-agua-tambien-evoluciona-quimicamente/)
+→ [El agua también evoluciona químicamente](/articulos/dom/el-agua-tambien-evoluciona-quimicamente/)

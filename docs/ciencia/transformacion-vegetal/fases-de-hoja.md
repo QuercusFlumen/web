@@ -245,7 +245,7 @@ modifican continuamente la evolución de la hoja.
 
 Por ello, en Quercus Flumen la hoja no se interpreta únicamente como materia vegetal aislada, sino como parte de un sistema forestal dinámico.
 
-→ [Acceder a Bosque](../bosque/)
+→ [Acceder a Bosque](/docs/ciencia/bosque/)
 
 ---
 

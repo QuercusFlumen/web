@@ -167,4 +167,4 @@ La intención es documentar relaciones observadas durante años de trabajo exper
 - [Conductividad](conductividad.md)
 - [DOM, DOC y CDOM](dom.md)
 - [Agua y extracción](agua-y-extraccion.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

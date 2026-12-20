@@ -224,4 +224,4 @@ La intención es ofrecer:
 - [Agua y extracción](../../ciencia/agua/agua-y-extraccion.md)
 - [Decantación](../../ciencia/extraccion/decantacion.md)
 - [Granulometría](../../ciencia/extraccion/granulometria.md)
-- [Transformación vegetal](../../ciencia/transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

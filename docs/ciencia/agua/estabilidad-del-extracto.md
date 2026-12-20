@@ -69,7 +69,7 @@ pueden modificar:
 - precipitación,
 - y evolución posterior del concentrado.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 
@@ -163,7 +163,7 @@ La intención es documentar relaciones observadas durante años de trabajo exper
 # Relacionado
 
 - [Agua y extracción](agua-y-extraccion.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [DOM, DOC y CDOM](dom.md)
-- [Usos — Conservación](../../usos/wild/conservacion.md)
+- [Usos — Conservación](/docs/usos/wild/conservacion-del-extracto/)
 - [Usos — Congelación](../../usos/wild/congelacion.md)

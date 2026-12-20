@@ -242,8 +242,8 @@ Quercus Flumen intenta comprender mejor cómo evolucionan e interactúan todos e
 
 # CONTENIDO RELACIONADO
 
-- [Química](../quimica/)
+- [Química](/articulos/agua-y-quimica/)
 - [DOM, DOC y CDOM](dom-doc-cdom.md)
 - [Transformación vegetal](transformacion-vegetal.md)
-- [Investigación](../investigacion/)
-- [Blackwater](../../quercus-flumen/blackwater.md)
+- [Investigación](/quercus-flumen/science/)
+- [Blackwater](/quercus-flumen/blackwater/)

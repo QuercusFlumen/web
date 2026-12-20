@@ -139,6 +139,6 @@ Pretende documentar parte de la complejidad observada durante el desarrollo de W
 # Relacionado
 
 - [DOM, DOC y CDOM](dom.md)
-- [Transformación vegetal](../transformacion-vegetal/)
-- [Microbiología](../microbiologia/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
+- [Microbiología](/docs/ciencia/microbiologia/)
 - [Agua y extracción](agua-y-extraccion.md)

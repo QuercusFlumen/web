@@ -222,8 +222,8 @@ Quercus Flumen intenta comprender mejor parte de esa interacción desde una apro
 
 # CONTENIDO RELACIONADO
 
-- [Agua](../agua/)
-- [Química](../quimica/)
+- [Agua](/docs/ciencia/agua/)
+- [Química](/articulos/agua-y-quimica/)
 - [Microbiología](../microbiologia/)
-- [Blackwater](../../quercus-flumen/blackwater.md)
-- [Investigación](../investigacion/)
+- [Blackwater](/quercus-flumen/blackwater/)
+- [Investigación](/quercus-flumen/science/)

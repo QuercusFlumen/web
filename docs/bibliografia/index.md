@@ -67,7 +67,7 @@ Bases relacionadas con:
 - limnología,
 - y dinámica de ecosistemas acuáticos.
 
-- [Agua y limnología](agua-y-limnologia.md)
+- [Agua y limnología](/docs/bibliografia/limnologia-y-sistemas-acuaticos/)
 
 ---
 
@@ -75,7 +75,7 @@ Bases relacionadas con:
 
 Materia orgánica disuelta, humificación, coloración y compuestos vegetales en el agua.
 
-- [DOM y compuestos orgánicos](dom-y-compuestos-organicos.md)
+- [DOM y compuestos orgánicos](/docs/bibliografia/dom-doc-cdom/)
 
 ---
 
@@ -115,7 +115,7 @@ Blackwater, aguas blandas, sedimentos forestales y ecosistemas amazónicos.
 
 Coloración natural del agua, absorción lumínica y percepción visual en sistemas forestales.
 
-- [Óptica del agua y coloración](optica-del-agua-y-coloracion.md)
+- [Óptica del agua y coloración](/docs/bibliografia/optica-del-agua/)
 
 ---
 

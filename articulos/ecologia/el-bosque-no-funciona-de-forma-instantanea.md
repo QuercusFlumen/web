@@ -212,12 +212,12 @@ de procesos lentos que continúan evolucionando silenciosamente durante años.
 
 # ARTÍCULOS RELACIONADOS
 
-→ [El valor de la transformación lenta](el-valor-de-la-transformacion-lenta/)
+→ [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 
-→ [Agua, bosque y continuidad ecológica](agua-bosque-y-continuidad-ecologica/)
+→ [Agua, bosque y continuidad ecológica](/articulos/ecologia/agua-bosque-y-continuidad-ecologica/)
 
-→ [Lo que ocurre bajo las hojas](../observacion/lo-que-ocurre-bajo-las-hojas/)
+→ [Lo que ocurre bajo las hojas](/articulos/observacion/lo-que-ocurre-bajo-las-hojas/)
 
-→ [La estabilidad ecológica rara vez es inmediata](la-estabilidad-ecologica-rara-vez-es-inmediata/)
+→ [La estabilidad ecológica rara vez es inmediata](/articulos/ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)
 
-→ [Qué ocurre realmente cuando una hoja envejece](../hojas-y-botanicos/que-ocurre-realmente-cuando-una-hoja-envejece/)
+→ [Qué ocurre realmente cuando una hoja envejece](/articulos/hojas-y-botanicos/que-ocurre-realmente-cuando-una-hoja-envejece/)

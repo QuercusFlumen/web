@@ -140,7 +140,7 @@ Estas observaciones desempeñaron un papel importante en:
 - refinamiento metodológico,
 - y conservación posterior.
 
-→ [Acceder a Microbiología](../microbiologia/)
+→ [Acceder a Microbiología](/docs/ciencia/microbiologia/)
 
 ---
 
@@ -215,5 +215,5 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 - [Conservación](conservacion.md)
 - [Decantación](decantacion.md)
 - [Granulometría](granulometria.md)
-- [Microbiología](../microbiologia/)
+- [Microbiología](/docs/ciencia/microbiologia/)
 - [Estabilidad del extracto](../agua/estabilidad-del-extracto.md)

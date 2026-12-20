@@ -233,8 +233,8 @@ Quercus Flumen intenta comprender mejor cómo parte de esa complejidad puede tra
 
 # CONTENIDO RELACIONADO
 
-- [Blackwater](../../quercus-flumen/blackwater.md)
+- [Blackwater](/quercus-flumen/blackwater/)
 - [DOM, DOC y CDOM](dom-doc-cdom.md)
 - [Microbiología](microbiologia.md)
-- [Agua](../agua/)
-- [Investigación](../investigacion/)
+- [Agua](/docs/ciencia/agua/)
+- [Investigación](/quercus-flumen/science/)

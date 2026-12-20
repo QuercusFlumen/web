@@ -75,7 +75,7 @@ pueden alterar profundamente la dinámica de liberación de compuestos fenólico
 
 En Quercus Flumen, esta observación desempeña un papel fundamental en la interpretación de fases vegetales y comportamiento del extracto.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 
@@ -153,5 +153,5 @@ La intención es documentar relaciones observadas durante años de trabajo exper
 - [Blackwater](blackwater.md)
 - [DOM, DOC y CDOM](dom.md)
 - [Compuestos húmicos](compuestos-humicos.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [Agua y extracción](agua-y-extraccion.md)

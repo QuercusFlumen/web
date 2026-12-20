@@ -229,4 +229,4 @@ La intención es desarrollar:
 - [Congelación](congelacion.md)
 - [Fracción sólida residual](fraccion-solida-residual.md)
 - [Estabilidad del extracto](../../ciencia/agua/estabilidad-del-extracto.md)
-- [Transformación vegetal](../../ciencia/transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)

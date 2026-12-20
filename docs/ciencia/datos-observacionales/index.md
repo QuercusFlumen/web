@@ -159,4 +159,4 @@ La intención es documentar:
 - [Selección de fases](../transformacion-vegetal/seleccion-de-fases.md)
 - [Extracción](../extraccion/)
 - [Interpretación de resultados](../metodologia/interpretacion-de-resultados.md)
-- [Bibliografía](../../bibliografia.md)
+- [Bibliografía](/docs/bibliografia/)

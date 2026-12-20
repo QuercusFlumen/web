@@ -170,4 +170,4 @@ Parte de los conceptos tratados en esta sección se apoyan en bibliografía rela
 - transformación vegetal,
 - y sistemas acuáticos naturales.
 
-→ [Bibliografía](../bibliografia.md)
+→ [Bibliografía](/docs/bibliografia/)

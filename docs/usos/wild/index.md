@@ -98,7 +98,7 @@ dentro del sistema acuático.
 ## Relacionado
 
 - [Wild](/wild/)
-- [Starter Pack](/wild/starter-pack/)
-- [Extracción fresca](/wild/extraccion-fresca/)
-- [Sistema de fases](/wild/fases/)
-- [Blackwater](/wild/blackwater/)
+- [Starter Pack](/starter-pack/)
+- [Extracción fresca](/starter-pack/preparacion/)
+- [Sistema de fases](/wild/transformacion-y-fases/)
+- [Blackwater](/quercus-flumen/blackwater/)

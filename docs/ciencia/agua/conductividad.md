@@ -147,4 +147,4 @@ La intención de Quercus Flumen no es reducir estos sistemas a explicaciones sim
 - [DOM, DOC y CDOM](dom.md)
 - [pH y acidez](ph-y-acidez.md)
 - [Agua y extracción](agua-y-extraccion.md)
-- [Usos — Agua](../../usos/agua/)
+- [Usos — Agua](/docs/usos/interpretacion-del-sistema/agua-y-mineralizacion/)

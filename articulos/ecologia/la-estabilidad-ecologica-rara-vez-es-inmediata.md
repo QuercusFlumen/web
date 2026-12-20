@@ -210,12 +210,12 @@ y acumulativa.
 
 # ARTÍCULOS RELACIONADOS
 
-→ [El valor de la transformación lenta](el-valor-de-la-transformacion-lenta/)
+→ [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 
-→ [DOM y estabilidad biológica](../dom/dom-y-estabilidad-biologica/)
+→ [DOM y estabilidad biológica](/articulos/dom/dom-y-estabilidad-biologica/)
 
-→ [Qué ocurre realmente en un blackwater maduro](../blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
+→ [Qué ocurre realmente en un blackwater maduro](/articulos/blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
 
-→ [Los ecosistemas no maduran en días](../observacion/los-ecosistemas-no-maduran-en-dias/)
+→ [Los ecosistemas no maduran en días](/articulos/observacion/los-ecosistemas-no-maduran-en-dias/)
 
-→ [El tiempo también transforma el agua](../observacion/el-tiempo-tambien-transforma-el-agua/)
+→ [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)

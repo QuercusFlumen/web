@@ -206,12 +206,12 @@ Y muchas veces, parte de la complejidad más profunda aparece precisamente mient
 
 # ARTÍCULOS RELACIONADOS
 
-→ [DOM y estabilidad biológica](dom-y-estabilidad-biologica/)
+→ [DOM y estabilidad biológica](/articulos/dom/dom-y-estabilidad-biologica/)
 
-→ [El color del agua no explica toda su complejidad](el-color-del-agua-no-explica-toda-su-complejidad/)
+→ [El color del agua no explica toda su complejidad](/articulos/dom/el-color-del-agua-no-explica-toda-su-complejidad/)
 
-→ [Qué ocurre realmente en un blackwater maduro](../blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
+→ [Qué ocurre realmente en un blackwater maduro](/articulos/blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
 
-→ [El tiempo también transforma el agua](../observacion/el-tiempo-tambien-transforma-el-agua/)
+→ [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 
-→ [La diferencia entre impacto y estabilidad](../blackwater/la-diferencia-entre-impacto-y-estabilidad/)
+→ [La diferencia entre impacto y estabilidad](/articulos/blackwater/la-diferencia-entre-impacto-y-estabilidad/)

@@ -175,7 +175,7 @@ Wild no se comercializa ni se distribuye como:
 
 # ARTÍCULOS RELACIONADOS
 
-→ [Transformación y fases](../../wild/transformacion-y-fases/)
+→ [Transformación y fases](/wild/transformacion-y-fases/)
 
 → [La memoria ecológica de la materia vegetal](../ecologia-estructural/la-memoria-ecologica-de-la-materia-vegetal.md)
 

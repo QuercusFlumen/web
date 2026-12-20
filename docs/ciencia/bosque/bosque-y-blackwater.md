@@ -185,6 +185,6 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 - [Blackwater](../agua/blackwater.md)
 - [DOM, DOC y CDOM](../agua/dom.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [Microbiología forestal](../microbiologia/microbiologia-forestal.md)
 - [Observación forestal](observacion-forestal.md)

@@ -285,7 +285,7 @@ Es comprender mejor parte de su comportamiento.
 # CONTENIDO RELACIONADO
 
 - [Bibliografía](index.md)
-- [Investigación](../investigacion/)
-- [Agua](../agua/)
-- [Química](../quimica/)
+- [Investigación](/quercus-flumen/science/)
+- [Agua](/docs/ciencia/agua/)
+- [Química](/articulos/agua-y-quimica/)
 - [Microbiología](../microbiologia/)

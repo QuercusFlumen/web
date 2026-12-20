@@ -184,7 +184,7 @@ Sin embargo, gran parte del desarrollo metodológico de Wild continuó construy�
 - comparación,
 - y comportamiento real del sistema.
 
-→ [Acceder a Bibliografía](../../bibliografia.md)
+→ [Acceder a Bibliografía](/docs/bibliografia/)
 
 ---
 
@@ -245,4 +245,4 @@ La intención es documentar un proceso real de observación, experimentación y 
 - [Transformación vegetal](../transformacion-vegetal/)
 - [Extracción](../extraccion/)
 - [Microbiología](../microbiologia/)
-- [Bibliografía](../../bibliografia.md)
+- [Bibliografía](/docs/bibliografia/)

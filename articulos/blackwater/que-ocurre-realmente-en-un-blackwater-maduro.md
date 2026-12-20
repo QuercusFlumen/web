@@ -199,12 +199,12 @@ Precisamente por ese motivo, Quercus Flumen intenta observar estos sistemas desd
 
 # ARTÍCULOS RELACIONADOS
 
-→ [El tiempo también transforma el agua](../observacion/el-tiempo-tambien-transforma-el-agua/)
+→ [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 
-→ [La diferencia entre impacto y estabilidad](la-diferencia-entre-impacto-y-estabilidad/)
+→ [La diferencia entre impacto y estabilidad](/articulos/blackwater/la-diferencia-entre-impacto-y-estabilidad/)
 
-→ [DOM y estabilidad biológica](../dom/dom-y-estabilidad-biologica/)
+→ [DOM y estabilidad biológica](/articulos/dom/dom-y-estabilidad-biologica/)
 
-→ [La estabilidad ecológica rara vez es inmediata](../ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)
+→ [La estabilidad ecológica rara vez es inmediata](/articulos/ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)
 
-→ [El color del agua no explica toda su complejidad](../dom/el-color-del-agua-no-explica-toda-su-complejidad/)
+→ [El color del agua no explica toda su complejidad](/articulos/dom/el-color-del-agua-no-explica-toda-su-complejidad/)

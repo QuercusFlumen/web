@@ -119,7 +119,7 @@ Gran parte del desarrollo práctico de Wild se realizó precisamente utilizando:
 - baja mineralización,
 - y sistemas blackwater sensibles a interacción orgánica.
 
-→ [Acceder a Agua](../agua/)
+→ [Acceder a Agua](/docs/ciencia/agua/)
 
 ---
 
@@ -266,6 +266,6 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 - [Granulometría](granulometria.md)
 - [Temperatura y reducción](temperatura-y-reduccion.md)
-- [Transformación vegetal](../transformacion-vegetal/)
-- [Agua](../agua/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
+- [Agua](/docs/ciencia/agua/)
 - [Estabilidad del extracto](../agua/estabilidad-del-extracto.md)

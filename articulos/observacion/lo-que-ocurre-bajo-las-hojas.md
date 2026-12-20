@@ -217,12 +217,12 @@ Muchas veces, parte de la estabilidad y complejidad más profunda del bosque nac
 
 # ARTÍCULOS RELACIONADOS
 
-→ [El valor de la transformación lenta](../ecologia/el-valor-de-la-transformacion-lenta/)
+→ [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 
-→ [Qué ocurre realmente cuando una hoja envejece](../hojas-y-botanicos/que-ocurre-realmente-cuando-una-hoja-envejece/)
+→ [Qué ocurre realmente cuando una hoja envejece](/articulos/hojas-y-botanicos/que-ocurre-realmente-cuando-una-hoja-envejece/)
 
-→ [El tiempo también transforma el agua](el-tiempo-tambien-transforma-el-agua/)
+→ [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 
-→ [Agua, bosque y continuidad ecológica](../ecologia/agua-bosque-y-continuidad-ecologica/)
+→ [Agua, bosque y continuidad ecológica](/articulos/ecologia/agua-bosque-y-continuidad-ecologica/)
 
-→ [La estabilidad ecológica rara vez es inmediata](../ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)
+→ [La estabilidad ecológica rara vez es inmediata](/articulos/ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)

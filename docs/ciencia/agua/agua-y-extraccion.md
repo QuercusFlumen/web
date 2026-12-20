@@ -111,7 +111,7 @@ La reducción de tamaño de partícula puede aumentar significativamente la efic
 - decantación,
 - y dinámica orgánica del sistema.
 
-→ [Acceder a Extracción](../extraccion/)
+→ [Acceder a Extracción](/docs/ciencia/extraccion/)
 
 ---
 
@@ -134,7 +134,7 @@ pueden modificar:
 
 Por ello, en Quercus Flumen la interpretación de fases vegetales desempeña un papel fundamental.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 
@@ -201,5 +201,5 @@ La intención es documentar relaciones observadas durante años de trabajo exper
 - [DOM, DOC y CDOM](dom.md)
 - [Conductividad](conductividad.md)
 - [pH y acidez](ph-y-acidez.md)
-- [Transformación vegetal](../transformacion-vegetal/)
-- [Extracción](../extraccion/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
+- [Extracción](/docs/ciencia/extraccion/)

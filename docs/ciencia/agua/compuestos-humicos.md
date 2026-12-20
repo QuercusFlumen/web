@@ -53,7 +53,7 @@ La composición resultante evoluciona constantemente dependiendo de:
 - oxigenación,
 - y dinámica del entorno.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 
@@ -146,5 +146,5 @@ La intención es documentar parte de la complejidad observada durante el desarro
 - [DOM, DOC y CDOM](dom.md)
 - [Taninos](taninos.md)
 - [Blackwater](blackwater.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [Suelos y transformación forestal](../../bibliografia/suelos-y-transformacion-forestal.md)

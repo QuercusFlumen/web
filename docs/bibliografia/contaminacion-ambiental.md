@@ -275,8 +275,7 @@ Quercus Flumen intenta comprender mejor cómo esa interacción ambiental puede i
 
 # CONTENIDO RELACIONADO
 
-- [Contaminación](../contaminacion/)
-- [Entorno](../entorno/)
+- [Entorno](/quercus-flumen/terroir/)
 - [Suelos y transformación forestal](suelos-y-transformacion-forestal.md)
-- [Agua](../agua/)
-- [Investigación](../investigacion/)
+- [Agua](/docs/ciencia/agua/)
+- [Investigación](/quercus-flumen/science/)

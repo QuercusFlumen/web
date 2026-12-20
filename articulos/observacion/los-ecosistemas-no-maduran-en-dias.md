@@ -220,12 +220,12 @@ Aparecen lentamente dentro del tiempo.
 
 # ARTÍCULOS RELACIONADOS
 
-→ [La estabilidad ecológica rara vez es inmediata](../ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)
+→ [La estabilidad ecológica rara vez es inmediata](/articulos/ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)
 
-→ [Qué ocurre realmente en un blackwater maduro](../blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
+→ [Qué ocurre realmente en un blackwater maduro](/articulos/blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
 
-→ [El tiempo también transforma el agua](el-tiempo-tambien-transforma-el-agua/)
+→ [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 
-→ [La diferencia entre impacto y estabilidad](../blackwater/la-diferencia-entre-impacto-y-estabilidad/)
+→ [La diferencia entre impacto y estabilidad](/articulos/blackwater/la-diferencia-entre-impacto-y-estabilidad/)
 
-→ [El valor de la transformación lenta](../ecologia/el-valor-de-la-transformacion-lenta/)
+→ [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)

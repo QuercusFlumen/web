@@ -196,12 +196,12 @@ Porque muchas veces, la parte más compleja del agua no es la que más se ve.
 
 # ARTÍCULOS RELACIONADOS
 
-→ [Qué es realmente la materia orgánica disuelta](que-es-realmente-la-materia-organica-disuelta/)
+→ [Qué es realmente la materia orgánica disuelta](/articulos/dom/que-es-realmente-la-materia-organica-disuelta/)
 
-→ [Qué ocurre realmente en un blackwater maduro](../blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
+→ [Qué ocurre realmente en un blackwater maduro](/articulos/blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
 
-→ [El tiempo también transforma el agua](../observacion/el-tiempo-tambien-transforma-el-agua/)
+→ [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 
-→ [DOM y estabilidad biológica](dom-y-estabilidad-biologica/)
+→ [DOM y estabilidad biológica](/articulos/dom/dom-y-estabilidad-biologica/)
 
-→ [Blackwater no significa solo agua oscura](../blackwater/blackwater-no-significa-solo-agua-oscura/)
+→ [Blackwater no significa solo agua oscura](/articulos/blackwater/blackwater-no-significa-solo-agua-oscura/)

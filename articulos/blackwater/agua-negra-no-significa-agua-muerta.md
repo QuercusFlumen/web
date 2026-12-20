@@ -212,12 +212,12 @@ Porque muchas veces, los sistemas aparentemente más silenciosos son también al
 
 # ARTÍCULOS RELACIONADOS
 
-→ [Blackwater no significa solo agua oscura](blackwater-no-significa-solo-agua-oscura/)
+→ [Blackwater no significa solo agua oscura](/articulos/blackwater/blackwater-no-significa-solo-agua-oscura/)
 
-→ [DOM y estabilidad biológica](../dom/dom-y-estabilidad-biologica/)
+→ [DOM y estabilidad biológica](/articulos/dom/dom-y-estabilidad-biologica/)
 
-→ [Qué ocurre realmente en un blackwater maduro](que-ocurre-realmente-en-un-blackwater-maduro/)
+→ [Qué ocurre realmente en un blackwater maduro](/articulos/blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
 
-→ [El agua también evoluciona químicamente](../dom/el-agua-tambien-evoluciona-quimicamente/)
+→ [El agua también evoluciona químicamente](/articulos/dom/el-agua-tambien-evoluciona-quimicamente/)
 
-→ [La diferencia entre impacto y estabilidad](la-diferencia-entre-impacto-y-estabilidad/)
+→ [La diferencia entre impacto y estabilidad](/articulos/blackwater/la-diferencia-entre-impacto-y-estabilidad/)

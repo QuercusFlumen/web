@@ -88,7 +88,7 @@ A medida que la hoja evoluciona:
 
 Muchas de estas transformaciones no son inmediatamente visibles, pero con el tiempo terminan modificando profundamente el comportamiento posterior del sistema.
 
-→ [Acceder a Microbiología](../microbiologia/)
+→ [Acceder a Microbiología](/docs/ciencia/microbiologia/)
 
 ---
 
@@ -167,4 +167,4 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 - [Transformación en suelo](transformacion-en-suelo.md)
 - [Agua y extracción](../agua/agua-y-extraccion.md)
 - [DOM, DOC y CDOM](../agua/dom.md)
-- [Microbiología](../microbiologia/)
+- [Microbiología](/docs/ciencia/microbiologia/)

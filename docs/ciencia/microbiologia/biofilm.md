@@ -177,6 +177,6 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 
 - [Materia orgánica y microbiología](materia-organica-y-microbiologia.md)
 - [Microbiología y agua](microbiologia-y-agua.md)
-- [Transformación vegetal](../transformacion-vegetal/)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 - [DOM, DOC y CDOM](../agua/dom.md)
 - [Blackwater](../agua/blackwater.md)

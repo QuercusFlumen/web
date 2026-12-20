@@ -274,8 +274,8 @@ Quercus Flumen intenta comprender mejor cómo parte de esa complejidad ecológic
 
 # CONTENIDO RELACIONADO
 
-- [Entorno](../entorno/)
+- [Entorno](/quercus-flumen/terroir/)
 - [Transformación vegetal](transformacion-vegetal.md)
 - [Microbiología](microbiologia.md)
-- [Agua](../agua/)
-- [Investigación](../investigacion/)
+- [Agua](/docs/ciencia/agua/)
+- [Investigación](/quercus-flumen/science/)

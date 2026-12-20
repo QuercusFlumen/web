@@ -218,12 +218,12 @@ Y muchas veces, parte de la complejidad más profunda aparece precisamente duran
 
 # ARTÍCULOS RELACIONADOS
 
-→ [El valor de la transformación lenta](../ecologia/el-valor-de-la-transformacion-lenta/)
+→ [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 
-→ [Lo que ocurre bajo las hojas](../observacion/lo-que-ocurre-bajo-las-hojas/)
+→ [Lo que ocurre bajo las hojas](/articulos/observacion/lo-que-ocurre-bajo-las-hojas/)
 
-→ [El tiempo también transforma el agua](../observacion/el-tiempo-tambien-transforma-el-agua/)
+→ [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 
-→ [Agua, bosque y continuidad ecológica](../ecologia/agua-bosque-y-continuidad-ecologica/)
+→ [Agua, bosque y continuidad ecológica](/articulos/ecologia/agua-bosque-y-continuidad-ecologica/)
 
-→ [La estabilidad ecológica rara vez es inmediata](../ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)
+→ [La estabilidad ecológica rara vez es inmediata](/articulos/ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)

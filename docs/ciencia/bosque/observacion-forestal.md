@@ -85,7 +85,7 @@ Posteriormente:
 
 comenzaron a aportar contexto y posibles explicaciones parciales a muchas de esas observaciones.
 
-→ [Acceder a Bibliografía](../../bibliografia.md)
+→ [Acceder a Bibliografía](/docs/bibliografia/)
 
 ---
 
@@ -188,7 +188,7 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 # Relacionado
 
 - [Ciclos de hoja](ciclos-de-hoja.md)
-- [Transformación vegetal](../transformacion-vegetal/)
-- [Microbiología](../microbiologia/)
-- [Extracción](../extraccion/)
-- [Bibliografía](../../bibliografia.md)
+- [Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
+- [Microbiología](/docs/ciencia/microbiologia/)
+- [Extracción](/docs/ciencia/extraccion/)
+- [Bibliografía](/docs/bibliografia/)

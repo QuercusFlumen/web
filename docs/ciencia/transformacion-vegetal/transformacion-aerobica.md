@@ -196,5 +196,5 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 - [Fases de hoja](fases-de-hoja.md)
 - [Transformación en suelo](transformacion-en-suelo.md)
 - [Degradación vegetal](degradacion-vegetal.md)
-- [Microbiología](../microbiologia/)
+- [Microbiología](/docs/ciencia/microbiologia/)
 - [Agua y extracción](../agua/agua-y-extraccion.md)

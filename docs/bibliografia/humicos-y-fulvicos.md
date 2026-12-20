@@ -262,5 +262,5 @@ Quercus Flumen intenta comprender mejor cómo parte de esa evolución orgánica 
 - [Transformación vegetal](transformacion-vegetal.md)
 - [Microbiología](microbiologia.md)
 - [DOM, DOC y CDOM](dom-doc-cdom.md)
-- [Química](../quimica/)
-- [Investigación](../investigacion/)
+- [Química](/articulos/agua-y-quimica/)
+- [Investigación](/quercus-flumen/science/)

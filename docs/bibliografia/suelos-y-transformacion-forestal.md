@@ -250,6 +250,6 @@ Quercus Flumen intenta comprender mejor cómo parte de esa evolución puede infl
 
 - [Transformación vegetal](transformacion-vegetal.md)
 - [Microbiología](microbiologia.md)
-- [Entorno](../entorno/)
-- [Contaminación](../contaminacion/)
-- [Investigación](../investigacion/)
+- [Entorno](/quercus-flumen/terroir/)
+- [Contaminación](/docs/bibliografia/contaminacion-ambiental/)
+- [Investigación](/quercus-flumen/science/)

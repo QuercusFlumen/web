@@ -307,7 +307,7 @@ Y quizá Wild empezó a funcionar cuando dejamos de intentar simplificar artific
 
 → [La paradoja del agua blanda](../blackwater/la-paradoja-del-agua-blanda.md)
 
-→ [Transformación y fases](../../wild/transformacion-y-fases/)
+→ [Transformación y fases](/wild/transformacion-y-fases/)
 
 → [La memoria ecológica de la materia vegetal](../ecologia-estructural/la-memoria-ecologica-de-la-materia-vegetal.md)
 

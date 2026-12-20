@@ -191,4 +191,4 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 - [Selección de fases](../transformacion-vegetal/seleccion-de-fases.md)
 - [Transformación aeróbica](../transformacion-vegetal/transformacion-aerobica.md)
 - [Ciclos de hoja](../bosque/ciclos-de-hoja.md)
-- [Extracción](../extraccion/)
+- [Extracción](/docs/ciencia/extraccion/)

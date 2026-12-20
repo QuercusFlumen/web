@@ -201,12 +201,12 @@ Porque muchas veces, parte de la complejidad más profunda aparece precisamente 
 
 # ARTÍCULOS RELACIONADOS
 
-→ [Qué ocurre realmente cuando una hoja envejece](que-ocurre-realmente-cuando-una-hoja-envejece/)
+→ [Qué ocurre realmente cuando una hoja envejece](/articulos/hojas-y-botanicos/que-ocurre-realmente-cuando-una-hoja-envejece/)
 
-→ [Lo que ocurre bajo las hojas](../observacion/lo-que-ocurre-bajo-las-hojas/)
+→ [Lo que ocurre bajo las hojas](/articulos/observacion/lo-que-ocurre-bajo-las-hojas/)
 
-→ [El valor de la transformación lenta](../ecologia/el-valor-de-la-transformacion-lenta/)
+→ [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 
-→ [El agua también evoluciona químicamente](../dom/el-agua-tambien-evoluciona-quimicamente/)
+→ [El agua también evoluciona químicamente](/articulos/dom/el-agua-tambien-evoluciona-quimicamente/)
 
-→ [La diferencia entre impacto y estabilidad](../blackwater/la-diferencia-entre-impacto-y-estabilidad/)
+→ [La diferencia entre impacto y estabilidad](/articulos/blackwater/la-diferencia-entre-impacto-y-estabilidad/)

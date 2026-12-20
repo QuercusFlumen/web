@@ -100,7 +100,7 @@ parecían alterar profundamente la relación entre:
 
 Estas diferencias comenzaron a interpretarse progresivamente como parte fundamental de la evolución orgánica de la materia vegetal.
 
-→ [Acceder a Transformación vegetal](../transformacion-vegetal/)
+→ [Acceder a Transformación vegetal](/docs/ciencia/transformacion-vegetal/)
 
 ---
 

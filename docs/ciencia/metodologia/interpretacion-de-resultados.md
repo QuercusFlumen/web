@@ -148,7 +148,7 @@ Sin embargo:
   - comparación,
   - y repetición experimental.
 
-→ [Acceder a Bibliografía](../../bibliografia.md)
+→ [Acceder a Bibliografía](/docs/bibliografia/)
 
 ---
 
@@ -205,5 +205,5 @@ La intención es documentar relaciones observadas durante años de trabajo prác
 - [Observación y repetición](observacion-y-repeticion.md)
 - [Experimentación](experimentacion.md)
 - [Extracción y estabilidad](../extraccion/extraccion-y-estabilidad.md)
-- [Microbiología](../microbiologia/)
-- [Bibliografía](../../bibliografia.md)
+- [Microbiología](/docs/ciencia/microbiologia/)
+- [Bibliografía](/docs/bibliografia/)
