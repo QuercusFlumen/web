@@ -281,6 +281,8 @@ Estas adaptaciones no son necesariamente compartidas por todos los peces amazón
 
 ---
 
+Para profundizar en el comportamiento de estos peces y en las diferencias entre especies cercanas, consulta [Peces de aguas negras: adaptación, comportamiento y bienestar](/articulos/acuariofilia/peces-aguas-negras-adaptacion-bienestar/). Incluye ejemplos de territorios, estrategias de cría y necesidades de espacio, distinguiendo también los peces asiáticos de los amazónicos.
+
 ## 9. ¿Cómo influye el tipo de agua en las comunidades de peces?
 
 La composición química del agua puede contribuir a determinar qué especies viven en un ambiente.

@@ -106,6 +106,8 @@ El artículo sobre [gambas, biofilm y pastoreo](/articulos/acuariofilia/gambas-a
 
 Las plantas pueden además consumir sustancias disueltas, liberar compuestos y aportar detrito cuando senescen. Participan en los ciclos del acuario, pero no sustituyen por sí mismas la filtración, el control de la carga orgánica ni la evaluación de la calidad del agua.
 
+Para profundizar en los comportamientos de peces que utilizan el refugio, la estructura vegetal y las distintas zonas del acuario, consulta [Peces de aguas negras: adaptación, comportamiento y bienestar](/articulos/acuariofilia/peces-aguas-negras-adaptacion-bienestar/).
+
 ## 8. Cómo observar la compatibilidad vegetal con un sistema naturalista
 
 Antes de atribuir un problema a los taninos, a la falta de luz o al sustrato, conviene identificar qué ha cambiado y dónde aparecen sus efectos.

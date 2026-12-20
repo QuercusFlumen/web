@@ -202,6 +202,14 @@ La estructura física del entorno debe distinguirse de la composición química 
 
 Si un pez modifica su conducta después de introducir hojas, no podemos atribuir automáticamente el cambio a los taninos.
 
+Una barrera visual puede permitir que un animal deje de estar expuesto a un congénere territorial, mientras que una cavidad con una sola entrada también puede convertirse en un recurso disputado. Importa la distribución de los refugios y de los espacios abiertos, no únicamente su cantidad.
+
+Näslund y Johnsson (2016) revisaron estudios de enriquecimiento estructural en peces cautivos. Las modificaciones del entorno pueden afectar la agresividad, el estrés y otras variables de bienestar, pero los resultados difieren según la especie y el tipo de intervención. Añadir estructura no garantiza por sí solo reducir la agresión.
+
+En las observaciones históricas de Quercus Flumen se prestó especial atención a los refugios entre hojas, las raíces verticales y las líneas de visión. Su utilidad depende de quién ocupa el espacio: un grupo de pequeños peces en la columna de agua, un cíclido que defiende un territorio cerca del fondo y un pez que recorre superficies colonizadas no utilizan necesariamente los mismos recursos.
+
+Para diseñar esas zonas sin sacrificar la disponibilidad de luz y el funcionamiento de la vegetación, consulta [plantas, luz y sustrato en acuarios blackwater](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/).
+
 ---
 
 ## 7. Peces de aguas negras y comportamiento natural
@@ -240,6 +248,19 @@ Determinadas especies presentan respuestas reproductivas relacionadas con cambio
 
 Sin embargo, no existe una única señal reproductiva válida para todos los peces amazónicos.
 
+### Diferentes estrategias reproductivas
+
+El cortejo, la puesta, la fecundación, el cuidado parental, la eclosión y la supervivencia de los juveniles son procesos distintos. Un cambio ambiental puede coincidir con uno de ellos sin explicar por sí solo el conjunto.
+
+- En el género *Betta* existen especies que construyen nidos de burbujas y otras que incuban en la boca. Rüber y colaboradores (2004) compararon estas estrategias desde una perspectiva evolutiva; sus resultados no avalan una asociación universal entre una forma de cuidado parental y un único tipo de hábitat.
+- En *Apistogramma agassizii*, Silva y colaboradores (2022) observaron defensa territorial del macho y cuidado parental especialmente marcado en la hembra. Compararon 16 parejas en acuarios blancos y negros (color de los recipientes), sin detectar diferencias significativas en los indicadores reproductivos evaluados. No era una comparación entre agua clara y agua rica en DOM.
+- En *Symphysodon* spp., Buckley y colaboradores (2010) documentaron el aporte de secreciones mucosas de ambos progenitores a las crías. El desarrollo de la descendencia implica por tanto necesidades específicas de los adultos y de los juveniles, más allá de la elección de una superficie de puesta.
+- En *Sphaerichthys osphromenoides*, el gurami chocolate, se difundió durante décadas la interpretación de que incubaba la hembra. Zworykin y colaboradores (2024) observaron 32 puestas en las que incubó el macho; las observaciones se apoyaron en vídeo y comprobación histológica del sexo de ejemplares estudiados. Es un ejemplo de cómo una identificación externa errónea puede perpetuar una explicación.
+
+La madurez del acuario, la alimentación, la disponibilidad de un lugar de puesta y la compatibilidad social pueden ser relevantes, pero no equivalen a una receta reproductiva. No es adecuado provocar cambios bruscos de mineralización, temperatura o pH para intentar imitar una señal ambiental sin conocer la especie y los riesgos.
+
+Una reproducción observada tras introducir materia botánica no demuestra que esa materia haya causado el resultado. Tampoco una puesta demuestra que los huevos sean viables o que las condiciones sean apropiadas para el desarrollo posterior.
+
 ---
 
 ## 8. Ejemplos de peces asociados a ambientes de aguas negras
@@ -277,6 +298,36 @@ La identificación de la especie es esencial.
 Existen numerosas especies adaptadas a arroyos forestales, orillas y ambientes de inundación.
 
 La elección de peces debe realizarse a partir de su ecología concreta, no únicamente de su pertenencia a un grupo taxonómico.
+
+### Cardenales y neones verdes: especies próximas, nichos diferentes
+
+*Paracheirodon simulans* no es una versión pequeña de *P. axelrodi* que pueda mantenerse automáticamente bajo los mismos criterios. Campos y colaboradores (2017) compararon el metabolismo y la tolerancia térmica de estas dos especies del río Negro, que habitan zonas inundadas con regímenes de temperatura diferentes. El trabajo relaciona diferencias fisiológicas con la distribución de ambas.
+
+Un máximo térmico registrado en la naturaleza o medido experimentalmente no es una temperatura recomendada de mantenimiento. Importan la duración de la exposición, el oxígeno, la alimentación y la posibilidad de desplazarse a otras zonas.
+
+### Altum y cíclidos enanos: dimensión del espacio
+
+El altum (*Pterophyllum altum*) se encuentra en sistemas del alto río Negro y tributarios del alto Orinoco, según FishBase. Su forma corporal alta invita a considerar la dimensión vertical utilizable del acuario, además de las distancias horizontales, la circulación y el espacio necesario para evitar confrontaciones. Una estructura de raíces verticales puede integrarse en ese diseño, pero no compensa un volumen insuficiente.
+
+En los cíclidos enanos la escala relevante puede estar más cerca del fondo. Para *Apistogramma* interesa considerar la disposición de refugios y los límites entre territorios. En el caso de *Dicrossus filamentosus*, las observaciones de cría publicadas por especialistas de acuariofilia describen puestas sobre superficies expuestas, entre ellas hojas. Esta información de cultivo no tiene el mismo nivel probatorio que un ensayo comparativo; tampoco permite extrapolar a todos los cíclidos enanos un mismo tipo de refugio de reproducción.
+
+### Corydoras y Otocinclus: no son peces de limpieza
+
+Los nombres comerciales de las coridoras y los otocinclos agrupan especies de procedencia diversa. No todos sus hábitats son aguas negras. Un fondo accesible y no abrasivo, recursos alimentarios apropiados y condiciones compatibles con su comportamiento social son consideraciones de diseño, no razones para utilizarlos como sustitutos del mantenimiento.
+
+Riley y colaboradores (2020) examinaron en la especie identificada en su artículo como *Corydoras aeneus* la adquisición de comportamientos táctiles relacionados con las interacciones sociales. El contacto con congéneres durante etapas tempranas influyó en las respuestas observadas. No se debe trasladar un tamaño de grupo fijo a todas las coridoras a partir de ese trabajo, pero sí reconocer su dimensión social.
+
+Los otocinclos aprovechan recursos adheridos a las superficies y no deben mantenerse esperando que la suciedad visible del acuario cubra toda su dieta. La disponibilidad de superficies y la alimentación suficiente son cuestiones diferentes. Pereira y Súarez (2019), al estudiar *Otocinclus vittatus* en el Pantanal, encontraron una relación entre el índice gonadosomático y el nivel fluvial. Este resultado tampoco permite equiparar todos los otocinclos con peces del río Negro ni prescribir una manipulación del nivel del agua en cautividad.
+
+### Bettas silvestres y guramis asiáticos
+
+Las aguas forestales ricas en materia orgánica no son patrimonio exclusivo de la Amazonia. En Asia sudoriental existen peces de aguas blandas asociados a ambientes forestales, cuyas condiciones pueden ser muy distintas entre especies.
+
+*Betta albimarginata*, por ejemplo, es un pez de Borneo; FishBase describe su presencia en márgenes someras de corrientes forestales, entre raíces y hojarasca. Este caso muestra que un ambiente protegido no tiene que ser una masa de agua estancada y que los distintos niveles de profundidad pueden importar tanto como el color.
+
+Otros bettas mencionados en la documentación histórica, como *B. channoides*, *B. macrostoma*, *B. rubra* o *B. burdigala*, no deben recibir idénticas instrucciones de mantenimiento simplemente por compartir género. Se debe consultar su hábitat, tamaño adulto, comportamiento y estrategia reproductiva por separado. Lo mismo ocurre con los guramis asociados a ambientes forestales, entre ellos *Sphaerichthys osphromenoides*.
+
+Estos ejemplos asiáticos pueden inspirar un acuario naturalista, pero no forman parte de un [biotopo amazónico geográficamente fiel](/articulos/acuariofilia/biotopo-amazonico-tipos-aguas-peces/).
 
 ---
 
@@ -490,6 +541,20 @@ Además, el comportamiento y el bienestar dependen de muchos factores que no pue
 5. *A Review on Fish Sensory Systems and Amazon Water Types With Implications to Biodiversity.* (2020). *Frontiers in Ecology and Evolution*. https://doi.org/10.3389/fevo.2020.589760
 
 6. *Important role of endogenous microbial symbionts of fish gills in the challenging but highly biodiverse Amazonian blackwaters.* (2023). *Nature Communications*. https://doi.org/10.1038/s41467-023-39461-x
+
+7. Näslund, J., & Johnsson, J. I. (2016). Environmental enrichment for fish in captive environments: effects of physical structures and substrates. *Fish and Fisheries*, 17, 1–30. [DOI](https://doi.org/10.1111/faf.12088).
+8. Rüber, L., Britz, R., Tan, H. H., Ng, P. K. L., & Zardoya, R. (2004). Evolution of mouthbrooding and life-history correlates in the fighting fish genus Betta. *Evolution*, 58, 799–813. [DOI](https://doi.org/10.1111/j.0014-3820.2004.tb00413.x).
+9. Silva, H. J. da, et al. (2022). Reproductive aspects of the dwarf cichlid Apistogramma agassizii under captive conditions. *Boletim do Instituto de Pesca*, 48. [DOI](https://doi.org/10.20950/1678-2305/bip.2022.48.e705).
+10. Buckley, J., et al. (2010). Biparental mucus feeding: a unique example of parental care in an Amazonian cichlid. *Journal of Experimental Biology*, 213, 3787–3795. [DOI](https://doi.org/10.1242/jeb.042929).
+11. Zworykin, D., Müller, J. M., Grundmeijer, H., & Pavlov, E. (2024). Paternal mouthbrooding in the chocolate gourami Sphaerichthys osphromenoides (Osphronemidae). *Environmental Biology of Fishes*, 107, 381–389. [DOI](https://doi.org/10.1007/s10641-024-01530-5).
+12. Campos, D. F., et al. (2017). Metabolic rate and thermal tolerance in two congeneric Amazon fishes: Paracheirodon axelrodi Schultz, 1956 and Paracheirodon simulans Géry, 1963 (Characidae). *Hydrobiologia*, 789, 133–142. [DOI](https://doi.org/10.1007/s10750-016-2649-2).
+13. Riley, R. J., Roe, T. P., Gillie, E. R., & Manica, A. (2020). The development of tactile social interactions in Corydoras aeneus larvae. *Behaviour*, 157, 515–539. [DOI](https://doi.org/10.1163/1568539X-bja10011).
+14. Pereira, M. J., & Súarez, Y. R. (2019). Reproductive ecology of Otocinclus vittatus (Regan, 1904) in the Pantanal floodplain, upper Paraguay River basin. *Brazilian Journal of Biology*, 79, 735–741. [DOI](https://doi.org/10.1590/1519-6984.191560).
+
+Fuentes complementarias de distribución y cultivo (diferenciadas de los ensayos científicos):
+
+- FishBase: [Pterophyllum altum](https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=862&genusname=Pterophyllum&speciesname=altum) y [Betta albimarginata](https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Betta&SpeciesName=albimarginata&print=&sps=).
+- Aquarium Glaser (2022): [Dicrossus filamentosus](https://www.aquariumglaser.de/en/25-perchlike-fishes/dicrossus-filamentosus-2/), observación de cría publicada por un proveedor especializado; no ensayo controlado.
 
 ---
 

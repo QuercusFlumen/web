@@ -185,6 +185,10 @@ Próximamente:
 - Complejidad ambiental y estabilidad biológica
 
 
+## Peces de aguas negras y microhábitats
+
+[Peces de aguas negras: adaptación, comportamiento y bienestar](/articulos/acuariofilia/peces-aguas-negras-adaptacion-bienestar/): fisiología, uso del refugio, conducta social y estrategias reproductivas de peces amazónicos y asiáticos, con referencias científicas y límites de aplicación al acuario.
+
 ## Gambas de agua dulce
 
 [Gambas de acuario: biofilm, alimentación y maduración](/articulos/acuariofilia/gambas-acuario-biofilm-pastoreo/): una aproximación científica a su alimentación y a las relaciones entre fauna, superficies colonizadas y recursos del ecosistema.
