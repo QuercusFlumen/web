@@ -96,6 +96,8 @@ Si buscas una respuesta concreta, estas lecturas ofrecen un buen punto de entrad
 - **¿Cómo se adaptan los peces a aguas ácidas y blandas?** [Peces de aguas negras](/articulos/acuariofilia/peces-aguas-negras-adaptacion-bienestar/).
 - **¿Qué ocurre cuando una hoja entra en el agua?** [Transformación de una hoja sumergida](/articulos/hojas-y-botanicos/que-ocurre-cuando-una-hoja-entra-en-el-agua/).
 
+- **¿Qué plantas pueden vivir en aguas negras y cómo influye la iluminación?** [Plantas en acuarios blackwater: luz, sustrato y adaptación](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/).
+
 ## Cómo se relacionan los temas
 
 La organización por secciones facilita la consulta, pero los procesos naturales no están separados por categorías. Una hoja procede de un árbol y de un ciclo ecológico; al entrar en el agua libera algunas sustancias, ofrece superficies para microorganismos y puede participar en redes alimentarias. La química del agua condiciona esos procesos y también la fisiología de los organismos.

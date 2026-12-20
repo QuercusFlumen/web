@@ -133,6 +133,10 @@ Próximamente:
 - Tiempo y estabilidad ecológica
 
 
+## Vegetación en aguas negras
+
+[Plantas en acuarios blackwater: luz, sustrato y adaptación](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/): una guía sobre la influencia de la materia orgánica disuelta, la fotosíntesis y la estructura del hábitat.
+
 ## Documentación relacionada
 
 - [Interpretación científica de las aguas negras](/docs/ciencia/agua/blackwater/)

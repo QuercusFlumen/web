@@ -153,6 +153,10 @@ Próximamente:
 - La parte invisible del blackwater
 
 
+## DOM y disponibilidad de luz
+
+[Plantas en acuarios blackwater: luz, sustrato y adaptación](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/): cómo la fracción coloreada de la materia orgánica disuelta puede cambiar la radiación disponible para las plantas.
+
 ## Documentación relacionada
 
 - [DOM, DOC y CDOM: fundamentos](/docs/ciencia/agua/dom/)

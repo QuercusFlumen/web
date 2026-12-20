@@ -200,6 +200,10 @@ La pregunta útil no es solamente cuánto alimento añadimos, sino **qué recurs
 
 ---
 
+Para entender mejor las funciones y los límites de la vegetación que ofrece refugio y superficies de pastoreo, consulta [Plantas en acuarios blackwater: luz, sustrato y adaptación](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/).
+
+---
+
 ## Referencias científicas
 
 1. Yam, R. S. W., & Dudgeon, D. (2005). Stable isotope investigation of food use by Caridina spp. (Decapoda: Atyidae) in Hong Kong streams. *Journal of the North American Benthological Society*, 24(1), 68–81. [DOI](https://doi.org/10.1899/0887-3593%282005%29024%3C0068%3ASIIOFU%3E2.0.CO%3B2). Estudio de campo y estimación mediante isótopos estables; no ensayo de acuarios domésticos.

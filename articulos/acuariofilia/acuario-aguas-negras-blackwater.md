@@ -464,6 +464,10 @@ Además, las respuestas de los peces dependen de sus adaptaciones y de las condi
 
 ---
 
+Si quieres profundizar en las exigencias de la vegetación y la distribución de la luz, consulta [Plantas en acuarios blackwater: luz, sustrato y adaptación](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/).
+
+---
+
 ## Referencias científicas
 
 1. Bogotá-Gregory, J. D., et al. (2020). Biogeochemical water type influences community composition, species richness, and biomass in megadiverse Amazonian fish assemblages. *Scientific Reports*. https://doi.org/10.1038/s41598-020-72349-0

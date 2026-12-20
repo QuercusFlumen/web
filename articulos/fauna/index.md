@@ -189,6 +189,8 @@ Próximamente:
 
 [Gambas de acuario: biofilm, alimentación y maduración](/articulos/acuariofilia/gambas-acuario-biofilm-pastoreo/): una aproximación científica a su alimentación y a las relaciones entre fauna, superficies colonizadas y recursos del ecosistema.
 
+Para explorar el hábitat desde la vegetación viva y sus relaciones con la fauna, consulta [Plantas en acuarios blackwater: luz, sustrato y adaptación](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/).
+
 ## Documentación relacionada
 
 - [Documentación sobre fauna y flora](/docs/fauna-y-flora/)

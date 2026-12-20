@@ -84,6 +84,12 @@ Las superficies sumergidas albergan comunidades microbianas que intervienen en l
 
 **Para entender el pastoreo y la maduración del gambario.** Cómo las gambas aprovechan biofilm, hojas, musgos y microfauna, qué distingue a *Neocaridina* y *Caridina* y qué dicen los estudios.
 
+## Vegetación, iluminación y sustrato
+
+### [Plantas en acuarios blackwater: luz, sustrato y adaptación](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/)
+
+**Para elegir plantas según las condiciones reales del acuario.** Cómo el color del agua modifica la luz, qué aportan las plantas al hábitat y cómo interpretar las raíces, flotantes y fondos orgánicos.
+
 ## Preguntas frecuentes de acuariofilia
 
 ### ¿Qué parámetros del agua debo comprender primero?
