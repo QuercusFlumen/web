@@ -89,6 +89,18 @@ Y sinceramente, ahí es donde realmente aparece Wild.
 
 ---
 
+## CRITERIOS DE SELECCIÓN DE LAS FASES
+
+Durante el desarrollo de Wild observamos que hojas aparentemente similares, incluso en cantidades comparables, podían ofrecer resultados distintos durante la extracción, la reducción y la conservación. En el acuario, extractos de aspecto parecido podían evolucionar también de manera diferente, especialmente en las aguas de baja mineralización que forman parte de nuestra experiencia de trabajo.
+
+La selección de fases responde a esas diferencias observadas: velocidad de liberación, precipitación, estabilidad del extracto y evolución posterior dentro del agua. Buscamos perfiles que se complementen, no simplemente acumular más hoja o conseguir un color más intenso.
+
+La deshidratación controlada permite preservar parcialmente los perfiles seleccionados antes de que la hoja continúe transformándose. Las tres fases son estados de trabajo propios de Wild, no una clasificación universal de la hojarasca. Su composición química y la complementariedad cuantitativa de la mezcla requieren caracterización específica; los perfiles químicos descritos a continuación son interpretaciones de trabajo, no resultados analíticos demostrados para cada fase.
+
+Para conocer los fundamentos publicados y las hipótesis que pueden contrastarse experimentalmente, consulta [Wild Science](/wild/science/).
+
+---
+
 ## FASES Y COMPORTAMIENTO
 
 Dentro de Wild, Quercus Flumen trabaja principalmente desde:
@@ -286,13 +298,9 @@ El comportamiento del concentrado puede evolucionar posteriormente según:
 
 <br>
 
-La dinámica aparece principalmente cuando Wild entra en interacción con el biotopo vivo.
+La dinámica se hace especialmente relevante cuando Wild entra en interacción con el biotopo vivo. Sin embargo, nuestras observaciones durante el desarrollo muestran que el concentrado preparado también puede evolucionar antes de su incorporación al acuario, según las condiciones de conservación.
 
-<br>
-
-Wild no es inestable por naturaleza.
-
-La evolución aparece cuando el producto comienza a interactuar con un entorno acuático real.
+El objetivo de Wild es preservar perfiles vegetales y trabajar con un concentrado de comportamiento interpretable, no obtener un extracto químicamente inerte. La [conservación del concentrado](/starter-pack/conservacion/) forma parte de ese proceso.
 
 ---
 

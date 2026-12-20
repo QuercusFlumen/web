@@ -110,6 +110,18 @@ puede removerse o agitarse suavemente si se desea reintegrar parte del concentra
 
 ---
 
+## ESTABILIDAD VISUAL Y EVOLUCIÓN DEL CONCENTRADO
+
+Durante el desarrollo de Wild observamos que el extracto podía seguir evolucionando después de la cocción y la reducción. La temperatura, la exposición ambiental, la oxigenación, la concentración y el estado inicial del líquido influían en su comportamiento posterior.
+
+En nuestras pruebas, extractos de apariencia similar podían evolucionar de manera distinta durante el reposo. El frío ayudaba a ralentizar cambios observados y la congelación permitía preservar mejor parte del perfil inicial. Estas son observaciones de desarrollo; no establecen por sí solas una vida útil validada ni demuestran ausencia de actividad microbiológica.
+
+La transparencia, el color y la decantación permiten observar el comportamiento del líquido, pero un aspecto estable no garantiza estabilidad microbiológica. La distinción entre apariencia, composición y evolución biológica se desarrolla en [Wild Science](/wild/science/).
+
+La conservación no es solamente almacenamiento: es parte de la historia del concentrado que introducimos en el acuario.
+
+---
+
 ## CONSERVAR EL PERFIL
 
 Parte importante de Wild consiste precisamente en:
@@ -138,5 +150,3 @@ preservar lo mejor posible:
 
 → [Preguntas frecuentes](../preguntas-frecuentes/)
 
-
-- [Documentación científica: conservación y estabilidad del extracto](/docs/ciencia/extraccion/conservacion/)

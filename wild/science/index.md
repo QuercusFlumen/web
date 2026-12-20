@@ -261,7 +261,7 @@ Las referencias siguientes sustentan mecanismos y antecedentes; **ninguna consti
 ## Documentación complementaria
 
 - [Investigación y metodología de Quercus Flumen](/quercus-flumen/science/)
-- [Documentación científica sobre extracción](/docs/ciencia/extraccion/)
-- [Selección de fases vegetales](/docs/ciencia/transformacion-vegetal/seleccion-de-fases/)
-- [Interpretación del sistema y límites de uso](/docs/usos/limites-y-observacion/)
+- [Criterios de selección y preservación de fases](/wild/transformacion-y-fases/)
+- [Conservación y evolución del concentrado](/starter-pack/conservacion/)
+- [Interpretación del sistema y límites de uso](/starter-pack/uso-en-el-acuario/)
 - [Guía práctica de Starter Pack](/starter-pack/)

@@ -190,4 +190,4 @@ forman parte importante del comportamiento natural de Wild.
 → [Uso en el acuario](../uso-en-el-acuario/)
 
 
-- [Documentación técnica: interpretar la dosificación y la respuesta del sistema](/docs/usos/dosificacion/)
+- [Fundamento científico y límites de interpretación](/wild/science/)

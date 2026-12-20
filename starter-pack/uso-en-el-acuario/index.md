@@ -160,6 +160,16 @@ Pero observar el sistema sigue siendo igualmente importante.
 
 ---
 
+## LOS LÍMITES DE CADA ACUARIO
+
+Durante las observaciones que acompañaron el desarrollo de Wild observamos que la respuesta del sistema no dependía únicamente de la cantidad añadida. La carga orgánica previa, la circulación, la oxigenación, la mineralización, la filtración y la madurez biológica condicionaban su evolución.
+
+Un aporte orgánico más intenso no implica necesariamente un biotopo más estable o más natural. Observamos que acumulaciones excesivas o aportes rápidos en sistemas con limitaciones de oxigenación podían producir respuestas no deseadas. Wild no corrige por sí mismo problemas previos de estabilidad ni sustituye las condiciones que necesita la fauna.
+
+La observación y las mediciones se complementan. El color, el pH o la conductividad por separado no describen toda la respuesta del acuario. El fundamento de esta interpretación y sus límites se desarrolla en [Wild Science](/wild/science/).
+
+---
+
 ## EL COLOR NO ES EL ÚNICO OBJETIVO
 
 Wild puede generar:
