@@ -145,6 +145,6 @@ En esta sección encontrarás artículos relacionados con:
 - [Qué ocurre cuando una hoja entra en el agua](/articulos/hojas-y-botanicos/que-ocurre-cuando-una-hoja-entra-en-el-agua/)
 
 
-## Documentación relacionada
+## Para profundizar
 
-- [Documentación sobre el bosque](/docs/ciencia/bosque/)
+- [Terroir: la relación entre territorio, bosque y agua](/quercus-flumen/terroir/)

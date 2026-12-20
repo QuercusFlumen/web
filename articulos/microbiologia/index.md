@@ -195,6 +195,6 @@ Próximamente:
 
 [Gambas de acuario: biofilm, alimentación y maduración](/articulos/acuariofilia/gambas-acuario-biofilm-pastoreo/): cómo las comunidades adheridas y la microfauna participan en la alimentación de las gambas y cómo estas modifican a su vez esas comunidades.
 
-## Documentación relacionada
+## Para profundizar
 
-- [Fundamentos de microbiología forestal y acuática](/docs/ciencia/microbiologia/)
+- [¿Quién transforma realmente una hoja? Hongos, bacterias e invertebrados](/articulos/microbiologia/quien-transforma-realmente-una-hoja/)

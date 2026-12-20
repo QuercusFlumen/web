@@ -99,7 +99,6 @@ Nuestro criterio es diferenciar entre lo observado, lo respaldado por estudios, 
 Esa exigencia se aplica también a Wild: sus características deben explicarse con precisión y sus posibles efectos evaluarse con el mismo rigor que los de cualquier otro producto botánico.
 
 - [Investigación y metodología de Quercus Flumen](/quercus-flumen/science/)
-- [Consultar documentación pública](/docs/)
 
 **Bosque · Respeto · Inquietud.** Comprender antes de simplificar; investigar antes de afirmar.
 

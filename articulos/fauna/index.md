@@ -195,6 +195,6 @@ Próximamente:
 
 Para explorar el hábitat desde la vegetación viva y sus relaciones con la fauna, consulta [Plantas en acuarios blackwater: luz, sustrato y adaptación](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/).
 
-## Documentación relacionada
+## Para profundizar
 
-- [Documentación sobre fauna y flora](/docs/fauna-y-flora/)
+- [Guías de acuariofilia: peces, gambas y plantas](/articulos/acuariofilia/)

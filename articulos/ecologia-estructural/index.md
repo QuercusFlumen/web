@@ -213,6 +213,6 @@ Porque parte importante de Quercus Flumen consiste precisamente en:
 seguir aprendiendo del bosque antes de intentar simplificarlo.
 
 
-## Documentación relacionada
+## Para profundizar
 
-- [Metodología y límites de la observación](/docs/ciencia/metodologia/)
+- [Investigación y metodología de Quercus Flumen](/quercus-flumen/science/)

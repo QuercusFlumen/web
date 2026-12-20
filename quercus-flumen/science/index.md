@@ -391,8 +391,7 @@ Las siguientes publicaciones sustentan conceptos y preguntas tratados en esta p�
 
 ## Otras rutas de investigación
 
-- [Documentación científica y metodología](/docs/ciencia/)
+- [Biblioteca de artículos científicos y guías](/articulos/)
 - [Bibliografía científica de Quercus Flumen](/quercus-flumen/science/bibliografia/): selección de publicaciones y obras de referencia organizadas por líneas de conocimiento.
-- [Bibliografía temática](/docs/bibliografia/)
 - [Ecología estructural](/articulos/ecologia-estructural/)
 - [Wild Science: fundamentos de la formulación](/wild/science/)

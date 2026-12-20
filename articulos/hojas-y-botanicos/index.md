@@ -164,6 +164,6 @@ Próximamente:
 - Materia vegetal y estabilidad ambiental
 
 
-## Documentación relacionada
+## Para profundizar
 
-- [Procesos y fases de transformación vegetal](/docs/ciencia/transformacion-vegetal/)
+- [Edad de la hojarasca y composición de los extractos](/articulos/ecologia-estructural/edad-hojarasca-composicion-extractos/)

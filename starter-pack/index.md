@@ -298,6 +298,5 @@ Starter Pack existe precisamente para facilitar ese primer paso.
 
 ## Para profundizar
 
-- [Documentación técnica sobre Wild](/docs/usos/wild/)
-- [Criterios de observación y límites de uso](/docs/usos/limites-y-observacion/)
+- [Perfil y comportamiento de Wild](/wild/perfil-y-comportamiento/)
 - [Fundamentos científicos de Wild](/wild/science/)

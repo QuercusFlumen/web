@@ -137,6 +137,6 @@ Próximamente:
 
 [Plantas en acuarios blackwater: luz, sustrato y adaptación](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/): una guía sobre la influencia de la materia orgánica disuelta, la fotosíntesis y la estructura del hábitat.
 
-## Documentación relacionada
+## Para profundizar
 
-- [Interpretación científica de las aguas negras](/docs/ciencia/agua/blackwater/)
+- [Acuario de aguas negras: guía científica del blackwater](/articulos/acuariofilia/acuario-aguas-negras-blackwater/)

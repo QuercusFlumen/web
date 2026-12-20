@@ -188,6 +188,6 @@ Próximamente:
 - Tiempo y evolución del ecosistema
 
 
-## Documentación relacionada
+## Para profundizar
 
-- [Documentación sobre biotopos forestales](/docs/fauna-y-flora/biotopos/)
+- [El bosque dentro del agua: hojarasca, sedimento y ecología](/articulos/ecosistemas-y-biotopos/el-bosque-dentro-del-agua/)

@@ -172,6 +172,6 @@ Próximamente:
 - El agua como sistema dinámico
 
 
-## Documentación relacionada
+## Para profundizar
 
-- [Documentación científica sobre química del agua](/docs/ciencia/agua/)
+- [pH, KH y blackwater explicado sin simplificar](/articulos/agua-y-quimica/ph-kh-y-blackwater-explicado-sin-simplificar/)

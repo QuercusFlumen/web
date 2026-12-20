@@ -157,6 +157,6 @@ Próximamente:
 
 [Plantas en acuarios blackwater: luz, sustrato y adaptación](/articulos/acuariofilia/plantas-acuario-blackwater-luz-sustrato/): cómo la fracción coloreada de la materia orgánica disuelta puede cambiar la radiación disponible para las plantas.
 
-## Documentación relacionada
+## Para profundizar
 
-- [DOM, DOC y CDOM: fundamentos](/docs/ciencia/agua/dom/)
+- [DOM, DOC y CDOM: fundamentos de la materia orgánica disuelta](/articulos/acuariofilia/acidos-humicos-fulvicos-materia-organica-disuelta/)
