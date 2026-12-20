@@ -2,6 +2,7 @@
 layout: default
 title: Aroma, transformación y percepción sensorial
 parent: Observación
+grand_parent: Artículos
 nav_order: 6
 description: Perfiles aromáticos observados durante la extracción vegetal de Wild
 ---
@@ -32,7 +33,7 @@ Comenzaron a repetirse de manera relativamente consistente entre distintas perso
 
 ---
 
-# EL AROMA COMO CONSECUENCIA DEL PROCESO
+## EL AROMA COMO CONSECUENCIA DEL PROCESO
 
 Wild no trabaja desde:
 - aromas añadidos
@@ -57,7 +58,7 @@ el comportamiento aromático de Wild probablemente forma parte natural del propi
 
 ---
 
-# TRANSFORMACIÓN VEGETAL Y PERFIL SENSORIAL
+## TRANSFORMACIÓN VEGETAL Y PERFIL SENSORIAL
 
 Con frecuencia,
 la transformación vegetal suele interpretarse únicamente desde:
@@ -89,7 +90,7 @@ parece desarrollar perfiles especialmente complejos durante la extracción.
 
 ---
 
-# UNA PERCEPCIÓN REPETIDA
+## UNA PERCEPCIÓN REPETIDA
 
 Con el tiempo,
 distintas personas comenzaron a describir sensaciones relativamente similares alrededor de Wild:
@@ -109,7 +110,7 @@ una consecuencia razonable de trabajar durante años con materia vegetal transfo
 
 ---
 
-# EL BOSQUE TAMBIÉN TIENE PERFIL SENSORIAL
+## EL BOSQUE TAMBIÉN TIENE PERFIL SENSORIAL
 
 Parte importante de la identidad de muchos bosques aparece precisamente en:
 - humedad
@@ -134,7 +135,7 @@ una consecuencia natural de trabajar directamente con procesos vegetales reales.
 
 ---
 
-# OBSERVACIÓN Y PRUDENCIA
+## OBSERVACIÓN Y PRUDENCIA
 
 Quercus Flumen no desarrolla Wild desde:
 - claims aromáticos
@@ -158,7 +159,7 @@ el proyecto intenta mantener siempre una interpretación:
 
 ---
 
-# USO EXCLUSIVO EN ACUARIOFILIA
+## USO EXCLUSIVO EN ACUARIOFILIA
 
 Aunque Wild desarrolla perfiles aromáticos vegetales complejos durante la extracción,
 el producto ha sido desarrollado exclusivamente para uso en acuariofilia.
@@ -173,7 +174,7 @@ Wild no se comercializa ni se distribuye como:
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [Transformación y fases](/wild/transformacion-y-fases/)
 

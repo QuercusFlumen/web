@@ -2,6 +2,7 @@
 layout: default
 title: Los ecosistemas no maduran en días
 parent: Observación
+grand_parent: Artículos
 nav_order: 4
 description: Tiempo, estabilidad biológica y evolución progresiva dentro de sistemas naturales
 ---
@@ -31,7 +32,7 @@ Precisamente por ese motivo, muchos sistemas naturales desarrollan estabilidad m
 
 ---
 
-# LA NATURALEZA FUNCIONA MEDIANTE CONTINUIDAD
+## LA NATURALEZA FUNCIONA MEDIANTE CONTINUIDAD
 
 Dentro de un ecosistema maduro, gran parte de los procesos importantes ocurren de forma acumulativa.
 
@@ -51,7 +52,7 @@ Nada aparece completamente terminado de forma inmediata.
 
 ---
 
-# EL AGUA TAMBIÉN MADURA
+## EL AGUA TAMBIÉN MADURA
 
 Dentro de numerosos sistemas acuáticos, el comportamiento del agua evoluciona lentamente.
 
@@ -69,7 +70,7 @@ Muchas veces, parte de esa maduración resulta difícil de observar únicamente 
 
 ---
 
-# MICROBIOLOGÍA Y ADAPTACIÓN PROGRESIVA
+## MICROBIOLOGÍA Y ADAPTACIÓN PROGRESIVA
 
 La microbiología forma parte esencial de numerosos ecosistemas maduros.
 
@@ -91,7 +92,7 @@ Precisamente ahí aparece una de las bases más importantes de muchos sistemas n
 
 ---
 
-# LA TRANSFORMACIÓN VEGETAL NECESITA TIEMPO
+## LA TRANSFORMACIÓN VEGETAL NECESITA TIEMPO
 
 La materia vegetal tampoco desarrolla siempre el mismo comportamiento.
 
@@ -112,7 +113,7 @@ Parte importante de la complejidad ecológica aparece precisamente durante esa t
 
 ---
 
-# EL PROBLEMA DE BUSCAR RESULTADOS RÁPIDOS
+## EL PROBLEMA DE BUSCAR RESULTADOS RÁPIDOS
 
 Muchas veces los sistemas artificiales intentan:
 - acelerar procesos
@@ -136,7 +137,7 @@ Cuando los cambios se producen demasiado rápido, pueden aparecer:
 
 ---
 
-# BLACKWATER Y MADURACIÓN DEL SISTEMA
+## BLACKWATER Y MADURACIÓN DEL SISTEMA
 
 Los sistemas blackwater maduros suelen desarrollar comportamientos profundamente distintos respecto a entornos recién montados.
 
@@ -156,7 +157,7 @@ No mediante impacto inmediato.
 
 ---
 
-# WILD Y EVOLUCIÓN NATURAL
+## WILD Y EVOLUCIÓN NATURAL
 
 Wild nace precisamente observando cómo evolucionan lentamente determinados sistemas naturales dentro del bosque.
 
@@ -181,7 +182,7 @@ Precisamente por ese motivo, Quercus Flumen interpreta Wild desde una lógica pr
 
 ---
 
-# OBSERVAR LOS SISTEMAS DE FORMA MÁS PACIENTE
+## OBSERVAR LOS SISTEMAS DE FORMA MÁS PACIENTE
 
 Quercus Flumen intenta observar los ecosistemas desde una perspectiva más lenta y progresiva.
 
@@ -208,7 +209,7 @@ Aparecen lentamente dentro del tiempo.
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Odum, E. P. — *Fundamentals of Ecology*
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
@@ -218,7 +219,7 @@ Aparecen lentamente dentro del tiempo.
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [La estabilidad ecológica rara vez es inmediata](/articulos/ecologia/la-estabilidad-ecologica-rara-vez-es-inmediata/)
 

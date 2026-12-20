@@ -2,6 +2,7 @@
 layout: default
 title: El tiempo también transforma el agua
 parent: Observación
+grand_parent: Artículos
 nav_order: 2
 description: Evolución progresiva del agua dentro de sistemas naturales y blackwater
 ---
@@ -40,7 +41,7 @@ Parte importante del comportamiento real del agua aparece precisamente de forma 
 
 ---
 
-# EL AGUA NO FUNCIONA DE FORMA AISLADA
+## EL AGUA NO FUNCIONA DE FORMA AISLADA
 
 Dentro de entornos naturales, el agua interactúa constantemente con:
 - suelo
@@ -66,7 +67,7 @@ Precisamente por ese motivo, muchos sistemas naturales desarrollan comportamient
 
 ---
 
-# EL BLACKWATER MADURO
+## EL BLACKWATER MADURO
 
 En muchos sistemas blackwater naturales, parte importante de la complejidad aparece mediante evolución progresiva.
 
@@ -88,7 +89,7 @@ Sino aquella que ha evolucionado lentamente dentro de un sistema equilibrado.
 
 ---
 
-# MATERIA ORGÁNICA Y EVOLUCIÓN
+## MATERIA ORGÁNICA Y EVOLUCIÓN
 
 La materia orgánica disuelta tampoco permanece completamente igual dentro del tiempo.
 
@@ -108,7 +109,7 @@ Parte importante de los sistemas blackwater maduros parece desarrollarse precisa
 
 ---
 
-# ESTABILIDAD FRENTE A IMPACTO
+## ESTABILIDAD FRENTE A IMPACTO
 
 Muchos cambios rápidos pueden modificar el agua de forma intensa.
 
@@ -130,7 +131,7 @@ Precisamente ahí comenzó a desarrollarse una de las bases observacionales más
 
 ---
 
-# EL TIEMPO COMO PARTE DEL SISTEMA
+## EL TIEMPO COMO PARTE DEL SISTEMA
 
 Dentro de muchos ecosistemas naturales, el tiempo no actúa únicamente como una consecuencia.
 
@@ -152,7 +153,7 @@ Parte importante de la complejidad ecológica aparece precisamente a través de 
 
 ---
 
-# WILD Y EVOLUCIÓN PROGRESIVA
+## WILD Y EVOLUCIÓN PROGRESIVA
 
 Wild nace precisamente observando cómo evolucionan lentamente determinados perfiles orgánicos dentro del agua.
 
@@ -174,7 +175,7 @@ Precisamente por ese motivo, Wild no se interpreta dentro de Quercus Flumen como
 
 ---
 
-# OBSERVAR EL AGUA DE FORMA DISTINTA
+## OBSERVAR EL AGUA DE FORMA DISTINTA
 
 Quercus Flumen intenta observar el agua desde una perspectiva más amplia y progresiva.
 
@@ -199,7 +200,7 @@ Y muchas veces, parte de los cambios más importantes aparecen precisamente de f
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
 - Findlay, S. & Sinsabaugh, R. — *Aquatic Ecosystems: Interactivity of Dissolved Organic Matter*
@@ -209,7 +210,7 @@ Y muchas veces, parte de los cambios más importantes aparecen precisamente de f
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 

@@ -2,6 +2,7 @@
 layout: default
 title: La microbiología no desaparece en invierno
 parent: Ecología estructural
+grand_parent: Artículos
 nav_order: 6
 description: Actividad microbiológica lenta y transformación orgánica durante el invierno
 ---
@@ -35,7 +36,7 @@ Pero eso no significa necesariamente que la transformación desaparezca.
 
 ---
 
-# EL BOSQUE CONTINÚA EVOLUCIONANDO
+## EL BOSQUE CONTINÚA EVOLUCIONANDO
 
 Durante el invierno,
 gran parte de la materia vegetal permanece expuesta continuamente a:
@@ -65,7 +66,7 @@ La transformación sigue ocurriendo:
 
 ---
 
-# MICROBIOLOGÍA LENTA
+## MICROBIOLOGÍA LENTA
 
 Con el tiempo,
 Quercus Flumen comenzó a observar que:
@@ -99,7 +100,7 @@ Precisamente ahí comenzó a reforzarse una idea importante dentro del proyecto:
 
 ---
 
-# HUMEDAD, OXÍGENO Y ESTABILIDAD
+## HUMEDAD, OXÍGENO Y ESTABILIDAD
 
 Parte importante del comportamiento ecológico del invierno parece depender de:
 - humedad persistente
@@ -127,7 +128,7 @@ pero lo hace desde:
 
 ---
 
-# EL FRÍO COMO FILTRO ECOLÓGICO
+## EL FRÍO COMO FILTRO ECOLÓGICO
 
 Dentro de procesos rápidos o muy agresivos,
 la transformación vegetal puede evolucionar hacia dinámicas completamente distintas.
@@ -158,7 +159,7 @@ Precisamente ahí comenzó a reforzarse una de las ideas más importantes de Que
 
 ---
 
-# LA TRANSFORMACIÓN NO SIEMPRE NECESITA VELOCIDAD
+## LA TRANSFORMACIÓN NO SIEMPRE NECESITA VELOCIDAD
 
 Con frecuencia,
 la transformación orgánica suele asociarse a:
@@ -183,7 +184,7 @@ Parte importante de la complejidad ecológica probablemente aparece precisamente
 
 ---
 
-# WILD Y LOS PROCESOS LENTOS
+## WILD Y LOS PROCESOS LENTOS
 
 Las fases desarrolladas posteriormente dentro de Wild evolucionan principalmente entre:
 - otoño
@@ -209,7 +210,7 @@ parte importante del comportamiento final del producto probablemente también de
 
 ---
 
-# UNA OBSERVACIÓN TODAVÍA ABIERTA
+## UNA OBSERVACIÓN TODAVÍA ABIERTA
 
 Gran parte de estas interpretaciones continúan desarrollándose actualmente desde:
 - observación prolongada
@@ -233,7 +234,7 @@ una línea observacional abierta alrededor de:
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Schimel, J. P. & Clein, J. S. — *Microbial response to freeze-thaw cycles in tundra and taiga soils*
 - Matzner, E. & Borken, W. — *Do freeze-thaw events enhance C and N losses from soils of different ecosystems?*
@@ -243,7 +244,7 @@ una línea observacional abierta alrededor de:
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El frío también transforma la materia vegetal](../ecologia-estructural/el-frio-tambien-transforma-la-materia-vegetal.md)
 

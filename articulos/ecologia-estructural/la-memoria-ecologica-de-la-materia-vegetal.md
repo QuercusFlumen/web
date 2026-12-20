@@ -2,6 +2,7 @@
 layout: default
 title: La memoria ecológica de la materia vegetal
 parent: Ecología estructural
+grand_parent: Artículos
 nav_order: 2
 description: Cómo el recorrido ecológico de la materia vegetal modifica su comportamiento posterior dentro del agua
 ---
@@ -25,7 +26,7 @@ Sin embargo, determinadas observaciones comenzaron a sugerir algo mucho más com
 
 ---
 
-# DOS MATERIALES APARENTEMENTE SIMILARES
+## DOS MATERIALES APARENTEMENTE SIMILARES
 
 Parte importante de esta reflexión apareció observando materiales vegetales que visualmente parecían muy próximos entre sí.
 
@@ -55,7 +56,7 @@ Y el comportamiento general del sistema también parecía modificarse.
 
 ---
 
-# EL BOSQUE COMO PROCESO
+## EL BOSQUE COMO PROCESO
 
 Con el tiempo comenzó a resultar evidente que:
 el bosque no transforma la materia vegetal únicamente mediante degradación visible.
@@ -78,7 +79,7 @@ Cada una de esas etapas parece modificar lentamente el comportamiento posterior 
 
 ---
 
-# LA IMPORTANCIA DEL RECORRIDO
+## LA IMPORTANCIA DEL RECORRIDO
 
 Una de las ideas más importantes que comenzó a surgir dentro de Quercus Flumen fue:
 el recorrido ecológico probablemente deja huella.
@@ -104,7 +105,7 @@ Precisamente ahí comenzó a aparecer una reflexión profundamente importante pa
 
 ---
 
-# TIEMPO Y TRANSFORMACIÓN
+## TIEMPO Y TRANSFORMACIÓN
 
 Dentro del bosque,
 el tiempo no actúa simplemente como espera.
@@ -129,7 +130,7 @@ Pero sus efectos pueden terminar apareciendo posteriormente dentro del agua.
 
 ---
 
-# MÁS ALLÁ DEL ASPECTO VISUAL
+## MÁS ALLÁ DEL ASPECTO VISUAL
 
 Con el tiempo, Quercus Flumen comenzó a observar que:
 el aspecto visible de una hoja no siempre explica completamente su comportamiento posterior.
@@ -149,7 +150,7 @@ la naturaleza probablemente construye procesos mucho más complejos de lo que in
 
 ---
 
-# WILD Y LA OBSERVACIÓN DEL PROCESO
+## WILD Y LA OBSERVACIÓN DEL PROCESO
 
 Parte importante del desarrollo de Wild terminó reforzando precisamente esta línea observacional.
 
@@ -176,7 +177,7 @@ Y probablemente una de las ideas más profundas que terminó apareciendo durante
 
 ---
 
-# UNA OBSERVACIÓN TODAVÍA ABIERTA
+## UNA OBSERVACIÓN TODAVÍA ABIERTA
 
 Quercus Flumen no interpreta estas observaciones como afirmaciones científicas cerradas.
 
@@ -196,7 +197,7 @@ una línea observacional abierta y todavía en evolución.
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Stevenson, F. J. — *Humus Chemistry*
 - Paul, E. A. — *Soil Microbiology, Ecology and Biochemistry*
@@ -206,7 +207,7 @@ una línea observacional abierta y todavía en evolución.
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El proceso importa más que el resultado visible](../ecologia-estructural/el-proceso-importa-mas-que-el-resultado-visible.md)
 

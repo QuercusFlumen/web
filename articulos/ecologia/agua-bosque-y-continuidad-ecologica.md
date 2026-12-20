@@ -2,6 +2,7 @@
 layout: default
 title: Agua, bosque y continuidad ecológica
 parent: Ecología
+grand_parent: Artículos
 nav_order: 4
 description: Relación entre agua, bosque y transformación natural dentro del ecosistema
 ---
@@ -31,7 +32,7 @@ Precisamente por ese motivo, el comportamiento del agua no puede comprenderse co
 
 ---
 
-# EL BOSQUE MODIFICA EL AGUA
+## EL BOSQUE MODIFICA EL AGUA
 
 Dentro de un robledal maduro, el agua evoluciona continuamente mientras interactúa con:
 - hojas
@@ -55,7 +56,7 @@ Parte importante de la complejidad observada dentro de muchos sistemas naturales
 
 ---
 
-# EL SUELO COMO MEMORIA DEL BOSQUE
+## EL SUELO COMO MEMORIA DEL BOSQUE
 
 El suelo forestal acumula lentamente años de transformación vegetal.
 
@@ -78,7 +79,7 @@ en la continuidad lenta de todos esos procesos superpuestos.
 
 ---
 
-# HUMEDAD Y ESTABILIDAD
+## HUMEDAD Y ESTABILIDAD
 
 La humedad modifica profundamente el comportamiento del ecosistema.
 
@@ -99,7 +100,7 @@ Gran parte de su estabilidad aparece precisamente mediante continuidad y evoluci
 
 ---
 
-# EL AGUA TAMBIÉN EVOLUCIONA
+## EL AGUA TAMBIÉN EVOLUCIONA
 
 A medida que el agua interactúa con:
 - transformación vegetal
@@ -122,7 +123,7 @@ Muchas veces, parte de esa complejidad no resulta visible inmediatamente.
 
 ---
 
-# CONTINUIDAD ECOLÓGICA
+## CONTINUIDAD ECOLÓGICA
 
 Dentro de numerosos ecosistemas maduros, la estabilidad no aparece como un estado completamente inmóvil.
 
@@ -145,7 +146,7 @@ la continuidad ecológica.
 
 ---
 
-# EL BOSQUE COMO SISTEMA VIVO
+## EL BOSQUE COMO SISTEMA VIVO
 
 Quercus Flumen no interpreta el bosque únicamente como paisaje.
 
@@ -169,7 +170,7 @@ Parte importante del proyecto nace precisamente observando esa continuidad real 
 
 ---
 
-# WILD Y OBSERVACIÓN DEL ENTORNO
+## WILD Y OBSERVACIÓN DEL ENTORNO
 
 Wild nace intentando reinterpretar parte de los comportamientos observados durante años dentro del bosque.
 
@@ -194,7 +195,7 @@ Precisamente ahí comenzó a desarrollarse una parte fundamental de la identidad
 
 ---
 
-# OBSERVAR EL AGUA DE FORMA MÁS AMPLIA
+## OBSERVAR EL AGUA DE FORMA MÁS AMPLIA
 
 Muchas veces el agua se analiza únicamente desde:
 - parámetros rápidos
@@ -217,7 +218,7 @@ Y muchas veces, comprender el agua implica también comprender el ecosistema que
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Odum, E. P. — *Fundamentals of Ecology*
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
@@ -227,7 +228,7 @@ Y muchas veces, comprender el agua implica también comprender el ecosistema que
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 

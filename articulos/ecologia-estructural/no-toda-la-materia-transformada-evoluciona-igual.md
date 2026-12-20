@@ -2,6 +2,7 @@
 layout: default
 title: No toda la materia transformada evoluciona igual
 parent: Ecología estructural
+grand_parent: Artículos
 nav_order: 3
 description: Cómo el contexto ecológico modifica la evolución real de la materia vegetal
 ---
@@ -44,7 +45,7 @@ dos materiales aparentemente similares pueden desarrollar evoluciones profundame
 
 ---
 
-# EL BOSQUE NO TRANSFORMA TODO IGUAL
+## EL BOSQUE NO TRANSFORMA TODO IGUAL
 
 Dentro de un mismo robledal,
 la hoja nunca evoluciona exactamente igual en todos los lugares.
@@ -67,7 +68,7 @@ el proceso ecológico desarrollado debajo de la superficie puede ser profundamen
 
 ---
 
-# MICROECOSISTEMAS DE TRANSFORMACIÓN
+## MICROECOSISTEMAS DE TRANSFORMACIÓN
 
 Con el tiempo, Quercus Flumen comenzó a observar que:
 cada acumulación vegetal parece desarrollar su propio microecosistema de transformación.
@@ -91,7 +92,7 @@ Evoluciona interactuando continuamente con el entorno que la rodea.
 
 ---
 
-# LA IMPORTANCIA DEL OXÍGENO Y LA HUMEDAD
+## LA IMPORTANCIA DEL OXÍGENO Y LA HUMEDAD
 
 Uno de los factores más importantes dentro de estos procesos parece ser:
 la relación entre humedad y oxigenación.
@@ -117,7 +118,7 @@ procesos aparentemente similares pueden terminar desarrollando perfiles orgánic
 
 ---
 
-# MÁS ALLÁ DE LA APARIENCIA
+## MÁS ALLÁ DE LA APARIENCIA
 
 Con el tiempo comenzó a resultar evidente que:
 el aspecto visual de una materia vegetal no siempre refleja completamente el proceso ecológico que ha atravesado.
@@ -145,7 +146,7 @@ Precisamente ahí comenzó a reforzarse una de las observaciones más importante
 
 ---
 
-# LA NATURALEZA COMO SISTEMA COMPLEJO
+## LA NATURALEZA COMO SISTEMA COMPLEJO
 
 Dentro del bosque,
 prácticamente ningún proceso ocurre de forma uniforme.
@@ -175,7 +176,7 @@ la realidad ecológica resulta mucho más compleja de lo que inicialmente parece
 
 ---
 
-# WILD Y EL RESPETO POR EL PROCESO NATURAL
+## WILD Y EL RESPETO POR EL PROCESO NATURAL
 
 Parte importante del desarrollo de Wild terminó reforzando precisamente esta línea observacional.
 
@@ -201,7 +202,7 @@ Precisamente ahí comenzó a consolidarse una de las bases más importantes de Q
 
 ---
 
-# UNA OBSERVACIÓN TODAVÍA ABIERTA
+## UNA OBSERVACIÓN TODAVÍA ABIERTA
 
 Gran parte de estas observaciones continúan desarrollándose actualmente desde:
 - experiencia acumulada
@@ -220,7 +221,7 @@ una línea observacional abierta alrededor del comportamiento real de la materia
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Swift, M. J. et al. — *Decomposition in Terrestrial Ecosystems*
 - Paul, E. A. — *Soil Microbiology, Ecology and Biochemistry*
@@ -230,7 +231,7 @@ una línea observacional abierta alrededor del comportamiento real de la materia
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El proceso importa más que el resultado visible](../ecologia-estructural/el-proceso-importa-mas-que-el-resultado-visible.md)
 

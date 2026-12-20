@@ -2,6 +2,7 @@
 layout: default
 title: "La diversidad molecular del DOM"
 parent: DOM
+grand_parent: Artículos
 nav_order: 10
 description: "Por qué la concentración de materia orgánica disuelta no basta para conocer su composición, diversidad molecular y comportamiento en el agua."
 ---

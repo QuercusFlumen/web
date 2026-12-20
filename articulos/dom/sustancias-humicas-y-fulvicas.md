@@ -2,6 +2,7 @@
 layout: default
 title: "Sustancias húmicas y fúlvicas"
 parent: DOM
+grand_parent: Artículos
 nav_order: 11
 description: "Qué significan realmente las fracciones húmicas y fúlvicas, cómo se identifican y qué debate científico existe sobre su formación y persistencia."
 ---

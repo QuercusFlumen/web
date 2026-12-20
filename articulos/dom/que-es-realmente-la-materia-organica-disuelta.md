@@ -2,6 +2,7 @@
 layout: default
 title: Qué es realmente la materia orgánica disuelta
 parent: DOM
+grand_parent: Artículos
 nav_order: 1
 description: DOM, transformación vegetal y complejidad orgánica dentro del agua
 ---
@@ -33,7 +34,7 @@ La materia orgánica disuelta forma parte activa de muchos procesos ecológicos,
 
 ---
 
-# EL AGUA CONTIENE MUCHO MÁS QUE MINERALES
+## EL AGUA CONTIENE MUCHO MÁS QUE MINERALES
 
 Muchas veces el agua se interpreta únicamente desde:
 - pH
@@ -55,7 +56,7 @@ Parte importante del comportamiento del agua nace precisamente de esa complejida
 
 ---
 
-# EL ORIGEN DE LA DOM
+## EL ORIGEN DE LA DOM
 
 Dentro de muchos entornos forestales y blackwater, la materia orgánica disuelta surge principalmente mediante:
 - transformación vegetal
@@ -82,7 +83,7 @@ Precisamente ahí comienza a desarrollarse gran parte de la complejidad de la DO
 
 ---
 
-# LA DOM NO ES UNA ESTRUCTURA FIJA
+## LA DOM NO ES UNA ESTRUCTURA FIJA
 
 La materia orgánica disuelta cambia continuamente dentro del tiempo.
 
@@ -99,7 +100,7 @@ Precisamente por ese motivo, numerosos sistemas naturales maduros presentan comp
 
 ---
 
-# MICROBIOLOGÍA Y MATERIA ORGÁNICA
+## MICROBIOLOGÍA Y MATERIA ORGÁNICA
 
 La microbiología mantiene una relación continua con la DOM.
 
@@ -120,7 +121,7 @@ Parte importante de la estabilidad ecológica de muchos sistemas naturales apare
 
 ---
 
-# EL PROBLEMA DE REDUCIR TODO A COLOR
+## EL PROBLEMA DE REDUCIR TODO A COLOR
 
 Muchas veces la materia orgánica disuelta se interpreta únicamente desde:
 - intensidad visual
@@ -142,7 +143,7 @@ La complejidad de la DOM rara vez puede comprenderse únicamente desde la aparie
 
 ---
 
-# BLACKWATER Y COMPLEJIDAD ORGÁNICA
+## BLACKWATER Y COMPLEJIDAD ORGÁNICA
 
 Los sistemas blackwater naturales suelen desarrollar perfiles extremadamente ricos en materia orgánica disuelta.
 
@@ -163,7 +164,7 @@ Precisamente por ese motivo, muchos blackwater maduros desarrollan dinámicas mu
 
 ---
 
-# WILD Y MATERIA ORGÁNICA DISUELTA
+## WILD Y MATERIA ORGÁNICA DISUELTA
 
 Wild nace precisamente intentando trabajar desde:
 - complejidad orgánica
@@ -184,7 +185,7 @@ Parte importante de su comportamiento aparece precisamente mientras el entorno d
 
 ---
 
-# OBSERVAR EL AGUA MÁS ALLÁ DE LO VISIBLE
+## OBSERVAR EL AGUA MÁS ALLÁ DE LO VISIBLE
 
 Quercus Flumen intenta observar el agua desde una perspectiva más amplia y ecológica.
 
@@ -207,7 +208,7 @@ Porque muchas veces, parte de la complejidad más importante del agua es precisa
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
 - Thurman, E. M. — *Organic Geochemistry of Natural Waters*
@@ -217,7 +218,7 @@ Porque muchas veces, parte de la complejidad más importante del agua es precisa
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [DOM y estabilidad biológica](/articulos/dom/dom-y-estabilidad-biologica/)
 

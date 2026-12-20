@@ -2,6 +2,7 @@
 layout: default
 title: El valor de la transformación lenta
 parent: Ecología
+grand_parent: Artículos
 nav_order: 1
 description: Tiempo, transformación vegetal y estabilidad ecológica dentro de sistemas naturales
 ---
@@ -32,7 +33,7 @@ Gran parte de los comportamientos más complejos aparecen precisamente a través
 
 ---
 
-# EL BOSQUE COMO SISTEMA LENTO
+## EL BOSQUE COMO SISTEMA LENTO
 
 Dentro de un robledal maduro, la transformación vegetal ocurre continuamente.
 
@@ -58,7 +59,7 @@ Parte importante de la estabilidad natural del entorno nace precisamente de esa 
 
 ---
 
-# LA HOJA NUNCA PERMANECE IGUAL
+## LA HOJA NUNCA PERMANECE IGUAL
 
 Una hoja recién caída no se comporta igual que una hoja que ha pasado semanas o meses dentro del bosque.
 
@@ -84,7 +85,7 @@ Precisamente ahí comenzó a desarrollarse una de las bases observacionales más
 
 ---
 
-# EL AGUA TAMBIÉN EVOLUCIONA
+## EL AGUA TAMBIÉN EVOLUCIONA
 
 Muchas veces se interpreta el agua únicamente desde parámetros inmediatos:
 - color
@@ -110,7 +111,7 @@ Parte importante de los sistemas blackwater maduros aparece precisamente de form
 
 ---
 
-# ESTABILIDAD FRENTE A IMPACTO
+## ESTABILIDAD FRENTE A IMPACTO
 
 Muchos procesos rápidos pueden generar cambios muy intensos dentro del agua.
 
@@ -132,7 +133,7 @@ La estabilidad ecológica rara vez aparece mediante impactos bruscos o completam
 
 ---
 
-# EL PROBLEMA DE ACELERAR LA NATURALEZA
+## EL PROBLEMA DE ACELERAR LA NATURALEZA
 
 Parte importante de la naturaleza funciona mediante:
 - tiempo
@@ -158,7 +159,7 @@ Precisamente por ese motivo, Quercus Flumen da tanta importancia a:
 
 ---
 
-# LO ARTESANAL Y LO LENTO
+## LO ARTESANAL Y LO LENTO
 
 Quercus Flumen trabaja desde una lógica profundamente observacional y artesanal.
 
@@ -183,7 +184,7 @@ Parte importante de Wild nace precisamente desde esa manera de trabajar.
 
 ---
 
-# WILD Y TRANSFORMACIÓN PROGRESIVA
+## WILD Y TRANSFORMACIÓN PROGRESIVA
 
 Wild no intenta reproducir artificialmente un entorno natural de forma inmediata.
 
@@ -202,7 +203,7 @@ Precisamente por ese motivo, gran parte del comportamiento de Wild aparece de fo
 
 ---
 
-# CONTINUIDAD ECOLÓGICA
+## CONTINUIDAD ECOLÓGICA
 
 Dentro del bosque, la naturaleza continúa transformándose constantemente.
 
@@ -230,7 +231,7 @@ Aparecen lentamente.
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Odum, E. P. — *Fundamentals of Ecology*
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
@@ -240,7 +241,7 @@ Aparecen lentamente.
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 

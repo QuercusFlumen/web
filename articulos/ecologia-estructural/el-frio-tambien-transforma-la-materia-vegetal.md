@@ -2,6 +2,7 @@
 layout: default
 title: El frío también transforma la materia vegetal
 parent: Ecología estructural
+grand_parent: Artículos
 nav_order: 5
 description: Hielo, humedad y transformación lenta dentro del entorno forestal
 ---
@@ -30,7 +31,7 @@ también transforma.
 
 ---
 
-# EL INVIERNO DENTRO DEL ROBLEDAL
+## EL INVIERNO DENTRO DEL ROBLEDAL
 
 Dentro del entorno de la Sierra de Francia,
 gran parte de la evolución de la materia vegetal ocurre precisamente durante:
@@ -59,7 +60,7 @@ Simplemente evoluciona bajo dinámicas distintas.
 
 ---
 
-# EL HIELO NO ES PASIVO
+## EL HIELO NO ES PASIVO
 
 Con el tiempo,
 Quercus Flumen comenzó a observar que:
@@ -89,7 +90,7 @@ sus efectos pueden terminar apareciendo posteriormente en:
 
 ---
 
-# FRÍO Y MICROBIOLOGÍA
+## FRÍO Y MICROBIOLOGÍA
 
 Con frecuencia,
 el invierno se interpreta como una interrupción microbiológica completa.
@@ -117,7 +118,7 @@ Parece modificar la forma en la que esa transformación continúa desarrollándo
 
 ---
 
-# PROCESOS MÁS LENTOS Y PROGRESIVOS
+## PROCESOS MÁS LENTOS Y PROGRESIVOS
 
 Una de las observaciones más importantes desarrolladas dentro de Quercus Flumen es:
 la velocidad probablemente modifica profundamente el comportamiento final de la materia vegetal.
@@ -150,7 +151,7 @@ Precisamente ahí comenzó a reforzarse una de las ideas más importantes del pr
 
 ---
 
-# EL CLIMA COMO PARTE DEL PROCESO
+## EL CLIMA COMO PARTE DEL PROCESO
 
 Con el tiempo comenzó a resultar evidente que:
 el clima probablemente no actúa únicamente como contexto ambiental.
@@ -174,7 +175,7 @@ Sino como parte activa del propio proceso natural de transformación.
 
 ---
 
-# WILD Y LA TRANSFORMACIÓN ESTACIONAL
+## WILD Y LA TRANSFORMACIÓN ESTACIONAL
 
 Parte importante de las fases desarrolladas posteriormente dentro de Wild evolucionan precisamente entre:
 - otoño
@@ -200,7 +201,7 @@ parte importante del comportamiento final del producto probablemente también de
 
 ---
 
-# UNA OBSERVACIÓN TODAVÍA ABIERTA
+## UNA OBSERVACIÓN TODAVÍA ABIERTA
 
 Gran parte de estas interpretaciones continúan desarrollándose actualmente desde:
 - observación prolongada
@@ -224,7 +225,7 @@ una línea observacional abierta alrededor de:
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Schimel, J. P. & Clein, J. S. — *Microbial response to freeze-thaw cycles in tundra and taiga soils*
 - Matzner, E. & Borken, W. — *Do freeze-thaw events enhance C and N losses from soils of different ecosystems?*
@@ -234,7 +235,7 @@ una línea observacional abierta alrededor de:
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [Tiempo, secuencia y transformación natural](../ecologia-estructural/tiempo-secuencia-y-transformacion-natural.md)
 

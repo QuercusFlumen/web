@@ -2,6 +2,7 @@
 layout: default
 title: Artesanal no significa simple
 parent: Ecología
+grand_parent: Artículos
 nav_order: 2
 description: Observación, transformación vegetal y complejidad dentro de procesos artesanales
 ---
@@ -29,7 +30,7 @@ Puede significar:
 
 ---
 
-# OBSERVAR ANTES DE PRODUCIR
+## OBSERVAR ANTES DE PRODUCIR
 
 Parte importante de Quercus Flumen no comenzó produciendo nada.
 
@@ -52,7 +53,7 @@ Precisamente ahí comenzó a desarrollarse gran parte de la base observacional d
 
 ---
 
-# LA NATURALEZA NO FUNCIONA DE FORMA LINEAL
+## LA NATURALEZA NO FUNCIONA DE FORMA LINEAL
 
 Dentro del bosque, la transformación vegetal rara vez sigue comportamientos completamente uniformes.
 
@@ -73,7 +74,7 @@ aprender a observar cuidadosamente esa complejidad.
 
 ---
 
-# TRANSFORMACIÓN VEGETAL Y SELECCIÓN
+## TRANSFORMACIÓN VEGETAL Y SELECCIÓN
 
 Wild se desarrolla exclusivamente a partir de hoja de *Quercus pyrenaica* en distintas fases de transformación y maduración vegetal.
 
@@ -98,7 +99,7 @@ Es preservar determinados comportamientos observados durante la transformación 
 
 ---
 
-# COMPLEJIDAD NO SIGNIFICA CAOS
+## COMPLEJIDAD NO SIGNIFICA CAOS
 
 Muchas veces los sistemas naturales complejos desarrollan comportamientos extremadamente ricos sin dejar de mantener determinados equilibrios.
 
@@ -115,7 +116,7 @@ Parte importante del trabajo consiste en:
 
 ---
 
-# EL PROBLEMA DE LA SIMPLIFICACIÓN INDUSTRIAL
+## EL PROBLEMA DE LA SIMPLIFICACIÓN INDUSTRIAL
 
 Muchos procesos industriales necesitan:
 - uniformidad extrema

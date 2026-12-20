@@ -2,6 +2,7 @@
 layout: default
 title: Blackwater no significa solo agua oscura
 parent: Blackwater
+grand_parent: Artículos
 nav_order: 1
 description: Complejidad orgánica, estabilidad y evolución natural dentro de sistemas blackwater
 ---
@@ -35,7 +36,7 @@ Detrás de esa coloración interactúan continuamente:
 
 ---
 
-# EL COLOR ES SOLO LA SUPERFICIE
+## EL COLOR ES SOLO LA SUPERFICIE
 
 La coloración del agua puede indicar presencia de:
 - compuestos fenólicos
@@ -61,7 +62,7 @@ Dos aguas visualmente similares pueden desarrollar comportamientos completamente
 
 ---
 
-# EL AGUA EVOLUCIONA CONTINUAMENTE
+## EL AGUA EVOLUCIONA CONTINUAMENTE
 
 Dentro de numerosos sistemas blackwater naturales, el agua cambia lentamente mientras interactúa con:
 - hojas
@@ -84,7 +85,7 @@ Parte importante del blackwater maduro aparece precisamente mediante continuidad
 
 ---
 
-# MICROBIOLOGÍA Y COMPLEJIDAD ORGÁNICA
+## MICROBIOLOGÍA Y COMPLEJIDAD ORGÁNICA
 
 La microbiología forma parte esencial de numerosos entornos blackwater.
 
@@ -106,7 +107,7 @@ Parte importante de su complejidad ocurre silenciosamente dentro del entorno bio
 
 ---
 
-# EL PROBLEMA DE INTERPRETAR EL BLACKWATER SOLO DESDE EL PH
+## EL PROBLEMA DE INTERPRETAR EL BLACKWATER SOLO DESDE EL PH
 
 Muchas veces el blackwater también se simplifica únicamente desde:
 - acidez
@@ -128,7 +129,7 @@ Precisamente por ese motivo, muchos sistemas aparentemente similares pueden comp
 
 ---
 
-# ESTABILIDAD FRENTE A IMPACTO
+## ESTABILIDAD FRENTE A IMPACTO
 
 Muchos cambios rápidos pueden generar:
 - coloración intensa
@@ -153,7 +154,7 @@ Parte importante de la profundidad del blackwater aparece precisamente mediante 
 
 ---
 
-# EL BOSQUE Y EL AGUA
+## EL BOSQUE Y EL AGUA
 
 Dentro de numerosos entornos forestales, agua y bosque permanecen profundamente conectados.
 
@@ -175,7 +176,7 @@ Precisamente ahí comenzó a desarrollarse gran parte de la interpretación obse
 
 ---
 
-# WILD Y EL BLACKWATER COMO SISTEMA
+## WILD Y EL BLACKWATER COMO SISTEMA
 
 Wild no se desarrolla únicamente buscando oscurecer el agua.
 
@@ -196,7 +197,7 @@ No únicamente como una estética visual.
 
 ---
 
-# OBSERVAR EL BLACKWATER DE FORMA MÁS AMPLIA
+## OBSERVAR EL BLACKWATER DE FORMA MÁS AMPLIA
 
 Quercus Flumen intenta observar estos sistemas desde una perspectiva más ecológica y progresiva.
 
@@ -219,7 +220,7 @@ Porque muchas veces, la parte más compleja del blackwater no es la que más se 
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
 - Hessen, D. O. — *Dissolved Organic Carbon in Aquatic Systems*
@@ -229,7 +230,7 @@ Porque muchas veces, la parte más compleja del blackwater no es la que más se 
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [Qué ocurre realmente en un blackwater maduro](/articulos/blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
 

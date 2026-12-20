@@ -2,6 +2,7 @@
 layout: default
 title: Qué ocurre realmente en un blackwater maduro
 parent: Blackwater
+grand_parent: Artículos
 nav_order: 2
 description: Evolución progresiva, estabilidad y complejidad orgánica dentro de sistemas blackwater maduros
 ---
@@ -33,7 +34,7 @@ Parte importante del blackwater aparece precisamente mediante evolución lenta y
 
 ---
 
-# EL AGUA CAMBIA CON EL TIEMPO
+## EL AGUA CAMBIA CON EL TIEMPO
 
 Dentro de sistemas naturales maduros, el agua no permanece completamente igual.
 
@@ -58,7 +59,7 @@ Se desarrollan progresivamente durante semanas, meses o incluso estaciones compl
 
 ---
 
-# MATERIA ORGÁNICA Y COMPLEJIDAD
+## MATERIA ORGÁNICA Y COMPLEJIDAD
 
 En un blackwater maduro, la materia orgánica disuelta suele desarrollar perfiles progresivamente más complejos.
 
@@ -80,7 +81,7 @@ Depende de cómo el sistema evoluciona lentamente dentro del tiempo.
 
 ---
 
-# MICROBIOLOGÍA Y ESTABILIDAD
+## MICROBIOLOGÍA Y ESTABILIDAD
 
 La microbiología forma parte esencial de muchos sistemas blackwater maduros.
 
@@ -98,7 +99,7 @@ Precisamente por ese motivo, muchos sistemas maduros suelen comportarse de forma
 
 ---
 
-# EL PROBLEMA DE CONFUNDIR IMPACTO CON MADUREZ
+## EL PROBLEMA DE CONFUNDIR IMPACTO CON MADUREZ
 
 Muchos sistemas pueden generar:
 - coloración intensa
@@ -125,7 +126,7 @@ Precisamente ahí aparece una de las diferencias más importantes entre impacto 
 
 ---
 
-# EL PAPEL DEL TIEMPO
+## EL PAPEL DEL TIEMPO
 
 Dentro de muchos entornos naturales complejos, el tiempo actúa como parte activa del sistema.
 
@@ -145,7 +146,7 @@ Parte importante de la profundidad de un blackwater maduro nace precisamente de 
 
 ---
 
-# WILD Y LOS SISTEMAS MADUROS
+## WILD Y LOS SISTEMAS MADUROS
 
 Wild nace precisamente observando cómo determinados perfiles orgánicos evolucionan dentro del tiempo.
 
@@ -169,7 +170,7 @@ No como una simple coloración del agua.
 
 ---
 
-# OBSERVAR LA MADUREZ DEL SISTEMA
+## OBSERVAR LA MADUREZ DEL SISTEMA
 
 Muchas veces, los sistemas más complejos y equilibrados desarrollan comportamientos difíciles de medir únicamente mediante parámetros rápidos.
 
@@ -187,7 +188,7 @@ Precisamente por ese motivo, Quercus Flumen intenta observar estos sistemas desd
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
 - Findlay, S. & Sinsabaugh, R. — *Aquatic Ecosystems: Interactivity of Dissolved Organic Matter*
@@ -197,7 +198,7 @@ Precisamente por ese motivo, Quercus Flumen intenta observar estos sistemas desd
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 

@@ -2,6 +2,7 @@
 layout: default
 title: DOM y estabilidad biológica
 parent: DOM
+grand_parent: Artículos
 nav_order: 3
 description: Materia orgánica disuelta, microbiología y estabilidad progresiva dentro del agua
 ---
@@ -33,7 +34,7 @@ Precisamente por ese motivo, parte importante de su comportamiento aparece lenta
 
 ---
 
-# EL AGUA COMO ENTORNO VIVO
+## EL AGUA COMO ENTORNO VIVO
 
 Dentro de sistemas naturales complejos, el agua no actúa como un medio completamente aislado o químicamente estático.
 
@@ -52,7 +53,7 @@ La materia orgánica disuelta forma parte activa de esa dinámica.
 
 ---
 
-# MICROBIOLOGÍA Y ENTORNO ORGÁNICO
+## MICROBIOLOGÍA Y ENTORNO ORGÁNICO
 
 La microbiología acuática mantiene una relación continua con la materia orgánica presente dentro del agua.
 
@@ -74,7 +75,7 @@ Parte importante de muchos ecosistemas maduros parece surgir precisamente de esa
 
 ---
 
-# ESTABILIDAD NO SIGNIFICA AUSENCIA DE ACTIVIDAD
+## ESTABILIDAD NO SIGNIFICA AUSENCIA DE ACTIVIDAD
 
 Muchas veces la estabilidad se interpreta como:
 - inmovilidad
@@ -94,7 +95,7 @@ La estabilidad ecológica muchas veces aparece precisamente cuando:
 
 ---
 
-# EL PAPEL DE LA TRANSFORMACIÓN VEGETAL
+## EL PAPEL DE LA TRANSFORMACIÓN VEGETAL
 
 La transformación vegetal modifica continuamente el comportamiento de la materia orgánica dentro del agua.
 
@@ -117,7 +118,7 @@ Precisamente ahí aparece una de las bases más importantes de la interpretació
 
 ---
 
-# EL PROBLEMA DE LOS CAMBIOS BRUSCOS
+## EL PROBLEMA DE LOS CAMBIOS BRUSCOS
 
 Muchos impactos rápidos pueden modificar intensamente:
 - coloración
@@ -138,7 +139,7 @@ En numerosos entornos naturales, parte importante de la estabilidad aparece medi
 
 ---
 
-# WILD Y COMPLEJIDAD ORGÁNICA
+## WILD Y COMPLEJIDAD ORGÁNICA
 
 Wild nace precisamente observando cómo determinados perfiles orgánicos evolucionan progresivamente dentro del agua.
 
@@ -164,7 +165,7 @@ No como una condición completamente estática o inmediata.
 
 ---
 
-# OBSERVAR LA ESTABILIDAD DE FORMA DISTINTA
+## OBSERVAR LA ESTABILIDAD DE FORMA DISTINTA
 
 Quercus Flumen intenta interpretar la estabilidad desde una perspectiva más ecológica y progresiva.
 
@@ -187,7 +188,7 @@ Porque muchas veces, parte de la estabilidad más profunda aparece precisamente 
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
 - Findlay, S. & Sinsabaugh, R. — *Aquatic Ecosystems: Interactivity of Dissolved Organic Matter*
@@ -197,7 +198,7 @@ Porque muchas veces, parte de la estabilidad más profunda aparece precisamente 
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El tiempo también transforma el agua](/articulos/observacion/el-tiempo-tambien-transforma-el-agua/)
 

@@ -2,6 +2,7 @@
 layout: default
 title: Tiempo, secuencia y transformación natural
 parent: Ecología estructural
+grand_parent: Artículos
 nav_order: 4
 description: El tiempo como agente ecológico activo dentro de la transformación vegetal
 ---
@@ -41,7 +42,7 @@ El tiempo transforma continuamente:
 
 ---
 
-# EL BOSQUE COMO PROCESO CONTINUO
+## EL BOSQUE COMO PROCESO CONTINUO
 
 Dentro del entorno forestal,
 prácticamente nada permanece completamente estático.
@@ -109,7 +110,7 @@ procesos ecológicos continuos y secuenciales.
 
 ---
 
-# LA IMPORTANCIA DE LA TRANSICIÓN
+## LA IMPORTANCIA DE LA TRANSICIÓN
 
 Con frecuencia,
 la atención suele centrarse únicamente en el resultado final visible de la materia vegetal.
@@ -141,7 +142,7 @@ Precisamente ahí comenzó a reforzarse una de las observaciones más importante
 
 ---
 
-# LA NATURALEZA NO FUNCIONA DE FORMA INSTANTÁNEA
+## LA NATURALEZA NO FUNCIONA DE FORMA INSTANTÁNEA
 
 Una de las diferencias más evidentes entre muchos procesos naturales y muchas interpretaciones humanas es:
 la velocidad.
@@ -166,7 +167,7 @@ Pero eso no significa necesariamente que el comportamiento ecológico final sea 
 
 ---
 
-# EL TIEMPO COMO AGENTE ECOLÓGICO
+## EL TIEMPO COMO AGENTE ECOLÓGICO
 
 Con el paso de los años,
 Quercus Flumen comenzó a interpretar el tiempo no solo como duración.
@@ -192,7 +193,7 @@ parte de los cambios más importantes ocurren precisamente de forma lenta y dif�
 
 ---
 
-# OBSERVAR ANTES QUE ACELERAR
+## OBSERVAR ANTES QUE ACELERAR
 
 Parte importante de Quercus Flumen consiste precisamente en:
 observar qué ocurre cuando determinados procesos naturales se respetan en lugar de acelerarse artificialmente.
@@ -212,7 +213,7 @@ trabajar desde interpretación ecológica y transformación progresiva en lugar 
 
 ---
 
-# UNA OBSERVACIÓN TODAVÍA ABIERTA
+## UNA OBSERVACIÓN TODAVÍA ABIERTA
 
 Gran parte de estas interpretaciones continúan desarrollándose actualmente desde:
 - observación prolongada
@@ -235,7 +236,7 @@ una línea observacional abierta alrededor de:
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Stevenson, F. J. — *Humus Chemistry*
 - Swift, M. J. et al. — *Decomposition in Terrestrial Ecosystems*
@@ -245,7 +246,7 @@ una línea observacional abierta alrededor de:
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El proceso importa más que el resultado visible](../ecologia-estructural/el-proceso-importa-mas-que-el-resultado-visible.md)
 

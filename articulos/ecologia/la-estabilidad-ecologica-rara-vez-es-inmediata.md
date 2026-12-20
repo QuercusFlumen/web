@@ -2,6 +2,7 @@
 layout: default
 title: La estabilidad ecológica rara vez es inmediata
 parent: Ecología
+grand_parent: Artículos
 nav_order: 3
 description: Evolución progresiva, adaptación biológica y estabilidad natural dentro del agua
 ---
@@ -31,7 +32,7 @@ Gran parte de los equilibrios ecológicos aparecen precisamente mediante:
 
 ---
 
-# EL PROBLEMA DE BUSCAR RESULTADOS INMEDIATOS
+## EL PROBLEMA DE BUSCAR RESULTADOS INMEDIATOS
 
 Dentro de muchos entornos artificiales suele existir una tendencia constante a:
 - acelerar procesos
@@ -58,7 +59,7 @@ Precisamente por ese motivo, numerosos ecosistemas naturales evolucionan mediant
 
 ---
 
-# EL AGUA NECESITA TIEMPO
+## EL AGUA NECESITA TIEMPO
 
 El comportamiento del agua también cambia lentamente.
 
@@ -86,7 +87,7 @@ Muchas veces, parte de esa estabilidad no puede observarse únicamente mediante 
 
 ---
 
-# MICROBIOLOGÍA Y ADAPTACIÓN
+## MICROBIOLOGÍA Y ADAPTACIÓN
 
 La microbiología forma parte esencial de numerosos sistemas naturales maduros.
 
@@ -108,7 +109,7 @@ Precisamente ahí aparece una de las bases más importantes de muchos ecosistema
 
 ---
 
-# TRANSFORMACIÓN VEGETAL Y CONTINUIDAD
+## TRANSFORMACIÓN VEGETAL Y CONTINUIDAD
 
 Dentro del bosque, la materia vegetal tampoco permanece completamente igual.
 
@@ -129,7 +130,7 @@ Parte importante de Quercus Flumen nace precisamente observando cómo esa contin
 
 ---
 
-# IMPACTO NO SIEMPRE SIGNIFICA ESTABILIDAD
+## IMPACTO NO SIEMPRE SIGNIFICA ESTABILIDAD
 
 Muchos cambios intensos pueden generar:
 - coloración rápida
@@ -154,7 +155,7 @@ Precisamente por ese motivo, Quercus Flumen intenta trabajar desde una lógica m
 
 ---
 
-# WILD Y EVOLUCIÓN PROGRESIVA
+## WILD Y EVOLUCIÓN PROGRESIVA
 
 Wild no se desarrolla buscando únicamente impacto inmediato.
 
@@ -175,7 +176,7 @@ No como una solución completamente instantánea o rígida.
 
 ---
 
-# EL TIEMPO COMO PARTE DEL EQUILIBRIO
+## EL TIEMPO COMO PARTE DEL EQUILIBRIO
 
 Dentro de muchos sistemas naturales complejos, el tiempo forma parte activa del equilibrio ecológico.
 
@@ -198,7 +199,7 @@ y acumulativa.
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Odum, E. P. — *Fundamentals of Ecology*
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
@@ -208,7 +209,7 @@ y acumulativa.
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 

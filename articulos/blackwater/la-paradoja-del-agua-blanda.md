@@ -38,7 +38,7 @@ Sin embargo, muchos ecosistemas blackwater naturales parecen contradecir parcial
 
 ---
 
-# LA PARADOJA
+## LA PARADOJA
 
 Algunos entornos blackwater naturales presentan:
 - conductividades extremadamente bajas
@@ -61,7 +61,7 @@ Esto plantea una pregunta interesante:
 
 ---
 
-# NUESTRA EXPERIENCIA
+## NUESTRA EXPERIENCIA
 
 El desarrollo de Wild nació precisamente dentro de este contexto.
 
@@ -93,7 +93,7 @@ En muchos casos:
 
 ---
 
-# EL COMPORTAMIENTO OBSERVADO CON WILD
+## EL COMPORTAMIENTO OBSERVADO CON WILD
 
 Con el desarrollo progresivo de Wild empezamos a observar algo inesperado.
 
@@ -122,7 +122,7 @@ adaptándose al sistema y generando una evolución mucho más natural y amortigu
 
 ---
 
-# MÁS ALLÁ DEL KH
+## MÁS ALLÁ DEL KH
 
 En acuariofilia suele asumirse que la estabilidad depende casi exclusivamente del KH.
 
@@ -161,7 +161,7 @@ Pero sí podrían contribuir a:
 
 ---
 
-# AGUA ULTRA BLANDA Y COMPLEJIDAD ORGÁNICA
+## AGUA ULTRA BLANDA Y COMPLEJIDAD ORGÁNICA
 
 En aguas muy mineralizadas:
 la química mineral suele dominar gran parte del comportamiento del sistema.
@@ -182,7 +182,7 @@ Pasa a convertirse en parte activa del funcionamiento químico y ecológico del 
 
 ---
 
-# EL POSIBLE PAPEL DE WILD
+## EL POSIBLE PAPEL DE WILD
 
 Wild no trabaja únicamente desde materia vegetal fresca.
 
@@ -207,7 +207,7 @@ los sistemas parecían estabilizarse de forma significativamente más rápida qu
 
 ---
 
-# OBSERVACIÓN, NO AFIRMACIÓN ABSOLUTA
+## OBSERVACIÓN, NO AFIRMACIÓN ABSOLUTA
 
 Quercus Flumen no afirma que Wild funcione como un buffer clásico.
 
@@ -230,7 +230,7 @@ Especialmente dentro de entornos blackwater de muy baja mineralización.
 
 ---
 
-# UNA POSIBLE CLAVE DEL BLACKWATER NATURAL
+## UNA POSIBLE CLAVE DEL BLACKWATER NATURAL
 
 Quizá parte de la estabilidad de muchos ecosistemas blackwater no dependa únicamente de:
 - minerales
@@ -247,9 +247,9 @@ Quizá también dependa de algo mucho más difícil de medir:
 
 ---
 
-# BIBLIOGRAFÍA
+## BIBLIOGRAFÍA
 
-## Blackwater y aguas húmicas
+### Blackwater y aguas húmicas
 
 - Sioli, H. (1984). *The Amazon and its Main Affluents: Hydrography, Morphology of the River Courses, and River Types*. In: The Amazon. Springer.
 
@@ -259,7 +259,7 @@ Quizá también dependa de algo mucho más difícil de medir:
 
 ---
 
-## Sustancias húmicas y comportamiento químico
+### Sustancias húmicas y comportamiento químico
 
 - Stevenson, F. J. (1994). *Humus Chemistry: Genesis, Composition, Reactions*. Wiley.
 
@@ -271,7 +271,7 @@ Quizá también dependa de algo mucho más difícil de medir:
 
 ---
 
-## Capacidad tampón y ácidos húmicos
+### Capacidad tampón y ácidos húmicos
 
 - Milne, C. J., Kinniburgh, D. G., & Van Riemsdijk, W. H. (2001). *Generic NICA-Donnan Model Parameters for Metal-Ion Binding by Humic Substances*. Environmental Science & Technology.
 
@@ -281,7 +281,7 @@ Quizá también dependa de algo mucho más difícil de medir:
 
 ---
 
-## DOM y estabilidad ecológica
+### DOM y estabilidad ecológica
 
 - Wetzel, R. G. (2001). *Limnology: Lake and River Ecosystems*. Academic Press.
 
@@ -291,7 +291,7 @@ Quizá también dependa de algo mucho más difícil de medir:
 
 ---
 
-## Acuariofilia y ecosistemas blackwater
+### Acuariofilia y ecosistemas blackwater
 
 - Römer, U. (2006). *Cichlid Atlas*. Mergus Verlag.
 

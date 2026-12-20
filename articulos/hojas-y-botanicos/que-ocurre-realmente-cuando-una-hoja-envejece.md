@@ -2,6 +2,7 @@
 layout: default
 title: Qué ocurre realmente cuando una hoja envejece
 parent: Hojas y botánicos
+grand_parent: Artículos
 nav_order: 1
 description: Transformación vegetal, humedad y evolución progresiva de la hoja dentro del entorno
 ---
@@ -29,7 +30,7 @@ Se desarrolla lentamente mientras el ecosistema reorganiza continuamente la mate
 
 ---
 
-# LA HOJA COMO PARTE DEL ECOSISTEMA
+## LA HOJA COMO PARTE DEL ECOSISTEMA
 
 Dentro de un bosque maduro, las hojas forman parte activa del comportamiento ecológico del entorno.
 
@@ -53,7 +54,7 @@ Precisamente por ese motivo, el comportamiento de una hoja cambia constantemente
 
 ---
 
-# HUMEDAD Y TRANSFORMACIÓN
+## HUMEDAD Y TRANSFORMACIÓN
 
 La humedad modifica profundamente la evolución de la materia vegetal.
 
@@ -78,7 +79,7 @@ Parte importante de la transformación vegetal nace precisamente de esa continui
 
 ---
 
-# MICROBIOLOGÍA Y EVOLUCIÓN ORGÁNICA
+## MICROBIOLOGÍA Y EVOLUCIÓN ORGÁNICA
 
 La microbiología forma parte esencial del envejecimiento progresivo de la hoja.
 
@@ -99,7 +100,7 @@ Comienza a integrarse progresivamente dentro de la dinámica orgánica del bosqu
 
 ---
 
-# EL TIEMPO MODIFICA EL COMPORTAMIENTO DE LA HOJA
+## EL TIEMPO MODIFICA EL COMPORTAMIENTO DE LA HOJA
 
 No todas las fases de transformación vegetal desarrollan el mismo comportamiento.
 
@@ -122,7 +123,7 @@ Sino un proceso continuo de transformación.
 
 ---
 
-# EL BOSQUE COMO ENTORNO DE MADURACIÓN
+## EL BOSQUE COMO ENTORNO DE MADURACIÓN
 
 Dentro del robledal, las hojas evolucionan lentamente estación tras estación.
 
@@ -140,7 +141,7 @@ Muchas veces, parte de los comportamientos más interesantes aparecen precisamen
 
 ---
 
-# EL PROBLEMA DE INTERPRETAR TODAS LAS HOJAS IGUAL
+## EL PROBLEMA DE INTERPRETAR TODAS LAS HOJAS IGUAL
 
 Dentro de numerosos entornos acuáticos y blackwater suele simplificarse excesivamente el comportamiento de la materia vegetal.
 
@@ -165,7 +166,7 @@ Precisamente por ese motivo, Quercus Flumen da tanta importancia a la observaci�
 
 ---
 
-# WILD Y TRANSFORMACIÓN VEGETAL
+## WILD Y TRANSFORMACIÓN VEGETAL
 
 Wild nace precisamente observando cómo evolucionan distintas fases de transformación vegetal dentro del robledal.
 
@@ -185,7 +186,7 @@ Sino también la complejidad progresiva que aparece mientras la materia vegetal 
 
 ---
 
-# OBSERVAR LA HOJA COMO UN PROCESO
+## OBSERVAR LA HOJA COMO UN PROCESO
 
 Quercus Flumen no interpreta la hoja como un elemento estático.
 
@@ -206,7 +207,7 @@ Y muchas veces, parte de la complejidad más profunda aparece precisamente duran
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Prescott, C. — *Litter Decomposition and Forest Floor Dynamics*
 - Odum, E. P. — *Fundamentals of Ecology*
@@ -216,7 +217,7 @@ Y muchas veces, parte de la complejidad más profunda aparece precisamente duran
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 

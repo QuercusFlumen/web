@@ -2,6 +2,7 @@
 layout: default
 title: Agua negra no significa agua muerta
 parent: Blackwater
+grand_parent: Artículos
 nav_order: 2
 description: Microbiología, materia orgánica y actividad biológica dentro de sistemas blackwater
 ---
@@ -29,7 +30,7 @@ Aunque visualmente puedan parecer entornos silenciosos o simples, dentro del agu
 
 ---
 
-# EL COLOR OSCURO PUEDE RESULTAR ENGAÑOSO
+## EL COLOR OSCURO PUEDE RESULTAR ENGAÑOSO
 
 Muchas veces asociamos:
 - transparencia
@@ -51,7 +52,7 @@ El color del agua no determina por sí solo la complejidad biológica del sistem
 
 ---
 
-# MICROBIOLOGÍA Y BLACKWATER
+## MICROBIOLOGÍA Y BLACKWATER
 
 Dentro de muchos sistemas blackwater maduros existe una enorme actividad microbiológica.
 
@@ -70,7 +71,7 @@ Parte importante de la estabilidad ecológica de estos entornos aparece precisam
 
 ---
 
-# LA MATERIA ORGÁNICA COMO PARTE DEL SISTEMA
+## LA MATERIA ORGÁNICA COMO PARTE DEL SISTEMA
 
 Dentro de numerosos blackwater naturales, el agua contiene grandes cantidades de:
 - compuestos orgánicos
@@ -91,7 +92,7 @@ Precisamente ahí aparece gran parte de la identidad biológica del blackwater.
 
 ---
 
-# EL AGUA EVOLUCIONA CONSTANTEMENTE
+## EL AGUA EVOLUCIONA CONSTANTEMENTE
 
 El agua no permanece completamente inmóvil dentro de estos sistemas.
 
@@ -112,7 +113,7 @@ Muchas veces, parte de esa complejidad resulta difícil de percibir únicamente 
 
 ---
 
-# BLACKWATER NO SIGNIFICA AUSENCIA DE VIDA
+## BLACKWATER NO SIGNIFICA AUSENCIA DE VIDA
 
 Dentro de muchos ecosistemas naturales amazónicos y forestales:
 - la baja mineralización
@@ -131,7 +132,7 @@ Simplemente evoluciona bajo condiciones ecológicas distintas respecto a aguas a
 
 ---
 
-# EL PROBLEMA DE INTERPRETAR EL BLACKWATER COMO UN ENTORNO EXTREMO Y ESTÉRIL
+## EL PROBLEMA DE INTERPRETAR EL BLACKWATER COMO UN ENTORNO EXTREMO Y ESTÉRIL
 
 Muchas veces los sistemas blackwater se interpretan únicamente desde:
 - acidez
@@ -153,7 +154,7 @@ Precisamente por ese motivo, muchos blackwater maduros desarrollan dinámicas ec
 
 ---
 
-# WILD Y COMPLEJIDAD BIOLÓGICA
+## WILD Y COMPLEJIDAD BIOLÓGICA
 
 Wild nace precisamente intentando trabajar desde:
 - complejidad orgánica
@@ -177,7 +178,7 @@ Parte importante de su comportamiento aparece precisamente mientras:
 
 ---
 
-# OBSERVAR EL BLACKWATER DE FORMA MÁS PROFUNDA
+## OBSERVAR EL BLACKWATER DE FORMA MÁS PROFUNDA
 
 Quercus Flumen intenta observar estos sistemas desde una perspectiva más ecológica y observacional.
 
@@ -200,7 +201,7 @@ Porque muchas veces, los sistemas aparentemente más silenciosos son también al
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
 - Battin, T. J. et al. — *Microbial landscapes and biofilms in aquatic ecosystems*
@@ -210,7 +211,7 @@ Porque muchas veces, los sistemas aparentemente más silenciosos son también al
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [Blackwater no significa solo agua oscura](/articulos/blackwater/blackwater-no-significa-solo-agua-oscura/)
 

@@ -37,7 +37,7 @@ durante bastante tiempo también fue nuestra sensación.
 
 ---
 
-# BOTÁNICOS Y SISTEMAS LENTOS
+## BOTÁNICOS Y SISTEMAS LENTOS
 
 En nuestras primeras etapas trabajábamos utilizando:
 - botánicos comerciales
@@ -67,7 +67,7 @@ parecía que el sistema todavía no “encajaba”.
 
 ---
 
-# EL BOSQUE EMPEZÓ A DAR RESPUESTAS
+## EL BOSQUE EMPEZÓ A DAR RESPUESTAS
 
 Con el tiempo comenzamos a observar algo importante.
 
@@ -99,7 +99,7 @@ Y poco a poco empezó a aparecer una idea que terminaría convirtiéndose en una
 
 ---
 
-# CUANDO APARECIÓ LA MEZCLA
+## CUANDO APARECIÓ LA MEZCLA
 
 Durante mucho tiempo trabajamos cada fase por separado.
 
@@ -124,7 +124,7 @@ Era la combinación.
 
 ---
 
-# ALGO EMPEZÓ A ENCAJAR
+## ALGO EMPEZÓ A ENCAJAR
 
 A partir de ese momento,
 la evolución del agua comenzó a sentirse distinta.
@@ -159,7 +159,7 @@ Trabajar desde el sistema en lugar de imponerse sobre él.
 
 ---
 
-# UNA TENDENCIA HACIA EL EQUILIBRIO
+## UNA TENDENCIA HACIA EL EQUILIBRIO
 
 Con el tiempo observamos algo todavía más llamativo.
 
@@ -189,7 +189,7 @@ La sensación general era mucho más cercana a:
 
 ---
 
-# EL AGUA EMPEZÓ A PARECER MÁS NATURAL
+## EL AGUA EMPEZÓ A PARECER MÁS NATURAL
 
 Y sinceramente,
 esa fue probablemente una de las observaciones más importantes de todo el desarrollo de Wild.
@@ -212,7 +212,7 @@ comenzaron a desarrollar continuidad entre sí.
 
 ---
 
-# QUIZÁ EL PROBLEMA NUNCA FUE EL PH
+## QUIZÁ EL PROBLEMA NUNCA FUE EL PH
 
 Con el tiempo empezamos a sospechar algo importante.
 
@@ -248,7 +248,7 @@ Sino en aportar complejidad orgánica coherente desde fases muy tempranas del si
 
 ---
 
-# OBSERVACIÓN ANTES QUE CONCLUSIÓN
+## OBSERVACIÓN ANTES QUE CONCLUSIÓN
 
 Quercus Flumen no presenta estas observaciones como una afirmación científica cerrada.
 
@@ -275,7 +275,7 @@ Especialmente cuando el sistema se desarrollaba desde la combinación equilibrad
 
 ---
 
-# QUIZÁ EL BOSQUE YA HABÍA RESUELTO PARTE DEL PROBLEMA
+## QUIZÁ EL BOSQUE YA HABÍA RESUELTO PARTE DEL PROBLEMA
 
 Con el tiempo empezamos a entender algo que ahora parece evidente.
 
@@ -303,7 +303,7 @@ Y quizá Wild empezó a funcionar cuando dejamos de intentar simplificar artific
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [La paradoja del agua blanda](../blackwater/la-paradoja-del-agua-blanda.md)
 

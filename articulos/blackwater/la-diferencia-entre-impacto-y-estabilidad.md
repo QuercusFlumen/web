@@ -2,6 +2,7 @@
 layout: default
 title: La diferencia entre impacto y estabilidad
 parent: Blackwater
+grand_parent: Artículos
 nav_order: 3
 description: Cambios rápidos, evolución progresiva y estabilidad ecológica dentro del agua
 ---
@@ -31,7 +32,7 @@ Muchos sistemas naturales complejos desarrollan precisamente su equilibrio media
 
 ---
 
-# EL PROBLEMA DE INTERPRETAR EL AGUA SOLO DESDE EL IMPACTO
+## EL PROBLEMA DE INTERPRETAR EL AGUA SOLO DESDE EL IMPACTO
 
 Muchas veces el agua se evalúa únicamente desde:
 - cuánto cambia visualmente
@@ -53,7 +54,7 @@ Parte importante de la estabilidad aparece precisamente cuando:
 
 ---
 
-# EL BOSQUE NO FUNCIONA MEDIANTE CAMBIOS BRUSCOS
+## EL BOSQUE NO FUNCIONA MEDIANTE CAMBIOS BRUSCOS
 
 Dentro del bosque, la transformación vegetal ocurre lentamente.
 
@@ -72,7 +73,7 @@ la estabilidad surge mediante continuidad ecológica y tiempo.
 
 ---
 
-# EL AGUA TAMBIÉN NECESITA ADAPTARSE
+## EL AGUA TAMBIÉN NECESITA ADAPTARSE
 
 Dentro de numerosos sistemas acuáticos, el entorno evoluciona continuamente mientras interactúan:
 - agua
@@ -94,7 +95,7 @@ Muchas veces, esa evolución resulta difícil de percibir únicamente desde camb
 
 ---
 
-# INTENSIDAD NO SIEMPRE SIGNIFICA COMPLEJIDAD
+## INTENSIDAD NO SIEMPRE SIGNIFICA COMPLEJIDAD
 
 Un sistema puede desarrollar:
 - coloración muy intensa
@@ -117,7 +118,7 @@ Precisamente por ese motivo, muchos sistemas maduros presentan comportamientos m
 
 ---
 
-# MICROBIOLOGÍA Y EQUILIBRIO
+## MICROBIOLOGÍA Y EQUILIBRIO
 
 La microbiología forma parte esencial de la estabilidad natural del agua.
 
@@ -141,7 +142,7 @@ Precisamente ahí aparece una de las diferencias más importantes entre:
 
 ---
 
-# WILD Y EVOLUCIÓN PROGRESIVA
+## WILD Y EVOLUCIÓN PROGRESIVA
 
 Wild no se desarrolla únicamente buscando intensidad inmediata.
 
@@ -162,7 +163,7 @@ No como una solución completamente instantánea o rígida.
 
 ---
 
-# OBSERVAR EL SISTEMA MÁS ALLÁ DEL RESULTADO INMEDIATO
+## OBSERVAR EL SISTEMA MÁS ALLÁ DEL RESULTADO INMEDIATO
 
 Quercus Flumen intenta observar el agua desde una perspectiva más amplia y progresiva.
 
@@ -190,7 +191,7 @@ Aparecen lentamente.
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
 - Odum, E. P. — *Fundamentals of Ecology*
@@ -200,7 +201,7 @@ Aparecen lentamente.
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [Qué ocurre realmente en un blackwater maduro](/articulos/blackwater/que-ocurre-realmente-en-un-blackwater-maduro/)
 

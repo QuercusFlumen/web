@@ -2,6 +2,7 @@
 layout: default
 title: El color del agua no explica toda su complejidad
 parent: DOM
+grand_parent: Artículos
 nav_order: 2
 description: Coloración, materia orgánica disuelta y complejidad real dentro de sistemas blackwater
 ---
@@ -26,7 +27,7 @@ Sin embargo, el comportamiento real de un sistema natural suele ser mucho más c
 
 ---
 
-# EL COLOR ES SOLO UNA PARTE
+## EL COLOR ES SOLO UNA PARTE
 
 La coloración del agua puede ser una consecuencia visible de:
 - taninos
@@ -50,7 +51,7 @@ Dos aguas visualmente similares pueden desarrollar comportamientos completamente
 
 ---
 
-# AGUA OSCURA NO SIEMPRE SIGNIFICA AGUA MADURA
+## AGUA OSCURA NO SIEMPRE SIGNIFICA AGUA MADURA
 
 Muchos sistemas pueden generar coloración intensa de forma muy rápida.
 
@@ -72,7 +73,7 @@ Precisamente por ese motivo, algunos blackwater maduros desarrollan comportamien
 
 ---
 
-# MATERIA ORGÁNICA DISUELTA Y COMPLEJIDAD
+## MATERIA ORGÁNICA DISUELTA Y COMPLEJIDAD
 
 Dentro del agua comienzan a desarrollarse progresivamente:
 - perfiles húmicos
@@ -96,7 +97,7 @@ Precisamente ahí aparece una de las diferencias más importantes entre:
 
 ---
 
-# EL AGUA EVOLUCIONA
+## EL AGUA EVOLUCIONA
 
 El agua no permanece completamente estática después de incorporar materia vegetal.
 
@@ -114,7 +115,7 @@ Muchas veces, parte de la profundidad más importante del sistema aparece precis
 
 ---
 
-# EL PROBLEMA DE INTERPRETAR EL BLACKWATER SOLO DESDE LO VISUAL
+## EL PROBLEMA DE INTERPRETAR EL BLACKWATER SOLO DESDE LO VISUAL
 
 Dentro de la acuariofilia, el blackwater suele reducirse rápidamente a:
 - agua oscura
@@ -139,7 +140,7 @@ Y gran parte de esos procesos no siempre son visibles directamente.
 
 ---
 
-# WILD Y COMPLEJIDAD PROGRESIVA
+## WILD Y COMPLEJIDAD PROGRESIVA
 
 Wild no se desarrolla únicamente buscando coloración intensa.
 
@@ -161,7 +162,7 @@ Lo interpreta como un sistema ecológico dinámico profundamente influenciado po
 
 ---
 
-# OBSERVAR MÁS ALLÁ DEL COLOR
+## OBSERVAR MÁS ALLÁ DEL COLOR
 
 Quercus Flumen intenta observar el agua desde una perspectiva más amplia.
 
@@ -184,7 +185,7 @@ Porque muchas veces, la parte más compleja del agua no es la que más se ve.
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
 - Hessen, D. O. — *Dissolved Organic Carbon in Aquatic Systems*
@@ -194,7 +195,7 @@ Porque muchas veces, la parte más compleja del agua no es la que más se ve.
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [Qué es realmente la materia orgánica disuelta](/articulos/dom/que-es-realmente-la-materia-organica-disuelta/)
 

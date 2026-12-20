@@ -2,6 +2,7 @@
 layout: default
 title: Lo que ocurre bajo las hojas
 parent: Observación
+grand_parent: Artículos
 nav_order: 3
 description: Humedad, microbiología y transformación orgánica bajo el bosque
 ---
@@ -33,7 +34,7 @@ Parte importante de Quercus Flumen nace precisamente observando esa transformaci
 
 ---
 
-# EL BOSQUE NUNCA ESTÁ QUIETO
+## EL BOSQUE NUNCA ESTÁ QUIETO
 
 Aunque aparentemente el suelo forestal pueda parecer estable o inmóvil, en realidad evoluciona continuamente.
 
@@ -56,7 +57,7 @@ la continuidad lenta de sus procesos naturales.
 
 ---
 
-# HUMEDAD Y ACUMULACIÓN VEGETAL
+## HUMEDAD Y ACUMULACIÓN VEGETAL
 
 Dentro de numerosos robledales maduros, la humedad desempeña un papel fundamental.
 
@@ -78,7 +79,7 @@ Con el tiempo, esa continuidad húmeda modifica profundamente:
 
 ---
 
-# MICROBIOLOGÍA INVISIBLE
+## MICROBIOLOGÍA INVISIBLE
 
 Gran parte de la vida del bosque no resulta visible directamente.
 
@@ -101,7 +102,7 @@ El ecosistema evoluciona constantemente incluso cuando aparentemente no ocurre n
 
 ---
 
-# LA HOJA COMO ENTORNO
+## LA HOJA COMO ENTORNO
 
 Dentro del bosque, una hoja no funciona únicamente como un elemento aislado.
 
@@ -123,7 +124,7 @@ Se construye lentamente mientras el entorno reorganiza continuamente la materia 
 
 ---
 
-# EL AGUA TAMBIÉN PARTICIPA
+## EL AGUA TAMBIÉN PARTICIPA
 
 El agua forma parte activa de todos esos procesos.
 
@@ -141,7 +142,7 @@ Parte importante de la complejidad orgánica observada dentro de muchos sistemas
 
 ---
 
-# OBSERVAR ANTES DE INTERPRETAR
+## OBSERVAR ANTES DE INTERPRETAR
 
 Quercus Flumen no intenta idealizar el bosque.
 
@@ -163,7 +164,7 @@ mientras humedad, microbiología y transformación vegetal reorganizan continuam
 
 ---
 
-# WILD Y TRANSFORMACIÓN FORESTAL
+## WILD Y TRANSFORMACIÓN FORESTAL
 
 Parte importante de Wild nace precisamente observando cómo evoluciona la materia vegetal dentro del bosque.
 
@@ -185,7 +186,7 @@ Precisamente ahí comenzó a desarrollarse una parte fundamental de la interpret
 
 ---
 
-# EL BOSQUE COMO PROCESO CONTINUO
+## EL BOSQUE COMO PROCESO CONTINUO
 
 Dentro de un bosque maduro, nada permanece completamente inmóvil.
 
@@ -205,7 +206,7 @@ Muchas veces, parte de la estabilidad y complejidad más profunda del bosque nac
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Odum, E. P. — *Fundamentals of Ecology*
 - Prescott, C. — *Litter Decomposition and Forest Floor Dynamics*
@@ -215,7 +216,7 @@ Muchas veces, parte de la estabilidad y complejidad más profunda del bosque nac
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 

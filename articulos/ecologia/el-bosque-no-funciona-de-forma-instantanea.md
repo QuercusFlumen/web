@@ -2,6 +2,7 @@
 layout: default
 title: El bosque no funciona de forma instantánea
 parent: Ecología
+grand_parent: Artículos
 nav_order: 5
 description: Continuidad ecológica, transformación lenta y estabilidad natural dentro del bosque
 ---
@@ -31,7 +32,7 @@ Gran parte de su estabilidad aparece mediante:
 
 ---
 
-# EL BOSQUE EVOLUCIONA CONSTANTEMENTE
+## EL BOSQUE EVOLUCIONA CONSTANTEMENTE
 
 Aunque aparentemente pueda parecer inmóvil, un bosque maduro nunca permanece completamente quieto.
 
@@ -52,7 +53,7 @@ la evolución continua y silenciosa del sistema.
 
 ---
 
-# LA ESTABILIDAD NECESITA TIEMPO
+## LA ESTABILIDAD NECESITA TIEMPO
 
 Dentro de numerosos entornos naturales complejos, la estabilidad rara vez aparece mediante cambios bruscos o inmediatos.
 
@@ -70,7 +71,7 @@ Muchas veces, los sistemas más estables son precisamente aquellos que han evolu
 
 ---
 
-# LA TRANSFORMACIÓN VEGETAL NO ES INMEDIATA
+## LA TRANSFORMACIÓN VEGETAL NO ES INMEDIATA
 
 Una hoja recién caída no desarrolla el mismo comportamiento que una hoja que ha evolucionado lentamente dentro del bosque.
 
@@ -87,7 +88,7 @@ Parte importante de la complejidad observada dentro del robledal aparece precisa
 
 ---
 
-# HUMEDAD Y CONTINUIDAD ECOLÓGICA
+## HUMEDAD Y CONTINUIDAD ECOLÓGICA
 
 La humedad desempeña un papel fundamental dentro de muchos sistemas forestales maduros.
 
@@ -108,7 +109,7 @@ Precisamente por ese motivo, numerosos ecosistemas naturales funcionan mediante 
 
 ---
 
-# EL PROBLEMA DE ACELERAR LOS SISTEMAS NATURALES
+## EL PROBLEMA DE ACELERAR LOS SISTEMAS NATURALES
 
 Muchas veces los procesos rápidos generan:
 - grandes impactos visuales
@@ -133,7 +134,7 @@ Precisamente por ese motivo, muchos entornos naturales desarrollan estabilidad m
 
 ---
 
-# EL AGUA TAMBIÉN NECESITA EVOLUCIONAR
+## EL AGUA TAMBIÉN NECESITA EVOLUCIONAR
 
 Dentro de numerosos ecosistemas forestales, el agua cambia lentamente mientras interactúa con:
 - transformación vegetal
@@ -153,7 +154,7 @@ Evoluciona junto al ecosistema.
 
 ---
 
-# WILD Y OBSERVACIÓN DEL BOSQUE
+## WILD Y OBSERVACIÓN DEL BOSQUE
 
 Wild nace precisamente observando cómo evolucionan lentamente determinados procesos dentro del robledal.
 
@@ -175,7 +176,7 @@ Precisamente por ese motivo, Quercus Flumen interpreta Wild desde una lógica pr
 
 ---
 
-# OBSERVAR LA NATURALEZA DE FORMA MÁS LENTA
+## OBSERVAR LA NATURALEZA DE FORMA MÁS LENTA
 
 Quercus Flumen intenta observar el bosque desde una perspectiva más paciente y progresiva.
 
@@ -200,7 +201,7 @@ de procesos lentos que continúan evolucionando silenciosamente durante años.
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Odum, E. P. — *Fundamentals of Ecology*
 - Prescott, C. — *Forest Floor Dynamics and Organic Matter Transformation*
@@ -210,7 +211,7 @@ de procesos lentos que continúan evolucionando silenciosamente durante años.
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El valor de la transformación lenta](/articulos/ecologia/el-valor-de-la-transformacion-lenta/)
 

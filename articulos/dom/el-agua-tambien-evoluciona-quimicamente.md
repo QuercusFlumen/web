@@ -2,6 +2,7 @@
 layout: default
 title: El agua también evoluciona químicamente
 parent: DOM
+grand_parent: Artículos
 nav_order: 4
 description: Evolución química progresiva del agua dentro de sistemas naturales y blackwater
 ---
@@ -27,7 +28,7 @@ Precisamente por ese motivo, el comportamiento químico del agua rara vez perman
 
 ---
 
-# EL AGUA NO ES UNA ESTRUCTURA ESTÁTICA
+## EL AGUA NO ES UNA ESTRUCTURA ESTÁTICA
 
 Dentro de sistemas naturales maduros, el agua cambia constantemente.
 
@@ -48,7 +49,7 @@ Parte importante de esos cambios ocurre lentamente y muchas veces resulta difíc
 
 ---
 
-# MATERIA ORGÁNICA Y EVOLUCIÓN QUÍMICA
+## MATERIA ORGÁNICA Y EVOLUCIÓN QUÍMICA
 
 La materia orgánica disuelta evoluciona continuamente dentro del agua.
 
@@ -67,7 +68,7 @@ la química del agua evoluciona junto al ecosistema.
 
 ---
 
-# MICROBIOLOGÍA Y TRANSFORMACIÓN
+## MICROBIOLOGÍA Y TRANSFORMACIÓN
 
 La microbiología forma parte activa de muchos procesos químicos naturales.
 
@@ -88,7 +89,7 @@ Parte importante de la complejidad química observada dentro de sistemas natural
 
 ---
 
-# EL TIEMPO MODIFICA EL SISTEMA
+## EL TIEMPO MODIFICA EL SISTEMA
 
 Dentro de numerosos entornos naturales, el tiempo actúa como parte activa de la evolución química del agua.
 
@@ -108,7 +109,7 @@ Muchas veces, parte de los sistemas más estables aparecen precisamente mediante
 
 ---
 
-# EL PROBLEMA DE INTERPRETAR EL AGUA SOLO DESDE PARÁMETROS FIJOS
+## EL PROBLEMA DE INTERPRETAR EL AGUA SOLO DESDE PARÁMETROS FIJOS
 
 Muchas veces el comportamiento del agua se reduce únicamente a:
 - pH
@@ -129,7 +130,7 @@ Parte importante del comportamiento real del sistema aparece precisamente en:
 
 ---
 
-# BLACKWATER Y EVOLUCIÓN QUÍMICA
+## BLACKWATER Y EVOLUCIÓN QUÍMICA
 
 Los sistemas blackwater naturales suelen desarrollar dinámicas químicas profundamente influenciadas por:
 - materia orgánica disuelta
@@ -144,7 +145,7 @@ Precisamente por ese motivo, numerosos blackwater maduros presentan comportamien
 
 ---
 
-# WILD Y COMPLEJIDAD PROGRESIVA
+## WILD Y COMPLEJIDAD PROGRESIVA
 
 Wild nace precisamente observando cómo evolucionan determinados perfiles orgánicos dentro del agua.
 
@@ -169,7 +170,7 @@ No como un producto completamente estático o instantáneo.
 
 ---
 
-# OBSERVAR EL AGUA COMO UN SISTEMA VIVO
+## OBSERVAR EL AGUA COMO UN SISTEMA VIVO
 
 Quercus Flumen intenta observar el agua desde una perspectiva más amplia y ecológica.
 
@@ -194,7 +195,7 @@ Y muchas veces, parte de la complejidad más profunda aparece precisamente mient
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Wetzel, R. G. — *Limnology: Lake and River Ecosystems*
 - Thurman, E. M. — *Organic Geochemistry of Natural Waters*
@@ -204,7 +205,7 @@ Y muchas veces, parte de la complejidad más profunda aparece precisamente mient
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [DOM y estabilidad biológica](/articulos/dom/dom-y-estabilidad-biologica/)
 

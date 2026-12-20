@@ -2,6 +2,7 @@
 layout: default
 title: El problema de interpretar todas las hojas igual
 parent: Hojas y botánicos
+grand_parent: Artículos
 nav_order: 2
 description: Diferencias entre hojas, transformación vegetal y comportamiento progresivo dentro del agua
 ---
@@ -34,7 +35,7 @@ Precisamente por ese motivo, no todas las hojas interactúan igual con el agua.
 
 ---
 
-# UNA HOJA NO ES UN ESTADO FIJO
+## UNA HOJA NO ES UN ESTADO FIJO
 
 Muchas veces se interpreta la hoja como un elemento completamente estable o uniforme.
 
@@ -56,7 +57,7 @@ La transformación vegetal modifica continuamente el comportamiento de la materi
 
 ---
 
-# EL BOSQUE COMO ENTORNO DE TRANSFORMACIÓN
+## EL BOSQUE COMO ENTORNO DE TRANSFORMACIÓN
 
 Dentro de un robledal maduro, las hojas evolucionan constantemente sobre el suelo forestal.
 
@@ -78,7 +79,7 @@ Comprender que la hoja forma parte de un proceso continuo de transformación eco
 
 ---
 
-# DIFERENTES HOJAS, DIFERENTES COMPORTAMIENTOS
+## DIFERENTES HOJAS, DIFERENTES COMPORTAMIENTOS
 
 No todas las especies vegetales evolucionan igual dentro del agua.
 
@@ -102,7 +103,7 @@ Precisamente por ese motivo, interpretar todas las hojas desde una única lógic
 
 ---
 
-# HUMEDAD, MICROBIOLOGÍA Y EVOLUCIÓN ORGÁNICA
+## HUMEDAD, MICROBIOLOGÍA Y EVOLUCIÓN ORGÁNICA
 
 La humedad modifica profundamente el comportamiento de la materia vegetal.
 
@@ -123,7 +124,7 @@ Precisamente ahí aparece una de las razones por las que muchos sistemas natural
 
 ---
 
-# EL PROBLEMA DE REDUCIR TODO A TANINOS
+## EL PROBLEMA DE REDUCIR TODO A TANINOS
 
 Muchas veces el comportamiento de las hojas se simplifica únicamente desde:
 - coloración
@@ -148,7 +149,7 @@ No únicamente de la coloración visible del agua.
 
 ---
 
-# WILD Y OBSERVACIÓN DE LA HOJA
+## WILD Y OBSERVACIÓN DE LA HOJA
 
 Wild nace precisamente observando cómo evolucionan distintas fases de transformación vegetal dentro del robledal.
 
@@ -166,7 +167,7 @@ Precisamente por ese motivo, Quercus Flumen no interpreta la hoja como una mater
 
 ---
 
-# OBSERVAR LA MATERIA VEGETAL DE FORMA MÁS PROFUNDA
+## OBSERVAR LA MATERIA VEGETAL DE FORMA MÁS PROFUNDA
 
 Quercus Flumen intenta observar la hoja desde una perspectiva más ecológica y progresiva.
 
@@ -189,7 +190,7 @@ Porque muchas veces, parte de la complejidad más profunda aparece precisamente 
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Prescott, C. — *Litter Decomposition and Forest Floor Dynamics*
 - Odum, E. P. — *Fundamentals of Ecology*
@@ -199,7 +200,7 @@ Porque muchas veces, parte de la complejidad más profunda aparece precisamente 
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [Qué ocurre realmente cuando una hoja envejece](/articulos/hojas-y-botanicos/que-ocurre-realmente-cuando-una-hoja-envejece/)
 

@@ -2,6 +2,7 @@
 layout: default
 title: El bosque no transforma como un compost industrial
 parent: Ecología estructural
+grand_parent: Artículos
 nav_order: 7
 description: Diferencias entre transformación forestal lenta y procesos orgánicos acelerados
 ---
@@ -32,7 +33,7 @@ la lógica ecológica suele funcionar de forma muy distinta.
 
 ---
 
-# EL BOSQUE NO BUSCA VELOCIDAD
+## EL BOSQUE NO BUSCA VELOCIDAD
 
 Dentro del entorno forestal,
 la materia vegetal evoluciona normalmente mediante:
@@ -55,7 +56,7 @@ equilibrio progresivo y continuidad natural del sistema.
 
 ---
 
-# UNA TRANSFORMACIÓN MÁS FRÍA Y LENTA
+## UNA TRANSFORMACIÓN MÁS FRÍA Y LENTA
 
 Parte importante de la transformación observada dentro del entorno de Quercus Flumen ocurre principalmente entre:
 - otoño
@@ -86,7 +87,7 @@ pero lo hace desde:
 
 ---
 
-# TEMPERATURA Y COMPORTAMIENTO ORGÁNICO
+## TEMPERATURA Y COMPORTAMIENTO ORGÁNICO
 
 Con el tiempo,
 Quercus Flumen comenzó a observar que:
@@ -120,7 +121,7 @@ Precisamente ahí comenzó a reforzarse una de las ideas más importantes del pr
 
 ---
 
-# OXÍGENO, HUMEDAD Y CONTINUIDAD
+## OXÍGENO, HUMEDAD Y CONTINUIDAD
 
 Otra diferencia importante observada dentro del entorno forestal es:
 la enorme variabilidad ecológica del proceso.
@@ -155,7 +156,7 @@ y observar cómo evoluciona ecológicamente dentro del entorno natural.
 
 ---
 
-# EL BOSQUE COMO SISTEMA COMPLEJO
+## EL BOSQUE COMO SISTEMA COMPLEJO
 
 Con frecuencia,
 la transformación vegetal se interpreta simplemente como:
@@ -188,7 +189,7 @@ que como un simple proceso lineal de degradación orgánica.
 
 ---
 
-# WILD Y LA TRANSFORMACIÓN PROGRESIVA
+## WILD Y LA TRANSFORMACIÓN PROGRESIVA
 
 Parte importante de Wild nace precisamente de:
 observar cómo evoluciona la materia vegetal cuando:
@@ -215,7 +216,7 @@ Precisamente ahí comenzó a consolidarse una de las bases más importantes de Q
 
 ---
 
-# UNA OBSERVACIÓN TODAVÍA ABIERTA
+## UNA OBSERVACIÓN TODAVÍA ABIERTA
 
 Gran parte de estas interpretaciones continúan desarrollándose actualmente desde:
 - observación prolongada
@@ -240,7 +241,7 @@ una línea observacional abierta alrededor de:
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Paul, E. A. — *Soil Microbiology, Ecology and Biochemistry*
 - Stevenson, F. J. — *Humus Chemistry*
@@ -250,7 +251,7 @@ una línea observacional abierta alrededor de:
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [El frío también transforma la materia vegetal](../ecologia-estructural/el-frio-tambien-transforma-la-materia-vegetal.md)
 

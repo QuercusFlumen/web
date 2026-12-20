@@ -31,7 +31,7 @@ Presentamos:
 
 ---
 
-# APRENDER OBSERVANDO
+## APRENDER OBSERVANDO
 
 Con el tiempo, Quercus Flumen comenzó a observar que el bosque no está formado únicamente por hojas.
 
@@ -62,7 +62,7 @@ cómo interactúan determinadas estructuras del bosque con el agua y el entorno 
 
 ---
 
-# INVESTIGACIÓN ABIERTA Y TRANSPARENTE
+## INVESTIGACIÓN ABIERTA Y TRANSPARENTE
 
 Parte importante de esta sección consiste precisamente en:
 investigar públicamente.
@@ -97,7 +97,7 @@ comprender mejor el comportamiento real de estos sistemas naturales complejos.
 
 ---
 
-# NO TODO LO EXPERIMENTAL TERMINA SIENDO ÚTIL
+## NO TODO LO EXPERIMENTAL TERMINA SIENDO ÚTIL
 
 Parte importante de esta línea experimental puede no conducir finalmente hacia aplicaciones reales dentro del acuario.
 
@@ -124,7 +124,7 @@ un entorno experimental abierto y en evolución continua.
 
 ---
 
-# EL ROBLEDAL COMO SISTEMA COMPLETO
+## EL ROBLEDAL COMO SISTEMA COMPLETO
 
 Con el tiempo comenzó a resultar evidente que distintas partes del robledal desarrollan:
 - ritmos distintos
@@ -150,7 +150,7 @@ Precisamente ahí aparece una de las líneas observacionales más interesantes d
 
 ---
 
-# BIBLIOGRAFÍA Y DOCUMENTACIÓN
+## BIBLIOGRAFÍA Y DOCUMENTACIÓN
 
 Esta sección también incorpora una línea específica de:
 - búsqueda bibliográfica
@@ -168,37 +168,37 @@ Parte importante del trabajo desarrollado aquí consiste precisamente en:
 
 ---
 
-# ESTRUCTURAS OBSERVADAS
+## ESTRUCTURAS OBSERVADAS
 
 Actualmente, esta línea experimental incluye observación sobre:
 
 ---
 
-## AMENTOS
+### AMENTOS
 
 Estructuras florales masculinas del roble con comportamiento especialmente activo y alta liberación de coloración y materia orgánica.
 
 ---
 
-## BELLOTAS
+### BELLOTAS
 
 Estructuras reproductivas con perfiles orgánicos y dinámicas potencialmente distintas respecto a la hoja madura.
 
 ---
 
-## RAMAS DE AUTOPODA NATURAL
+### RAMAS DE AUTOPODA NATURAL
 
 Fracciones leñosas desprendidas naturalmente por el árbol durante procesos de renovación y evolución del bosque.
 
 ---
 
-## LÍQUENES
+### LÍQUENES
 
 Estructuras simbióticas extremadamente sensibles a contaminación y alteración ecológica, profundamente relacionadas con humedad, continuidad forestal y calidad ambiental.
 
 ---
 
-# CONTINUIDAD
+## CONTINUIDAD
 
 Esta sección continúa evolucionando constantemente mediante:
 - observación directa

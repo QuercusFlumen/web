@@ -2,6 +2,7 @@
 layout: default
 title: El proceso importa más que el resultado visible
 parent: Ecología estructural
+grand_parent: Artículos
 nav_order: 1
 description: Tiempo, secuencia y transformación ecológica dentro de la materia vegetal
 ---
@@ -31,7 +32,7 @@ Sin embargo, con el paso de los años comenzó a aparecer una observación mucho
 
 ---
 
-# UNA OBSERVACIÓN INESPERADA
+## UNA OBSERVACIÓN INESPERADA
 
 Parte importante de esta observación apareció trabajando con acumulaciones vegetales desarrolladas fuera del sistema habitual de transformación progresiva utilizado posteriormente en Wild.
 
@@ -60,7 +61,7 @@ Y no desarrollaban el mismo perfil orgánico.
 
 ---
 
-# EL ESTADO FINAL NO EXPLICABA TODO
+## EL ESTADO FINAL NO EXPLICABA TODO
 
 Inicialmente parecía razonable pensar que el comportamiento dependía principalmente del nivel de transformación visible de la materia vegetal.
 
@@ -82,7 +83,7 @@ Dos materiales aparentemente similares podían comportarse de forma profundament
 
 ---
 
-# LA IMPORTANCIA DE LA SECUENCIA
+## LA IMPORTANCIA DE LA SECUENCIA
 
 Una de las ideas más importantes que comenzó a surgir a partir de estas observaciones fue:
 la secuencia probablemente importa.
@@ -114,7 +115,7 @@ Precisamente ahí comenzó a aparecer una de las reflexiones más importantes de
 
 ---
 
-# EL BOSQUE NO FUNCIONA DE FORMA INSTANTÁNEA
+## EL BOSQUE NO FUNCIONA DE FORMA INSTANTÁNEA
 
 Dentro del bosque, prácticamente nada ocurre de forma inmediata.
 
@@ -139,7 +140,7 @@ No únicamente al final del proceso.
 
 ---
 
-# UNA DIFERENCIA PROFUNDAMENTE ECOLÓGICA
+## UNA DIFERENCIA PROFUNDAMENTE ECOLÓGICA
 
 Con el tiempo comenzó a resultar evidente que:
 intentar acelerar artificialmente determinados procesos no siempre conducía al mismo comportamiento ecológico final.
@@ -163,7 +164,7 @@ trabajar respetando procesos progresivos de transformación natural en lugar de 
 
 ---
 
-# LA NATURALEZA COMO REFERENCIA
+## LA NATURALEZA COMO REFERENCIA
 
 Parte importante de Quercus Flumen consiste precisamente en:
 observar qué ocurre cuando determinados procesos naturales se respetan en lugar de forzarse.
@@ -183,7 +184,7 @@ Y probablemente una de las observaciones más importantes desarrolladas durante 
 
 ---
 
-# UNA OBSERVACIÓN TODAVÍA ABIERTA
+## UNA OBSERVACIÓN TODAVÍA ABIERTA
 
 Gran parte de estas interpretaciones continúan todavía en desarrollo.
 
@@ -201,7 +202,7 @@ Sino como:
 
 ---
 
-# REFERENCIAS Y LECTURAS RELACIONADAS
+## REFERENCIAS Y LECTURAS RELACIONADAS
 
 - Swift, M. J. et al. — *Decomposition in Terrestrial Ecosystems*
 - Paul, E. A. — *Soil Microbiology, Ecology and Biochemistry*
@@ -211,7 +212,7 @@ Sino como:
 
 ---
 
-# ARTÍCULOS RELACIONADOS
+## ARTÍCULOS RELACIONADOS
 
 → [La memoria ecológica de la materia vegetal](../ecologia-estructural/la-memoria-ecologica-de-la-materia-vegetal.md)
 
